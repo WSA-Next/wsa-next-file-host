@@ -84,7 +84,7 @@ To keep the repository compact while preserving the original file names and exte
 | Destination path | `/` — payload root is the folder containing `wsanext.exe` |
 | File count | 192 files |
 | Original payload size | 3,938,132,100 bytes (~3.67 GiB) |
-| Stored size | Sum of compressed archive sizes in [`manifest.json`](manifest.json) |
+| Stored size | 1,215,582,274 bytes (~1.13 GiB) — 30.9% of original payload |
 | Manifest | [`manifest.json`](manifest.json) |
 
 Manifest download URL:
@@ -108,9 +108,10 @@ wsa-next-file-host/
 ├── CODE_OF_CONDUCT.md
 ├── SECURITY.md
 ├── SUPPORT.md
+├── .gitattributes
 ├── manifest.json
-├── product.vhdx              # 7z archive bytes, original filename
-├── system.vhdx               # 7z archive bytes, original filename
+├── product.vhdx              # 7z archive bytes, original filename (Git LFS)
+├── system.vhdx               # 7z archive bytes, original filename (Git LFS)
 ├── AppxManifest.xml          # 7z archive bytes, original filename
 ├── amd64/
 ├── Assets/
@@ -172,7 +173,7 @@ Compression settings:
 | Level | Ultra (`-mx=9`) |
 | Layout | One archive per file, renamed back to the original extension |
 
-The downloaded file has the original name and extension, but its bytes are a 7z archive. The WSA Next installer is responsible for detecting and extracting the archive according to the manifest's `compression` field. Files larger than GitHub's normal blob limit after compression are tracked with Git LFS; the manifest `url` already points to the correct download endpoint for each file.
+The downloaded file has the original name and extension, but its bytes are a 7z archive. The WSA Next installer is responsible for detecting and extracting the archive according to the manifest's `compression` field. Files larger than GitHub's normal blob limit after compression are tracked with Git LFS (currently `product.vhdx` and `system.vhdx`, declared in `.gitattributes`); the manifest `url` already points to the correct download endpoint for each file.
 
 ---
 
@@ -194,7 +195,7 @@ Illustrative field layout (exact values are in [`manifest.json`](manifest.json))
   "destination_path": "/",
   "total_files": 192,
   "total_bytes": 3938132100,
-  "stored_bytes": 1234567890,
+  "stored_bytes": 1215582274,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -209,7 +210,7 @@ Illustrative field layout (exact values are in [`manifest.json`](manifest.json))
       "path": "product.vhdx",
       "url": "https://media.githubusercontent.com/media/WSA-Next/wsa-next-file-host/main/product.vhdx",
       "compression": "7z",
-      "archive_size": 123456789,
+      "archive_size": 621530717,
       "archive_sha256": "<64 lowercase hex>",
       "size": 2071986176,
       "sha256": "<64 lowercase hex>"

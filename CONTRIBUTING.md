@@ -117,7 +117,7 @@ Manifest:  path = WSACrashUploader/x86/msvcp140.dll, compression = 7z
   "destination_path": "/",
   "total_files": 192,
   "total_bytes": 3938132100,
-  "stored_bytes": 0,
+  "stored_bytes": 1215582274,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
