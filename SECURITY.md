@@ -9,7 +9,7 @@ Do not disclose vulnerabilities in public issues, pull requests, or discussions.
 When reporting a security or integrity issue, please include:
 
 - Description of the issue
-- Affected manifest entry (`path`, `url`, `archive_size`, `archive_sha256`, `size`, `sha256`)
+- Affected manifest entry (`path`, `url`, `archive_size`, `archive_sha256`, `size`, `sha256`) and top-level `destination_path` when relevant
 - Manifest version and repository commit or branch
 - Steps to reproduce
 - Potential impact
@@ -31,6 +31,8 @@ The file host is a static public repository with no server-side application code
 
 Payload files live directly at the repository root with their original relative paths and extensions. `manifest.json` has no root prefix, so each `path` unambiguously identifies the downloadable file and the installer destination path.
 
+The top-level `destination_path` anchors payload writes to the folder containing `wsanext.exe`. The installer must treat the leading `/` as that folder (not the drive root), reject `.`/`..` segments, backslashes, drive letters, and UNC prefixes, canonicalize the result, and refuse any path that escapes the `wsanext.exe` folder. `/runtime/wsa/` may create nested folders only inside that anchor.
+
 ### Layer 2: Per-File 7z Compression Metadata
 
 Every payload file is an individual ultra-compressed 7z archive renamed to the original filename and extension. The manifest records `compression: "7z"` plus both:
@@ -42,7 +44,7 @@ This separates download integrity from extraction integrity and prevents a trunc
 
 ### Layer 3: Download Verification
 
-WSA Next should download each file to a temporary `.part` path, verify `archive_size` and `archive_sha256`, extract the single-file 7z archive, and verify the extracted file against `size` and `sha256`. A failed verification must be treated as a failed download and must not be installed.
+WSA Next should resolve `destination_root` from `destination_path`, download each file to a temporary `.part` path, verify `archive_size` and `archive_sha256`, extract the single-file 7z archive to `destination_root + path`, and verify the extracted file against `size` and `sha256`. A failed verification must be treated as a failed download and must not be installed.
 
 ### Layer 4: Transport and Repository Controls
 
@@ -66,7 +68,7 @@ The payload contains Microsoft, Android, Google, and other third-party binaries.
 This security policy applies to:
 
 - The `WSA-Next/wsa-next-file-host` repository contents and documentation
-- `manifest.json` and its path, URL, compression, archive hash, and original hash mapping
+- `manifest.json` and its destination path, path, URL, compression, archive hash, and original hash mapping
 - Payload files stored in the repository or through Git LFS
 - Download guidance consumed by WSA Next
 

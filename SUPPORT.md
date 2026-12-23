@@ -44,9 +44,12 @@ A: Manifest version `1.2`, architecture `Universal`, stable release channel with
 A: Compressing each file separately reduces repository storage and download size. Renaming the `.7z` archive back to the original file name preserves the destination path and file layout expected by WSA Next. The manifest marks every entry with `"compression": "7z"`, so the installer knows to extract the bytes after download.
 
 **Q: Is there a wrapper folder in the repository?**
-A: No. Top-level payload files such as `product.vhdx`, `system.vhdx`, and `AppxManifest.xml` are directly in the repository root. Subfolders such as `amd64/`, `Tools/`, `WsaClient/`, and `Licenses/` are also directly at the repository root. There is no `WSA_2407.40000.4.0_x64/` folder and no `root` field in the manifest.
+A: No. Top-level payload files such as `product.vhdx`, `system.vhdx`, and `AppxManifest.xml` are directly in the repository root. Subfolders such as `amd64/`, `Tools/`, `WsaClient/`, and `Licenses/` are also directly at the repository root. There is no `WSA_2407.40000.4.0_x64/` folder and no `root` field in the manifest. The local install folder is controlled separately by `destination_path`.
 
 ### Downloading
+
+**Q: What does `destination_path` in `manifest.json` control?**
+A: It is the folder where WSA Next writes extracted payload files, relative to the folder containing `wsanext.exe`. `"/"` writes directly beside `wsanext.exe`, `"/runtime/wsa/"` creates `runtime/wsa/` inside that folder, and `"/engine/"` creates `engine/` inside that folder. Every entry's `path` is placed under that destination root.
 
 **Q: How do I download one file?**
 A: Open [`manifest.json`](manifest.json), find the entry by `path`, and use its `url` field. Normal files use `raw.githubusercontent.com`; large converted files tracked with Git LFS use `media.githubusercontent.com`.

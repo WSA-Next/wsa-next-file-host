@@ -114,6 +114,7 @@ Manifest:  path = WSACrashUploader/x86/msvcp140.dll, compression = 7z
   "architecture": "Universal",
   "wsa_build": "2407.40000.4.0",
   "base_url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/",
+  "destination_path": "/",
   "total_files": 192,
   "total_bytes": 3938132100,
   "stored_bytes": 0,
@@ -128,6 +129,10 @@ Manifest:  path = WSACrashUploader/x86/msvcp140.dll, compression = 7z
   "files": []
 }
 ```
+
+Top-level destination field:
+
+- `destination_path` - folder where extracted payload files are written, relative to the directory containing `wsanext.exe`. Use `/` to write directly beside `wsanext.exe`, `/runtime/wsa/` to create `runtime/wsa/` inside it, or `/engine/` to create `engine/` inside it. The leading `/` always means the `wsanext.exe` folder, never the drive root.
 
 Each `files` item contains:
 
@@ -145,14 +150,15 @@ Each `files` item contains:
 Manifest and payload changes are maintainer work because they affect installer downloads. Follow these checks before opening a PR or pushing to `main`:
 
 1. **Keep paths root-relative** - `path` must use forward slashes with no leading folder and no `WSA_2407.../` prefix.
-2. **Preserve every file individually** - one 7z archive per original file, renamed to the original filename and extension.
-3. **Do not change duplicates accidentally** - duplicate base names such as `LICENSE`, `msdia140.dll`, and `vcruntime140.dll` exist in different directories.
-4. **Record exact sizes** - `archive_size` and `size` must match actual bytes.
-5. **Record both hashes** - `archive_sha256` for the stored file; `sha256` for the extracted original.
-6. **Encode special characters in URLs** - a literal `%` in a path becomes `%25` in the HTTP URL; the local `path` keeps the original characters.
-7. **Use the correct endpoint for LFS files** - Git LFS files use `https://media.githubusercontent.com/media/WSA-Next/wsa-next-file-host/main/<path>`; normal files use `https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/<path>`.
-8. **Summarize totals** - `total_files`, `total_bytes`, and `stored_bytes` must match the entries.
-9. **Do not onboard third-party files without rights** - confirm redistribution terms before uploading new payloads.
+2. **Anchor destination_path to wsanext.exe** - `destination_path` must start with `/`, use forward slashes, and contain no `.` or `..` segments, backslashes, drive letters, or UNC prefixes. `/` writes beside `wsanext.exe`; `/runtime/wsa/` creates `runtime/wsa/`; `/engine/` creates `engine/`; omitting it defaults to `/`.
+3. **Preserve every file individually** - one 7z archive per original file, renamed to the original filename and extension.
+4. **Do not change duplicates accidentally** - duplicate base names such as `LICENSE`, `msdia140.dll`, and `vcruntime140.dll` exist in different directories.
+5. **Record exact sizes** - `archive_size` and `size` must match actual bytes.
+6. **Record both hashes** - `archive_sha256` for the stored file; `sha256` for the extracted original.
+7. **Encode special characters in URLs** - a literal `%` in a path becomes `%25` in the HTTP URL; the local `path` keeps the original characters.
+8. **Use the correct endpoint for LFS files** - Git LFS files use `https://media.githubusercontent.com/media/WSA-Next/wsa-next-file-host/main/<path>`; normal files use `https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/<path>`.
+9. **Summarize totals** - `total_files`, `total_bytes`, and `stored_bytes` must match the entries.
+10. **Do not onboard third-party files without rights** - confirm redistribution terms before uploading new payloads.
 
 ## Validation
 
@@ -161,6 +167,10 @@ Before submitting a PR, run these checks:
 ```powershell
 # Validate JSON syntax
 $manifest = Get-Content .\manifest.json -Raw -Encoding UTF8 | ConvertFrom-Json
+
+# Check destination path schema
+$manifest.destination_path.StartsWith('/') -eq $true
+$manifest.destination_path -notmatch '\\|^//|(^|/)\.{1,2}(/|$)|^/[A-Za-z]:'
 
 # Check counts and totals
 $manifest.files.Count -eq $manifest.total_files
@@ -213,6 +223,7 @@ Common types: `feat`, `fix`, `docs`, `chore`, `refactor`, `test`. Keep commits f
 
 - [ ] `manifest.json` parses as valid UTF-8 JSON
 - [ ] Manifest version is `1.2`, architecture is `Universal`, and no `root` field is present
+- [ ] `destination_path` starts with `/` and resolves relative to the folder containing `wsanext.exe`
 - [ ] Every entry has `name`, `path`, `url`, `compression`, `archive_size`, `archive_sha256`, `size`, and `sha256`
 - [ ] Stored files are at repository root-relative paths with original extensions
 - [ ] Every stored file validates with `7z t`
@@ -226,7 +237,7 @@ Common types: `feat`, `fix`, `docs`, `chore`, `refactor`, `test`. Keep commits f
 
 ## Documentation
 
-- Update `README.md` when changing manifest fields, compression rules, or repository layout
+- Update `README.md` when changing manifest fields, `destination_path` rules, compression rules, or repository layout
 - Update `LICENSING.md` when adding files with separate upstream terms
 - Keep security reporting instructions in `SECURITY.md` current
 - Use relative links for files in this repository

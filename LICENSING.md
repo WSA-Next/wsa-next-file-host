@@ -19,7 +19,7 @@ Where a file-level notice, component license, or payload license identifies diff
 
 ## Compression and manifest metadata
 
-Each payload file is stored as an individually compressed 7z archive and renamed to its original file name and extension. `manifest.json` records paths, URLs, compressed archive sizes and SHA-256 hashes, and original file sizes and SHA-256 hashes so WSA Next can verify downloads and extraction. The manifest metadata is WSA Next project material; neither compression nor manifest recording changes the license of the files described.
+Each payload file is stored as an individually compressed 7z archive and renamed to its original file name and extension. `manifest.json` records the destination path relative to `wsanext.exe`, payload paths, URLs, compressed archive sizes and SHA-256 hashes, and original file sizes and SHA-256 hashes so WSA Next can verify downloads and extraction. The manifest metadata is WSA Next project material; neither compression nor manifest recording changes the license of the files described.
 
 ## No additional grant
 
