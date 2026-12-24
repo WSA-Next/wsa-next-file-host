@@ -42,6 +42,8 @@ jobs:
           EVENT_NAME: ${{ github.event_name }}
           EVENT_BEFORE: ${{ github.event.before }}
           REBUILD_ALL: ${{ inputs.rebuild_all }}
+          SIGNING_PFX_BASE64: ${{ secrets.SIGNING_PFX_BASE64 }}
+          SIGNING_PFX_PASSWORD: ${{ secrets.SIGNING_PFX_PASSWORD }}
         run: |
           if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$REBUILD_ALL" = "true" ]; then
             python3 scripts/update_manifest.py --all
@@ -58,12 +60,13 @@ jobs:
         env:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
-          if git diff --quiet -- manifest.json; then
-            echo "manifest.json is already up to date."
+          git add -A -- manifest.json
+          git add -A -- '*.meta.json'
+          if git diff --cached --quiet; then
+            echo "manifest.json and metadata sidecars are already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add manifest.json
-          git commit -m "chore(manifest): sync uploaded file metadata [skip ci]"
+          git commit -m "chore(manifest): sync signed metadata and versions [skip ci]"
           git push origin "HEAD:${DEFAULT_BRANCH}"

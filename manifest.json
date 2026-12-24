@@ -2,6 +2,11 @@
   "schema_version": 1,
   "name": "WSA Next File Host",
   "version": "1.2",
+  "signing": {
+    "scheme": "wsa-next-file-v1",
+    "algorithm": "RSA-SHA256",
+    "certificate_sha256": "ada8ed0e09111719af946a8544352a015a3884fab83a169050007f7b17e0ec01"
+  },
   "channel": "stable",
   "release_name": "Stable Release with Google Support",
   "android_version": "17",
@@ -30,7 +35,9 @@
       "archive_size": 188,
       "archive_sha256": "5654ff6cbf7e0dcfb24387962d0e054e971f652915ce46a2cabb579848d6dcf1",
       "size": 46,
-      "sha256": "9a58d7d719c65aef29999ebfcfbc3e571591a2cd243a3073e7bd6894885e5e31"
+      "sha256": "9a58d7d719c65aef29999ebfcfbc3e571591a2cd243a3073e7bd6894885e5e31",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "jzAKlke4GUOAAIBmCAt4H2fobNi1qhNWHH9tnA59pD/cZGSwCWfYOfPD+VeUyLhMLaRxj6dtLI9h8vxDTjce7eBx5kE2LVH3Bs1yEQm5H4BRTpj0Yivor2XIJHj+8/uOXOJkmP/hm4bIdaB9lcqKQhLSosre98chl6VV4fKmJ4Lf9yNgL8uEUFpeHIsHTLyTpTEXS/D0xaRt7fsy1k1ANv4UXdhpc6LiSO4mRRvuaQDRJpwpbHjQQlDqgFm/vHMQfhaSadEr4dbZGllpAGlPmq20X4UoxUCW/rY0r1I3k9j50QeK4bziSjUyXtXeV1qrgQUWrfFYsnMDBcuFBJdX96TLEC27Zwx2qParHLFoqmXz+UzMHG3fMtxriXXu3NYuEMgwsVvQURVMUQ8MsbldZGIFFvrnzjF/FjQVxIx9rYmIkyeDPiCpKLxo2XC5VRj8Ha63yi+P+X7Z4gweCfYGzxH6UztwKYnY2KEnH5lIiZvlwBrYtLrj/GWVfttCh7YC"
     },
     {
       "name": "appcompatdb_schema.json",
@@ -41,7 +48,9 @@
       "archive_size": 1516,
       "archive_sha256": "71361ba7ec86d4c20fae7cecc21150dbb4d17fed8e1fe59f31f2b843949e4ebd",
       "size": 8851,
-      "sha256": "23a43da74b2a44b9736e7a775630c0e37765886de5678f5e83d9284a0f6c0530"
+      "sha256": "23a43da74b2a44b9736e7a775630c0e37765886de5678f5e83d9284a0f6c0530",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "jUA+v1ZVh3Cus5GcXkZa+/5ARbhl/2FDVPL96NETAvpIcyOOGxhYHtYvLJ+5Yn4CF+72An2AG3+V+gjRJ25udKDkwS7pJknoGvnwEzVAqmTAJGuot33sU0Hp7TdnLed/MfYgAwFF40Nw0NXie1WssNPfS6f0PsJkxVdE0vQvBieeKZGGoaAYhdB1YJLKtmqCz8BEmtJOwkOW2owFhtuBI7pSxr3vm45t8TAbUe+gRkRPbbjgrFPu370g9a+akE5A2MjTsj/mqZuwFjsLhYqInGqCckIcWOEyqrUul+shAK3RMRbjcZwQ4zs1X/Uf/SZy1D18EToXJD3NeFhbNMisb/5YSOX8ImZypB+T/w6LxzoqpjFxblEwZHP/mpmtJJss61JXxn6UJVsrpZMdTiDb5I9wxP6JJ7QmYoooqtgvRihekBSSxCyjuRV41ZfZyzpntgVb5XHwZQgtw83opS0fFD7UUUEgfVFlA4S4aOSXuH2Z51LHFbhYHYbkSw7MslB8"
     },
     {
       "name": "AppxManifest.xml",
@@ -52,7 +61,9 @@
       "archive_size": 3778,
       "archive_sha256": "6c118768c1b5a7ee4236ae01b044bdbfa4df0a6ff04b5a8178c9e9240e26eae1",
       "size": 16280,
-      "sha256": "bfb8303d7a554c44e50ec3665ff2bc1c3c635374cd2d28dd17f6400fc2ed0709"
+      "sha256": "bfb8303d7a554c44e50ec3665ff2bc1c3c635374cd2d28dd17f6400fc2ed0709",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "TAX9WpNjDXbcCuLv09thFxCspa9toqU12dlYaKEEoMUB2nmdyALbERCxgHFK8RqRmfebxolmmADefWHWfAgyKs3VZGKtneo1ZbK+gd4/Vm9vcva/CgAqUjGVSZGNO5IyueLqpq7J6PhlxczQBiFW9aTFR1x82WOcUNZI7bFeB400mG6J5fpV6Qn266JBXOkoWQrZXhK3x0LfVW4xsx7D0hAxsvGgM42UtsPEHnqMcdf4jfEtXcmmZTp20y5xgdjEW3SCOVTyOvjNxjq/oOjfoPZfpd71dXODB2UiNGEPYnG2mszCa2SO/uSSMquh2q0Y9i0v+hDrSypdkJdQ+HND/h5qRu0McBPpQmhn2coHGv48betombZmV4mimzlgp91PMTEUl5x39vukqh0eDSvjQPGtqGT8G1L3Io03S4QJaU/tZ5YOAfe/kA28VlYG7sVueZlUCluXWwdi9T+ExZ1sbcfvqhMgl4cHuK34g2AW47I721Z9OfMN0nS3XoHonY3z"
     },
     {
       "name": "classicAppInstaller_WSA.sccd",
@@ -63,7 +74,9 @@
       "archive_size": 8651,
       "archive_sha256": "8cb1128d0f8e7f053d7a2757793488d7f2f3d77b5497faa6d2f7550b505e10c1",
       "size": 15329,
-      "sha256": "0c2b2a84882758836cdc97e89864c318b8d6fad7c62cabe79e1e141f13d1d2c7"
+      "sha256": "0c2b2a84882758836cdc97e89864c318b8d6fad7c62cabe79e1e141f13d1d2c7",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "XVh87Iy4dEc0cPN5BHdRH372vq7syXFEIoH6+/5u/RJ19Qeb45fu8f01k0Ag/m28wnN+TVUSop4t0QEIYuYL8v3UN3Tbrwfm92mZz4UBBJuv08j9Is3h9x1f9idVVJgBbCziYQl+wpiFBuyqS+LWKmGsGhWJPMK+mlzKC7TT5XSZ0RCJkM7zc8Zql2zQW8oLC/3QZnCYPwb2Bbvi79Pb165w9O4XCTtd35Do9KjQtPSeFC1lfUCJ0Zd0W9CGcd+ylCHlWGqokOCYt2747BA8RD1jBOZlxgCVwcwbJIFCI1Mb7sJcjSCL43sWC4eXgR2LKwhBshyP8HFcOUOKYJ6CdPsd030yPpVWHCm97t5l3zY9G7SSFyNu8KdVSGK8m8bnpx1YJzjNCgwQU49lXfcJiGGsPy4lTOvcL4xLrFz/AEeY/yMsUfaWg9KadInzpNvVHm8M4hIqf5f37jfxyNTh7WGQWl+t//Vxi0x1Y/3NdkyHvbci0WIDeBZNU4I543Kb"
     },
     {
       "name": "delegatedWebFeatures_WSA.sccd",
@@ -74,7 +87,9 @@
       "archive_size": 9873,
       "archive_sha256": "dbaa2ff45d505525ca2cd5d9e300788311b2280dd66e4e0a809e443e6628bdb7",
       "size": 16807,
-      "sha256": "16431ed869fc51a7f6afd3186620b0deadfbe4a8fe1085293bac778799c79975"
+      "sha256": "16431ed869fc51a7f6afd3186620b0deadfbe4a8fe1085293bac778799c79975",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "mTszW8fjEjwTFumUTxY6t1l0lQBjzQeo6nzdtT6laxA9nNqjzXjXM7R+pXZw/C4/XstJPI3NY0uOmHO2fFlsyqqgBKlhATXcJmkm1Ab87mUBU0asrD2y+oqiSFrbiV+BdEvcmGiORpjFHWb7Ih8aIkpS4a+lM6TTep7e8ZQkBh0YO7PL6+49HSdpLoB3+Y2BsgHffcQpTpKigB2tIljKP07nmD5szy7PrlAM/j5iXh0kRlYsAZke2f/CwPlcoTqGBY4A7QOxviffWV4uoTcaps1AN3KZgK1GNhZCp9LnPqTHx4wmP3dzUWC2IMzD3SFrbKgRAyqBmF5uUzqr4Xrvj6vAWxYf8PshzjuF4z732c2e48EwCiEmb2LIhRBYfQm1hl4nmAuit8WoWIYWLX1KB0UMKimOj0nUL1pvYYT8YVBPwhw8hsg6DaOBKi0NP2PLNqfhxAcjz96edHXQM7P9xRHvQlQ40nS/YMmNG1vJV1GJmHbltZH5kOFDniDtHHGS"
     },
     {
       "name": "Dia2Lib.dll",
@@ -85,7 +100,9 @@
       "archive_size": 22234,
       "archive_sha256": "12733d1ebb6f15a714b2c85681dbf0aed04711b5c117ce2b26fb4901941492f6",
       "size": 59024,
-      "sha256": "6c4cac68010fe032218efe5e9fcf46eef9f77bfaa5f3bd33f03c5ff77d5a8fac"
+      "sha256": "6c4cac68010fe032218efe5e9fcf46eef9f77bfaa5f3bd33f03c5ff77d5a8fac",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "Z8ZoFvfGHBqxDxA8B3Uv7uiJt0NCFMjllW4BK2mz6E+yS0VG4YZDXtTCtxI6f1vTgnaMwrtDXyxYJ5f8osC26l0MPh9ippkXREHsSsqiFvT55AKZTJBo3PkIMEM/KETgeYt4L112mufB0ZmoZ7FFJIyMxLVvxvmXiV6ZpwLrOdRYV2AXGjic1mwbiW+qH/BAVo7XaaeeMer3/cK0lNKTXlzpLWvHFsp3DPWOmEQdO1LJn7/iVCWkC6x9P9ZoADkmVz1WvAzH49y8jqB+bIj4S9hHIKmGhxwtsz5l07wruSfNDYfPr4OsFKxDhc4caQ4fpl3huutII7XpJVsiUlc8m32BemnFxeYBpBOmpDgNpcwZw+qvDvHrc7v2BTW7VJzcwUhWOlcVEset1Re7+J+vm2oS7+IlNX/HqnLpkcMZCFD1yj/ZWTA47bG8/beVzx8EMlx1OUHeYkH5ZdBoCtPezKu/YEhOVosK2M6lX6IdmYSdFZUie/wTGIV0Pc9oC7WK"
     },
     {
       "name": "dxil.dll",
@@ -96,7 +113,9 @@
       "archive_size": 430731,
       "archive_sha256": "3766a4737154cc3467fa1141208cf59efd908e5ab78274491784ec721b5280b9",
       "size": 1360784,
-      "sha256": "4a0e08cce619dd2b84dcae32d401c1d645ca6d83771176d75d7f76824a289c92"
+      "sha256": "4a0e08cce619dd2b84dcae32d401c1d645ca6d83771176d75d7f76824a289c92",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "vNtOjPHM5PQ+Ga+SR+y8oqFCJseRT6dTXGuI73TC0qlGo26NFjob1SBKbn0NNzMZpuy1x6t+zjllewnepwkeAR9f6bYuFSL1Qu0GL1p17NvEpJUan1Pl6IwG8Q4E3E+WAG+BZwJvT442Xg7+Muc7GR//hr0sWBf8cB1z1HPlImTWhYQVrkbN5wiH5gtSaF7w6dFH1J8FhbvKIfddbNP5mefxLnRnzY2hQ7lI7jZeRufiOnxQavw5Q4m5chZo34bSIC/w0tBJ5miCZkgRcouNPWm7FWgvFfkup00q1SFbxL5ZDo+rtzlEkSZiocVAGzTreqs2OM3CobL1Fh+LNtZ4r9daG4MhN02BGOxF0wbXuB/3dzOM/HVW5v6e02/qUoYfDHgZT50n27MmtNtF7dYIQK2AdYlUNSCBMFF5IIc/YYu9nJSaTvpbOPVPP8xljqcMusbhpGvKgXJAzw5GA/CrwpyGzcO/5WLr1b6DgUK+fkqTZR2w/s2sOaey5UyeWbt0"
     },
     {
       "name": "filelist.txt",
@@ -107,7 +126,9 @@
       "archive_size": 631,
       "archive_sha256": "cec12a5e6c13d397c11e7f12ccbfd48f489431d9b24782276308264e040c57e4",
       "size": 867,
-      "sha256": "2102a6657029103e316db97a09c1fac1aa3f3be42b250cbe9cc8862c183411f5"
+      "sha256": "2102a6657029103e316db97a09c1fac1aa3f3be42b250cbe9cc8862c183411f5",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "uH1oXN8iGhGcIytAbUdXZ6XgD/jYO6Nbllfu+eahZ/fhM5/lSwkdmMf0KfnMyFy9VvmF/a7YGMGjf1N+o1MHVogswuKAbZgpHeEWyFYuLbu3izvxENVDhhmQIM5QqU5P5DdFgm10eXspTwEHQE2N1SFghNX0tBlX/9oKGigwvXs+1zLXQBzbba9hAwQyml361YVE4h8pKYr6Bd4I+KBDOHDdwVHtdPDJ9W1ToFIGbMzUBxV/vXrNJSlc17kXQEd1Lir1pgSsxxryDyo9vCgjlEqkoEBMTVsP/Yh3GvSb/HpZZGvYIrB2TiqJcOg9zdhanOhksU6IquupvrJyZUklZ7SL5KlIIXfqNUbWJK8UKwOxIauQ1v8+skYHPokiKz2c1So6hmMGfxIf2ETPhGXAetMgS/MUqNQG07CV0Bu20srn7pzq9hjAmpFwgxxM3H9niA2exUEFsW2yWZmU/tpZWCdiyPTLOeuV0lBAp52cBeNsBaZq9gkq5R8xpC6bbMsz"
     },
     {
       "name": "gfxstream_backend.dll",
@@ -118,7 +139,9 @@
       "archive_size": 1115395,
       "archive_sha256": "fdc7b0751ced8bf90b4e3867ebf4ca0725b1df3cc308724b2f711ded9f33f6a9",
       "size": 6590976,
-      "sha256": "27714f31b4771a375fbf98e70e9018c207229c19630a44171e073865ab512778"
+      "sha256": "27714f31b4771a375fbf98e70e9018c207229c19630a44171e073865ab512778",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "Rk6yKRH3+6K9+V5XI1IslD2Yjk0XMcc65A/+zxwIMdE2S2qgQ1+Bsmlg7pTYIU5lvVSKcKyRaxUTyANyH5fFpNLn92og8m3xPjmS/zDcjDlK39Tn/c5oXvylKaFZEECpjfWi2Qal7v5h9LwRI09a/R3cRJsjBdFei2jEx1fzgxZu1b6TeeKTEgzRidNGM5Cx05DDR6soMi1vpYaFtYYrnyiJCEaVYCbkLWiJfEx3Mj9GHP+RFKyoWNgFWxNnQqj+jSi91Wr0PjTN+0dXW/fdBDmS8rZ4iLtpWfn3s10wvZYeyj/p2eQybKW/tUOaJnS1RqCNQcN1PfZkN2M7kkiZSC8cGYMX7gXSUv7V9zCUv9gLyczBogtQgo6bRug/P7nbnQUdQNiJb76awBBBBbstrvpG5B7t96+yThPkRvyKEmzh7akknnCuhwklKijVQ2IusRoZzUAHWs/mkmdwKbAf4LcIIek4WxqzdesAYWEBD5nNF09dqn81Lwh1QMiH4Bis"
     },
     {
       "name": "libEGL.dll",
@@ -129,7 +152,9 @@
       "archive_size": 87071,
       "archive_sha256": "1c122c5c17b1e586ddd7505608bf26f1589379a2a3d578eb29b832c55f802825",
       "size": 210432,
-      "sha256": "6be8cd4a2165b7e16782f9e70fd60a9645194cebfbd5fb343294815a49ddafb0"
+      "sha256": "6be8cd4a2165b7e16782f9e70fd60a9645194cebfbd5fb343294815a49ddafb0",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "G9teeszKzNmhZ2WSIqkeGAdUU8wFwxAxucRkyVn8jIo8tnRFoyLNBRMAMGqIXMmLP632yqJqE+MJZS9cakBr9r5SvqgpLvdCqJ9oV2xD5Cdv52Pb13HE8SEg8SNghH5w3RLIfVCzz2zYndkd/mxRaOAj9tpfZHof8irZKLO1l/3PSrEzAZQWz6MDzZbladIUtiWPHML3TasV/LLujzXcrYWv9rXcviW1CQRBeV8VhKRSol1wusO9d1xVE1RUlAmHZVM+BkvKGPMVLSmJIi6faq3k5GlTTGvUcaR+a15A7d7op7xmJTWxRONCYUvovRGWLPZtN/hAXIyrdtYfvbMaCYofJ+dFOCmNfdErFki96ZOr7CtFZuV2Pb70MWjDru6+PY/V5FH2REGGYh/2LXQXSvBjejaiPTkurDeDuvJrVFf8MQ9EXM77DcwWpWv20Xf6UBq8T93svKR+FtYWZ507jVrbPhFTNV1zpLi7ECQHf7D7VYMcHCYEBo2XlUQJXwHj"
     },
     {
       "name": "libGLESv2.dll",
@@ -140,7 +165,9 @@
       "archive_size": 1179613,
       "archive_sha256": "ff4c8e2fc550ca2d01cb95e7c715e85d4e9ee2b7cc8c7317716897dd264e053f",
       "size": 4237824,
-      "sha256": "06715a0b54a9eb80947c14cbb8dbddcf47049fc42aca3a1e8778caaa32d17477"
+      "sha256": "06715a0b54a9eb80947c14cbb8dbddcf47049fc42aca3a1e8778caaa32d17477",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "OVJodSgb7EBYR6LaEnjEDFLtt+uOjMsWPYb+QELHwqQ1Q789CtXka2YJkWbw5z9iSNVk3mU3WD342Lkc9LK/rTK9/yX57DZeAVnmQhkJUm2QMn4mrJ5NLUqC9JA7IJVV2BYwsw6+yHs9sfP/QZT0GS3uatV5GnXS6kJa97/sPHBuRv+aYRwPMatVGc06xzfs2eyQrWESYdHTPhelwKQIzxocxYHLBs4JFo2YKXW6qUXyk+8uN0pDKMavKvyzGo9Uj+Tctlg+pem8URHGuGJzEF8yDMbTcdbFb2JWHVuieiGRS+pDUIAe8z2Jxc2/mnOfSX06W5tLs3R4FpkaYUVsvV76IhcxHYXpTiBc1bhhzxBYQT1eoF9pLnI1E+maL+DoHttlC0c2H3wC7K/mP7+y0gNWh/pA6x8pYybllJbEciSu7NbBJ1UVY2XQudSv4SqcWvwcyw77qWwA5I4RRfVmdSp5QnDzbBlVlLwNj8vIPnGAna7xtjdcH5sEwRUETxT0"
     },
     {
       "name": "lxutil.dll",
@@ -151,7 +178,9 @@
       "archive_size": 20801,
       "archive_sha256": "0f3f4989c79cbea20fa561bafd24d1e96f56b9ecb330f28fcf85ae70bd5ba8f3",
       "size": 65536,
-      "sha256": "272a21164dca3b29f1072133859a9c7be6abddc5503056496dbc427558cb50bf"
+      "sha256": "272a21164dca3b29f1072133859a9c7be6abddc5503056496dbc427558cb50bf",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "fyrP+VL7Ixs7MUReaa1GZVFw7GZyekqbVdh8vE9eV+8tqpTpHOp/AeCF5/kGZp8tXC5qElPr04AGnbm6WsGVbfExKCkanQrMpIEYYTYKEKtswD19S0B/USMzR7LKU0ujjOlN1ZNzLxq+hP4JmC+FcIB0k15EHungTvdniY7gbLu4aRVFMHOkONrbWyKxKZk5tEf0OSlU6UdRuOWNTioCXTvQlE5mHwg1mPSnAgANo/0+qfXqSHHxWPW14ARZ4kKoXN4iwut2Pkwn3yGmrAWsvx+VVzKwrjAvnnbXYFn08k3oVI8ct+xRx5pErPbGnluK4ojxKPLvMP8b7PFCbR9zrURUscAZZMFX+RAW7dPuNsZltZN1QdE+XTqekrK4dqiv6h9xLfTdz8cXR4VGohyq9onppbesGoZ9PbG2aRtcEfUqQIqlVGaEqVLpVqTqyQ38eXS4LB87Ulbv538+eSSLOfKkNlDDvY0AswjA+NWxdyz5FVvSHyd9tgULjCIYMY2c"
     },
     {
       "name": "metadata.vhdx",
@@ -162,7 +191,9 @@
       "archive_size": 12987,
       "archive_sha256": "0c52743bf840a276c281004252f506e6ad9764291884d67860b364eeca26acb4",
       "size": 34603008,
-      "sha256": "ee0fee98d396ea0376bcaf50bd0d08c468402cd3a9a070695481da7f2f29a5a2"
+      "sha256": "ee0fee98d396ea0376bcaf50bd0d08c468402cd3a9a070695481da7f2f29a5a2",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "ACK4UoKcKk5X9eU/sJXwQIkIHDGHMruI7nd417FXioHIXchdQvSTL9/GD++Ks2K42KtdrPhnR0/Wxa4m2I/zrP2cs0I8+IPWwBFKHx90oQndydmcd17HMXq4X/Jh/eeYgVEfbbjCiyw8ixwnbq3TCqLMWo/OpN+wedCKsYJTHzQyVHII54Y+PFLun6Ep3+ifR7Q8jPlv0X5wFv074CADi/pG7oiuGxcUVYkn82aHqrq+VUATxzDBrdPFHhrNFNWT3V4PFlw2L4F5KlmqAqMt5askXLy5zwZWAtuNtryWLS2ILkDoDSitnqxrUC9V3ILRC9cxiRKB3rXdRNGNJEdnLAqMhDiiiTpMhcZt4A1KzU8o67TDNSxL+tIUMFGGpqqrpX1P2mDY9oew7H9BFywQVVWV6TijtrIkQ2NR7Ih8t6dHOtouNjQM/cMnsYyE4G8iUc4Z7+GE2GYcAwq914uxNsWUirah6lnkwbB49DMWaaqc/E9D9PALATJXgWvsxzFL"
     },
     {
       "name": "Microsoft.UI.Xaml.2.8_x64.appx",
@@ -173,7 +204,9 @@
       "archive_size": 4909048,
       "archive_sha256": "5c59a243e085893226c81de2b0094a108487d15e5645874d9b1e9ff75cd0bece",
       "size": 4932370,
-      "sha256": "2e7c2397d95f415ff97e26e3a63d52be4c2e4be3f885517e522b8e94e37b4fe2"
+      "sha256": "2e7c2397d95f415ff97e26e3a63d52be4c2e4be3f885517e522b8e94e37b4fe2",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "WYlvUQhuYfnnJkK6vFs+kwTQ2fZpVQZEQuPFHM4MbmLmzPmHmmunPgfz/ZF/VunUYRHTo/0k9lwLW6DEpnnHgqcus5GJBNWmnxM6oNMxzL22edhF3t5EuuuKTKtQV+lOWmOsMxPJvKQYjwqu2b8bOVSUQA/pNVBbXUS0uRs7ncNG62IioxWnbZl4CBVsYbN3+rtYzJ4OCwvtS5gavdpLiTK4z9b6pB5VbrDbXhGdeLhrVycg5B39v7gpDs39EiEFA4VcrTThny/WewOGNA6QU5hu6M1BeH64Zx94REb+GxXx980C1yCftJLyhJjJxjE0OzBqXS/69hlm0gsMtMqIZTEjYHEbPkh9xEYKUzHzUHwNd8C08aR+faxt1+7u2WTYEoPC6EmJ231IabUJZ6MuE5W5xQAW8RcgVHoQL+bUNBzUfcCEBlfmV5HgGvRMT2X4O3CwKM4yUItluRiLBYSFDn+HxoWiqPQUn31beN3wT+ok4zerms44NxRwPahHb+qX"
     },
     {
       "name": "Microsoft.UI.Xaml.winmd",
@@ -184,7 +217,9 @@
       "archive_size": 70291,
       "archive_sha256": "806368c50cb7dcb2de6c32a628706572cb5a51dcae3ab0a95ade31a8ad5b1552",
       "size": 295824,
-      "sha256": "90c873456a9573cd5d8e766170368755ab7a93c3cc0cda064e1e9d8e1c3e4211"
+      "sha256": "90c873456a9573cd5d8e766170368755ab7a93c3cc0cda064e1e9d8e1c3e4211",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "fULUChBDxZJjWux36W8lKuWrHZG9GQKw3WiTUdBWnF3AQ8IF5EiQn+qnYPEVpWZsdtHiiW8vXg2uwvItYLHoSYOSgDF2rNfxWwPyKhFVi66O8RYd36IZTcgEY7rfdvGWhCguqqPxKs3T+fROIPnX8O5P1578JugAcLSi8xekXES84vdemKX1iCZHpKR3mgLqS1iLXxKHtYT458nktLgyjBEBMMZfWgdBr0IsRNZyTwWeaXjx93Yrv7GqipX1lWdOg0375MILm/ByAMkMh86KlPhvJH1uS0/2w2lBUu5ik9V9HxnHaRgpUOWXOQ2599Otyuyt6DyM/ZXxKOIifnqhZ0KVbDmvPX4y5ze+ryXEsTN1HPimEyvR+SbbGjH596ujE6gbLkjWMobm3yq30VSLbClWEIp3fDzHzg3S7rMX/xP/GKJpmIEIX1A7kuqPTWt5XqT5Ir8G/uguSV+MPWNb4rJpBwXtfZZ86SU3nQ6lXuTb0MY7fitRCgO5hQKZmljm"
     },
     {
       "name": "Microsoft.VCLibs.140.00.UWPDesktop_x64.appx",
@@ -195,7 +230,9 @@
       "archive_size": 6748665,
       "archive_sha256": "09d0a8a66ac3e90a08da9ff7a1c47159067a34b45c33bef5008d586e4fdeafb3",
       "size": 6757465,
-      "sha256": "077a3d1a5d0622bd3004dca85f5e192d6e98ec79b83d4aa06766759ea6c09c3d"
+      "sha256": "077a3d1a5d0622bd3004dca85f5e192d6e98ec79b83d4aa06766759ea6c09c3d",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "NwGPOo7CK8vUlMeOQ+WXcA9iyqluTC/AjBziJ2mXKM2uB2hhNebGTMhKSd0Ygsk65e66HX/XYznJck86VF/pmHAjGtosLs0WHsyNw3vSYyTDjfjsHtSRb7JfXIvFpY5KRWMc9IsDi3/LbAq0qwduxo6FExHpZm0iOo01e+KXK7KsSNPzIeBuXkKAVD61U3R2rg6h0VBBh4wdWpAZ6uWUmkf9nIoWA/rU2XrEsR2LYp3sm47F+4TYV/tf6B+4cUKfcvzWhLubSPMZYLhJd+i/JXlmy56Y95Q6cOt0fC6icp2IO7WcyUOcViRtrT8/JArNyypcg4/jb+zhr3voV+i0jBncQMBEdS3coVe6+nFiMNVVctmrbeFLWaDjMBzrrnybInDTMkXNcoU56woxAKRZh33MHX1SMP/5yyCySXumwJ6BK59zIvWEnAy3qP9Xl09rpWxnWs05+t/Segg50Q9ynZs9Mweh1XfiOnojmIWuBKylxd5BxRg7re4ymjYN8PGt"
     },
     {
       "name": "Microsoft.VCLibs.140.00_x64.appx",
@@ -206,7 +243,9 @@
       "archive_size": 895182,
       "archive_sha256": "240a3cc38d55405cb5f5d8289c532aae60ddaa8b53020a1022b543cfe6dcc3eb",
       "size": 896581,
-      "sha256": "9c17b521f9d690a1f504da5108ed6eec5669eb3a8fd1331eef43e40d84e74283"
+      "sha256": "9c17b521f9d690a1f504da5108ed6eec5669eb3a8fd1331eef43e40d84e74283",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "Zfedq9CPtYi1JJYEL+Ne4xDGgw8UFqSigC4mxUoHsaECzC+TshdSt4Jqu8chRoYXYwA5lQfwJHiDp/Pq4d27365nZKIlpOi4rNLzEyE2o5pOTt0GE77S8yhHnoV41Mk6bDxurlw9/RFU5ikTN+UO390CCAntVTIiPx5s75/FugcE0aadWHSDmV0iGsaC3g2pyrQ/CK5FpXFlB1nZ/jbOw/7rCoCOhgQBtdidGl8qZ8X/EitSYm3TYlQw60lllwIwH/AEYgWJVALNrwXxUppg4r6QVUhdWFYs/z0ecxZhtPn07x5GgU3UbLrRxdY5qjRA/BmMw64i4rJJ5jtdlKbPu1Djw6B11dhW73Atjo3y/8CxYvmUGaSQg8YYldjPUCxZRjOzr9CPl96kNkJpJxKwD/PFZuRvBowoVEOiH4UmeIxHnkMB9kpN9Rx6AkYaZ7wYOYHSN5ui9uwri5IYTXoGNvs4t6u4oOKa1AcNY1kSommTe+WpJZlRpSbQqBtW6BaC"
     },
     {
       "name": "Microsoft.Web.WebView2.Core.dll",
@@ -217,7 +256,9 @@
       "archive_size": 123319,
       "archive_sha256": "5d5adef7c27d772ba2f228c5325b496192bea62e5766d2e0dd9e98f4319c2a4f",
       "size": 551368,
-      "sha256": "06708678c7cf54c94decc71ff0a3f5950b06f782acdabc0949bf6d3304119068"
+      "sha256": "06708678c7cf54c94decc71ff0a3f5950b06f782acdabc0949bf6d3304119068",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "tgyr97lqAhyREVqASASe1sUxUsyIS+rAr0Vh02XtJI3tPprH6ZXoABnzHI6cYOHiAb080FS9TJ5cFYiWq/sOzqvaSwnMPaSRUihS5t1eehBROmW9UnyDK7/5Jgd+E65Ydsxs9NHiQDEZ0ZOzJM6mQ477xBKxbzPoCYOFGUsBnRHuZy/N+iAASKLF1RnF+PP8a11tab+irM/vlXD7Ylm6lVfKjrvqqI6l4lwRQQGbJdAtm9xfTx7rxwhH+cLkhpluDpKwJUAx1vlk5oHuGP1MPOvIIZiLnRpbGltjIIsPWF4UY+cICLBnhj2baDaVK9FVhY7Jchev0PudrKOdXXX8ybbCODXe6ckfPGpp7ed2zffkm8BOYyDwxMkEhIy4dLTEGxAboPYWWA5eNasqAD8fqQZ9865/YEmojHkiSqTz2ibBF+jQVuGPmahOR/3XWGpLod4SzA5vFl8L5rjUrSMLR0pTXrbIPEBfsBJj8RZY/SbiqNOnTEfwTueebJ89CIXN"
     },
     {
       "name": "Microsoft.Web.WebView2.Core.winmd",
@@ -228,7 +269,9 @@
       "archive_size": 30550,
       "archive_sha256": "258bbcb4535957d20bd444c4b000eee3de2f0aead3eac99984fd4d53b7405f17",
       "size": 98232,
-      "sha256": "29474f749c57a93f752acb7d57949c2cede293ca1cfe3d51a420875cb9bba5c0"
+      "sha256": "29474f749c57a93f752acb7d57949c2cede293ca1cfe3d51a420875cb9bba5c0",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "OZtC9JhtH5kaw0Uq8iIryLMuN//IsnYk5QCuJ4sHwlJKyrpNDzMFLagb6vhUozVcKNtPE63e6bZReJHG1I3lbBSJP9MaFMonSh4vpd+JkNcGKV1cR690u8+Hs/xFq4O88k+i/11JC49glomf2bSnKLYdujZDek4inUvKKv3tryzpKHxHPBJiOo/N7+gNyHv+Jkw4yalnB+N4KQrAiPxOI8zE8mrpa2X5Mc9RzbhrEBR1NR2cVEC/nkBJbJpAiFTVRZLiyy9oiPFcTOTq+Z/XJQfSsNLMSM+FWKDPnL+bqflix/WewrS6Lfj2k5Df1Fpb6S61EB7BEJbBM1XrHfoXwOuQJBqoVslmMzIgVO9KCTSm+xYvQsuLAUZS9I+1cuHPc7qcKWRj6nmBnqZ54RtLlgqWwphsEACfZG8CjxSFM4Ks24TgRBf2E+EJ5xWOFUJJnExcxSGXifUIWSTB/cw/bUPnPFvCGgLEYMqb39FDDaQD2pjtLRsdwRD/eNkEfx9A"
     },
     {
       "name": "product.vhdx",
@@ -239,7 +282,9 @@
       "archive_size": 621530717,
       "archive_sha256": "d942da6ca965a715c9eaf1a33e200d313a5729a594d992282b09626827a72ee1",
       "size": 2071986176,
-      "sha256": "b6f4fd84c77e4a0a380ed301edefdabb7c83c85f628ed09ed7a38aae8666ee1d"
+      "sha256": "b6f4fd84c77e4a0a380ed301edefdabb7c83c85f628ed09ed7a38aae8666ee1d",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "k6amQ8L97w3YgSwQEnIFkk2Z47RkhRUHxOgR1h2OhMrp/R/0oaPFdVimHAdQELFtXqsG1HWSTqr14+ckMbqFIyY+7YbnlWFutCWYGjrS97luVraUhVcNNuW85sAcODm54NSqbP1Rjdbqhb5X7xnNtAF7qjGhTg6wjQ+cqdTHKPOGiAjWbGOZ5HmXZ1VbIM2xpI8Kb8OOt6Imv8L/8+m2XdlxNXy/4TDEJMZewqSEtpuXkKyoeuOuKR8v29Q+RcNqizCzdebMbVcVsJ6MKA7W9I6pHBeNJ/faZLlMVBABcrScl8SW9VgH8TPAv9216pb74eVWR4gphxEQZFUwDVTvYQmxod1kcQySCvBIj2T2ZBgj2ul4TSHUjzpGIFGfEqB7ZhW9KsPMT/6B1FvFWPPfQHsyAUR0raMCTi8BdZliAZKaLECRFc+zJblhhrP1opay6Bp+VuPaOe7cbouxn8+GD0MA1G/q60NUNec+atoYIx85Ml0QTf0uEZbO7JxmQY3l"
     },
     {
       "name": "Registry.dat",
@@ -250,7 +295,9 @@
       "archive_size": 673,
       "archive_sha256": "7b856f1564832a3afe02fb246e0b3ceef08372f744e9ae36fd56f13947c0e21b",
       "size": 8192,
-      "sha256": "11769423ab30a8d1fa2f6e9edc0106e85acbf86b06cca6de612e9c4586d2f5df"
+      "sha256": "11769423ab30a8d1fa2f6e9edc0106e85acbf86b06cca6de612e9c4586d2f5df",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "hUc8eD+BLhW5xvxHQqERvIf57uAhmgFVG87At6jl2GHj+3J30WVU7IHz946I12eP/xy2Tk7UHHJnOshIDyinJruiAp00P1rSQnLAnW01CClt1RNE7yrJWpbVl/Cz8s4E9B3UDXlYzdS9lqHTnRbL7PLaxrbTi9xZTxP6Xx8u6DioKwPvbqqhqKzi34uPo4/7+W/KC7tDPS+jxBajMuxa5wHsNosP+GRYr5nAVGDB954/CwpMhRUeWjCebuVtbpfvH22RD/iVhV00Y/ZkRD9Rqy84H/QXD+G4z1W+3gDj/BcYCRq1KZJI1T+cAJvD52nGH7BAJEsRgGO4U/XIYx8BXukj0kG3xwXfDcVy3ghzSxZ4D/MDlZZ8EAFvXkwNUOPK4qcxbe9EY4LYm8AVY82DhVUDiNTRHqDDoLvIybrcFUxJQhaBF1b/6vcYQnhiiKUTAjnf9gGk9KR8DkCVJeyNWdMYkPs629aFoRQs1372ygCe26QAGWfx+cJC2PD/Ph77"
     },
     {
       "name": "resources.pri",
@@ -261,7 +308,9 @@
       "archive_size": 261743,
       "archive_sha256": "585ad570d8b124d12e3c26b711b431c06fe64d198fc5bbbea79edbb6d424ce8b",
       "size": 1094888,
-      "sha256": "6a8c79e397e2043fd8eff5b2654327327474466a17ad62df941c43e56669c1b3"
+      "sha256": "6a8c79e397e2043fd8eff5b2654327327474466a17ad62df941c43e56669c1b3",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "MRdCGhiWXHur4+YIyY+KRDnEUzNTB6kgBjZCwtykWiafwXTldYuy488ju7hmUZ0eG853OmO/8DRSBcXGz9M1WoHjtMIbKAhznTxvqUhmFwLCpiPbRFDilecKv92gRvG6YDMamo96PQENS2flgrpuuTnuRVjxcnlJms6gvZ90gOkI8ODKdJQOVggX+ilAjeOHC1LqcSB9yrgNPqEAVOpCOFuZQKGD8VFUOHgp1m7TnvIYdVxrX0dklBaYldRL7Idk7oV3M16UjPERScDMcdubF76rL886tKFmH1WtdVQvH7WS2/vGypFkaAW1iQJ2sijFRnfiJCiRfdq8Eq4iqbtubWBZuc0al8e2XZ7dh2/uE9Z4lpeBZ9WVVqOJiGLkEnFRIFsBkuG0lC+o9+Rhmj+DUPh/tr67ZhNxtzu/7jXHG43U+w3UudEoEZGS7sI4CpW2jJBGukqGCfQ1ZbMr+b0bSGxT+9Cw3sQD1x8ig59h8XfsAs9RalbuaO6AJavNCC8Y"
     },
     {
       "name": "system.vhdx",
@@ -272,7 +321,9 @@
       "archive_size": 405087184,
       "archive_sha256": "23f159c62760dc1b05151015814746a0affe701999e87645dfc3479d9cd668d7",
       "size": 1098907648,
-      "sha256": "769e90a2fb3e1c876a3691755a51284d3508738fcec46e12a973093fa51bfae2"
+      "sha256": "769e90a2fb3e1c876a3691755a51284d3508738fcec46e12a973093fa51bfae2",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "rtGZnlP6CJ+31FkdEncvsetc9KZDQOMw7ZpckQE//ZB9flGGgwpC1/3KoqufXoHFNEIfdNCSKwF9nOsYIJ1PuWjYk3/lHasinGxCGbzjRV/kzlt8nXGjw2gjRqQNPiI4kvQBHxOZiniILWTgsmgEsSdp/E+O9JieLDxj/UkHkJQSa7zqx0twUQcxhyXkkQns/xnFYihDOWua+dTjFMfPauQ0n/cQSh6yrshXckei5g4tf9ceUyhZy5gyBkJy2yWAxBqBxDGEMng0wrihqs6Z2WT75HGkjKmCiPqv7yCZoh3TB8UX6r8bejgszAz63ICIMV6qCy9vcv3BjvDbabdXUmGdHtFwFlbyYO8z4F4k1vO8oSrNNpbtUGQ383ozugurMpGpHZr85ykU616QW42Ut8mhacXFK2CA2N6NLZc1FyszVYtQaJPaqXxd1j8R0jlWgqioFdQwlXk01k3rZyFnlI9LlD1SsYLyMKj+PizI/xD4ki8zdrmL9to6PYQhHws9"
     },
     {
       "name": "system_ext.vhdx",
@@ -283,7 +334,9 @@
       "archive_size": 74863110,
       "archive_sha256": "ed757da597864cfcb508c69cfe66c57cd107503669cc48167356391ac3be7822",
       "size": 301989888,
-      "sha256": "58af9221ccf6df76b1556a4927b5b29a6d5fc5eac1e72298bbf9670ed9b36cd0"
+      "sha256": "58af9221ccf6df76b1556a4927b5b29a6d5fc5eac1e72298bbf9670ed9b36cd0",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "R1+QPOwXJkt5tbaZARw/xUan698emn5PS3IM4huTIZL4Z0idVR3gh2XbiLXXxbRkzLtnNRvej/LXLHOC7i2oCDWlzq4iek+IRuQiWWvrTWnobNbuPzvK9RHb8OJCsP2FvDqMevdgiCCrpHfYJApWdln0aHfW14qkw7AIiLsXFd9zi5NSIzwGqUg+URaFhODJroEIwaLE3eMXaD2XfWId45f1zpkoX991U2xBpCmZRNaVqZtGYTaTdsDPUGbVQFqeO0BXEXK15VRhC2PF12V5TenTr1rZAw3vocd7ya/31BemTnxb5+sLa7ihyvJPH0cdeiv0YyUe+kX7UfPuFwBYPwqyOs+YC5oA2XkLpPHV6GPokUVM49wLmu7zLLgcJ49fUnx32ed3sj6/jQaVjWHGC/V5v/UZ0fPzdnmA4Kz2rC+dbhhdHwqnIpnpWXA90pZ32N08HBYPVCz2PXZRZbqK6U79RIWVJmzssytANGsA0eNtik/PILYthp+ftyBeVx8j"
     },
     {
       "name": "TraceReloggerLib.dll",
@@ -294,7 +347,9 @@
       "archive_size": 12578,
       "archive_sha256": "646a7a9050ba7a9b2d45a3a8af54b4b7097770fab6fa3cb79a294475273d3b96",
       "size": 23216,
-      "sha256": "6830c0f1d3f3c17719181e73dd5cfa8ccbb3f3c575329d2120576545103467b5"
+      "sha256": "6830c0f1d3f3c17719181e73dd5cfa8ccbb3f3c575329d2120576545103467b5",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "Mictel2Q4nk7M2LH6DQ4PJIajsgF0k3X3+2SJCEKaztFNMEqqYJLqYQYQdiditXCXZT/ccE9K26xGfyGcVDtYtJdlFpZ6TuXTIBeraF/mJWJW+4CexxTHpsw9b6v/9pixkpZGtiadgRRnwcMFr5pEcGcArnjQp/JbwbfGnh58Eo253yFkaXoFnYFH4UOtwEppEMxNlkgsjvyukQxHDiZESjd4LcNCt60gDKDDOA6sRRJ3RK+MaXOSE/UuV9g2swiUBN21xK+DmQFr+sfaHw56Z1Qih5bG+zSb8cPzbqJQFA40A7GfQKKbF+MZGV9n+wyc5Kw5TCnWpRUSjK9+aojcllARKQH5um37PX/0z+DW+fojhOrQb3Y9rSFFND2vaxxc6PKYpdivLQL/oOEVmm1qkZAnga8PTebLqwdhvR70nk0wPEqCuxfr2BrgkE9OsUCwfwBG74ySLwK1HzuyFXx49wTTgFQq7BfXGMg63iD3AL7lTkIKSIoKUts1nLsOZQc"
     },
     {
       "name": "userdata.vhdx",
@@ -305,7 +360,9 @@
       "archive_size": 12987,
       "archive_sha256": "1f4f7069442cd3aa3abff3734b03e5b43e803347abef220d300451ff5db81c3c",
       "size": 34603008,
-      "sha256": "ee0fee98d396ea0376bcaf50bd0d08c468402cd3a9a070695481da7f2f29a5a2"
+      "sha256": "ee0fee98d396ea0376bcaf50bd0d08c468402cd3a9a070695481da7f2f29a5a2",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "oJYWqOQeSh3Hs+sqr8kmPPaim49N5aHPDv96LB8czRKQEfWJ6B+t9Zv0JVnEMjGEmzY/dlM5RmgRrrDcBpdhnxbK+76ZPn/CS5fcQc0W7NsAzcB+KbDL1CWPbvnkxZvmsWav7Se5e0cK+tVmaOjSlZykD1fvqVtHyG7tJ3YFkFz53WzFDgdzUnfEV9sVI3/hIm88ShSoe7l/Tf8NsuoPGey6TXVYGGde6WVA1OVv9HflHIgZAbQLOgpcfccgztX9svoOL41YUcWltEKrJC81lb9DkEZfYGDuWltSyWW0lMbfhQXO6FRNngwvrN639L+FlEz0ZpeJDt56e8KNbNx+0ryWTvDePQS7gs7+vGMRF31Gwit/Lr6R0vtd3Q2HVVFFmC+IRnpeMhOGwbECaeHGLWaw0Y55+u+gW5DbHFd0TEZEe40WYR1H5qvPNoFXDssLEbvEu3ACTziSDqloBfF/UKA+QwiM/uqAgG9ncQz832bx6YE6RNCuhtf93AnLjtcp"
     },
     {
       "name": "vendor.vhdx",
@@ -316,7 +373,9 @@
       "archive_size": 62211199,
       "archive_sha256": "62ce593425744dcdf413fb191fb24d9c5e7fa068b6b19e892ef8a5da0059bd69",
       "size": 285212672,
-      "sha256": "b65fbb2cfeb5f99af127989bc5cafafa9a57dc18b68a0cf3dc2529de045dd0fa"
+      "sha256": "b65fbb2cfeb5f99af127989bc5cafafa9a57dc18b68a0cf3dc2529de045dd0fa",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "SlaTl1yRS6ue1FVhyx2VNVs9MhqAwKFCSzJ/DJ0nMwT2PfrgfQVonwBtITT/dA2fcnq0srkeGC5hpPIRJbW8hZG5+fdU0iSdlNmx/fa9THS+vs6l44jaMo8e9nxqHYkAScrjWfr74NaCKT9XomVE2cL2A7vs8/8wHCM0b7XW4LGHG8hp/H6miA4bHbxIOaV55IUeW2PoVBTgqYBt1pFPDxCe1wxng5FUx/ltABB7q0fXVVEvRsFxtm3mHdx/wh8txJM4ex7DToZDDdHBItZ3iyB4owgmsmYUup+YT8AzIp4cu+e6H5QIs2W2F+TxKwEf15C0OHQOJrt1M4NtWgeyLFQ8J5jnyc2LPAFqHCBonsf139/XJnmaDlKp256iUcdM777shHGqiGZtYfT1uAXQI0NzQze97F9vrdMh7kHCSdeqoYrHd+7HsS6K/Mz2dQj21f66xu3+VomicV65OWf+5Ze2zu7p5K58mZs9M0uB4V7ZnLS1v7iwvfMZH/2OQrrK"
     },
     {
       "name": "vk_dzn_icd.json",
@@ -327,7 +386,9 @@
       "archive_size": 241,
       "archive_sha256": "ed9c9038a5ffbb8f5e17dbad83ce392d9f55317e4d99ba3fff38fb00a45cc034",
       "size": 137,
-      "sha256": "62406bc7e4ed39ac0cd9e071bb461f4e20f3b10b3875338ac7267c1eda1b5618"
+      "sha256": "62406bc7e4ed39ac0cd9e071bb461f4e20f3b10b3875338ac7267c1eda1b5618",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "m8ApqlwEWPEvfhMZW8Ebfthm/FvVCqioHnQ1ORPPKAzvp5kmVFKvLPyQSvcMh1rtC9NGOl0ZjLvicsOdzsm0vMJ8kyWf1G4kEOd/Da4J7/teBx1aUpSmbysEyuX1AUz/8ZYJG6LXgfpb+Mz7Ibxokla9Yg/oQX6Du6aVBtDEohEZr2+Lzrs1qu/6hZjEoNCDSNLe1a7pHwuU3TYnJkHBakKz4wAJGuK+iIBh1KqivlFee1DNhW7Ix8lLXd/SvpbLZfdgqSmpna0Lmicjs6tJdmziQ8Hz0j9jWBPbApquZatVkeGUlmp+muE/h1rTRz0jC+mxsfyVccRWdIIkNZnIit1KbqHFor4Enfd40sV/Zy6PSLk9TiCiukEM5B4rnyryH/mQdkOPMstqgpqSm25pV6fHQ/bXnoO9JfRA93emJpz1FMOXxuw2Q8JfoYGYmCjvVL5dh2dY2ydVXGl+hVxHjz/5LMGebvQbwY3I7mSm1wEDr/qYE76L2AzEGb8+KnGH"
     },
     {
       "name": "vulkan-1.dll",
@@ -338,7 +399,9 @@
       "archive_size": 100885,
       "archive_sha256": "62abd01daad9edb6784f7ba2241d7b9900f00b79c4cd994739ccc60458c20b6c",
       "size": 498688,
-      "sha256": "3c48530218a9b9ac5644871d1291445a6244d510131cff36184baa9fab4b36cf"
+      "sha256": "3c48530218a9b9ac5644871d1291445a6244d510131cff36184baa9fab4b36cf",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "jT8rJqHKNBU/E9+oaJ/gJeIz6zExoQXszaId+DLVGCYO0gyY56hFq3AClX1gz8Ukt5XhtcHu5oR7hcB1uZ3HKu0JM7RmpZQArdcGOLAJhbmD/zqD1Idx6uEyYA/I/Sqp9kx8KxrIUixJZu2u+bi88ZQ2F8mrRhnimmdxBjRc910S+vEGfEu7vs0Vw7ZaapkACYDkuCPQUENITu/N8JpkYPfr0hvIN2nb1JPpq5foxu7JMAuolA8reuLMwoCV+kVwQA7gXNFA7No5wyrvrhTLf8X+7YxUt0KSvoqnUzstfKsMSDprYPuLWYEzp7vW97A2wt++Z1rCzX1zzJ2f87Ij75tYj4e44jLkDINaTq0Nxp17cs36cTyzV7Dernir5HubUeXU1n5B59gyppUNDR+w0DjTvL3UQsRGxFGvDCP7y+aUrZqfULvaLeaEuUD3hwCRMyXi9EhaJWLtxqbGAKYwUkmnUuNUh8w7Nr1QuCNZSkxwQv8gN2ySKLGogIKxDR9e"
     },
     {
       "name": "vulkan_dzn.dll",
@@ -349,7 +412,9 @@
       "archive_size": 867817,
       "archive_sha256": "b675d6134479365885a0706d203eb07aa5f570d4b013d86e118f26467437ed21",
       "size": 5900800,
-      "sha256": "3cdd613042e762ee15f38e9cf6745b00f6c9de6d9ab9aada4af8bc9cd24f83be"
+      "sha256": "3cdd613042e762ee15f38e9cf6745b00f6c9de6d9ab9aada4af8bc9cd24f83be",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "asdBNQvCR9UmGzfsO9rw5gCoO9JTAxS9NHwjGFQMa1e9cQiPvvVNZyO7EqdcQPjpnhEtMma7R16Rt3jDZClUbvQoacpCV7Th9O6cFw9xtPSO+84Nqap3tltSMn9e01+vaRrmCFgGCbDhFKZoZw6C/IlWGCqNDIckYrsBBLuWEcUPF8JpO20I9GlUDL2Kupg5wcAdpHosADivjyxkToSzSoLLwqGPAxLPmoCjZs+ojgsIz76H43SJEgD/In07QRX9Is225eo1Y30lx9shAELKRN0oEtiRK/hmpHhVcAsyhr6s0sjGPwK1hrRfrXrQqIFJnUtJzMBpffkihHnsLlGmTODEYkwtTAg7mCNHwRhvCULVPwos9pXkHI4jK2Zk6RtiEB4683+AfT1Ou7xqqIj+RsMs36qV0JOft+Rn3o+hIr2VROn/YNp9uVMmQIR9ezsm1wNyzUig4Sfz4RTegSFQdbu/ZXKNjkvDTqVEKDuzEGp0IfCbQ/Js+4NT6enlV4r9"
     },
     {
       "name": "WSACodecs.dll",
@@ -360,7 +425,9 @@
       "archive_size": 169280,
       "archive_sha256": "4392ad8291c7b7975025a54f4fde5c6b49103a8027a951057e36ea5216ec4d6b",
       "size": 904704,
-      "sha256": "0b24cf286a60e888700464716c70c3065aa3cd293ae5562dd29bc97235eafc0e"
+      "sha256": "0b24cf286a60e888700464716c70c3065aa3cd293ae5562dd29bc97235eafc0e",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "C/3jm6UoZtC/Ngm9fE4l7Tcufwwt1tDW7aLXr/Sf7MB3tpwbP/mQwbwG7OfNs0zSiiBLv8OT/7/7B/B/TQBgLCH+BLFQ9ST03i+E1LxpG9EQtzeTghDIEaEUSS8eRIwyZqHgmPgMaOqCE0w/yEoqO/VsqDIeTUV/TCdnpWorCXMGRoqEzXKHZDIgpaCg6Asv5R0uAI6jfP56g6krs42VjszMdBvoNKd7V1kEP55Hjv8uRFYEh6/dssTl+p9hnrQaKZmF5Eo4d0IqbiX/GstdxhLEkNDcl5e89s/yxezqLpMJzgDMPDw2eGgKiWabxkSJ5344Klqpiw84nYV7lKysx9bL4JmxXVsqVGMuTOBiJXSo+og0jAF96oZjjgX4MoxoifAeiT4vcBNpPWLoL1wYIP2Lwgs3LHcPfCeKXt92owUi7ny/qavQ6+8EvEkYbQbTik8wE8MMNoCbGU/MkIQ8lCWLkJ2vw21RMOsekMAr/csoxpyTW3N4ZPMo29tu8y3i"
     },
     {
       "name": "WsaSettings.exe",
@@ -371,7 +438,9 @@
       "archive_size": 488633,
       "archive_sha256": "fe794e127c27a00f7c57f4df2029e727dd3fdae27fef3618cf39f7fc69f6081b",
       "size": 2250240,
-      "sha256": "da50eb676abf59f3df0b8c8c03383271f74914ec41ad76fcb26952752d155b4e"
+      "sha256": "da50eb676abf59f3df0b8c8c03383271f74914ec41ad76fcb26952752d155b4e",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "gdhv43CgOaelMlFCGPYCKLZFiGuOgsICS9F9b1YSWre4etHkx4MkjS3mMCpNgEU/qIZ+/0YeJ5MH2FkxE/p0+Z03bjVv2bcS/OJsECyyl422j7VpYe/ZW6+Kf6U6BtARAlB6tVo4XeGeKTWLrdxip1kH5YrKKtxCanmzPWFZk779zHurT0rZPgQDJqmQbKzYrGdDVuTwLinlhzCRtfRiFVmdstenoJ4T1pq71ZKCJGCUfbcoCI5eOabfFc5thdi3+QLekBmBoy/MyIVisU4hRv5m8AaqFSZZvsUdNtaOfhtTPPd66803bFpZepzbPu2p5PDBXnznmS1E8nHDxUhycgxEx3nT9fMAyJOMf1nrBV36b5jbudibCDbZ0RBwXjGNFgO+4bwnLwXQ5ZBSwnTaVNzJsLgZQi7bh8vVUl3ZR7jj1itWeSCtdaypwAv6lq0SGgcEGNLZijA13CFiW75jY0Ek2mk1eJrioflWytVNGlX+XN9OZc8kNOEyT1FdWxl+"
     },
     {
       "name": "WsaSettings.winmd",
@@ -382,7 +451,9 @@
       "archive_size": 4638,
       "archive_sha256": "82fb7f0dd87257fd6504cefb9de28fd5b9e5e1fa4a270f082f94f9685489ef76",
       "size": 13824,
-      "sha256": "b43c0dd15eebf21c3a9ec31cffe5161ae39331e15b2a278402336c53c07a5c06"
+      "sha256": "b43c0dd15eebf21c3a9ec31cffe5161ae39331e15b2a278402336c53c07a5c06",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "RFUYA7ugirnkj0luIZenGpyrVhWt7/WG14QDWaBvjlRZEcgOSuKGaBmI2iIcopooCWVuLkk/UCAbufnU/yVmVcmNlgx38IF0gTiJya8YD8qoapLX9Msw0dhpnI+i93fp5NlLT+3UC40vQnq/zpyhR0I3GNG4sSjCTbLXOTGBUb0OBnQzmp/k2zW6xTrEbzIDs1oflT1XihMnBGypbalwW3wFoIOrF9T3LTI3kpjPelwZgGr4EcVUowwgo8uDjxcPY3ESbEwJBROGLkcTCCrASMhYBYX4ODDvF55ZYRyODUWsUvXOTcdlQx27H+DhXH/V83xQhAFI2xlfEm7JtO0YvSO3NZlwenaHagqf9iSOs3zYbnB2hPGXOvcZA8Q2g+ZGc2rqfrRWr2f3jS06pdJdwbl4u771bM5c0LARJkS7a6+jiQN0diIctGp6gvHlDKxdMzuBRt+RI5pTzn5sZtL9hiF2rEe+zXXueI+2hYQAaRIjhxN2jnC4H9jAy4pqd6es"
     },
     {
       "name": "wslcore.dll",
@@ -393,7 +464,9 @@
       "archive_size": 1262720,
       "archive_sha256": "651ab87e96d70c80acb1a9ddae8209928689f3281a4a3f8b3838ed83dc1a2bb9",
       "size": 5647360,
-      "sha256": "99519a05269a6e0776c3319bbf5052b587499c847f600a8fefb7caeb0fa33373"
+      "sha256": "99519a05269a6e0776c3319bbf5052b587499c847f600a8fefb7caeb0fa33373",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "mNVRO9i0EaUwLLUgzHWYEjZHM+Ge/ox/0REhTeOf0flIVZcehqvZzNKOK3/jgYeTbPHa2H3UBlFydIjq/33ZeeeZFrHTXNQHVy5qHoZvnuY0TtmGc4IaS/kDdHT6W7J/Ow9IDLdJ9pfWB8ghdILb4EUMuRQwBSzRO2F9idZjMnVWu2TWpzszIMX2COX8IIi4S35Sder+kKY/qMOnFl3+b7s0bK7FJytVflXmvI6wGGcaZqVhNNevKu9W8AcTPcdK7aGT+mi9w9tqxu7XaelrTIWxXUjsyV6dYZUOAdZbpdrJPBRytG6X1BhxS7/r9KarzPN5w2QmWZSE6+CdqsTq+/oabKwMzX5qzuWMFfnRHPlI3CBnZueawW8GOQwBIKgiAo/kM4ELetsHJ4icaGPCG0WHmdiRhZtILXO86GSd6jcOz60I9nlXETHM3RYAwQKSbTX2V/kgufhu7fC0u4X521j89F+Zt8n6UM47VmbMMD+jAPHqke5njI3ZUHluFdJ4"
     },
     {
       "name": "wsldevicehost.dll",
@@ -404,7 +477,9 @@
       "archive_size": 466772,
       "archive_sha256": "43fd6ef59653efffd5bef8b3fb5c6729c5ce42d6c094bf13216857d53106a2fc",
       "size": 1570304,
-      "sha256": "baff0e2654817db224e00268e1b2e637871901678fcedadfb79b164ce0462544"
+      "sha256": "baff0e2654817db224e00268e1b2e637871901678fcedadfb79b164ce0462544",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "AlfyRCVvZl2X3e76kg3wDShoO/mBeZJoqq5uNZz0RPXLMs/R6CAQe6Kw5bQDpRQtNKeHTWXYGQKaOSjdIOOninNBcuMBAJ/JcY/e8yMDVqWJr3OmIn+11JrOgR97lmrj7wCfSyEf571lQE3FL3reAJk8RXJcM5b40tG4hncy+VzkZXMkagi6l6HFMa5duU4IXmvI1eBw3gJh4YmiTYNjULlq7W2gptmyztLYzFM7HP0XkldLsfI8Fcjhox56QvFSm+U9BSi12DfyWrMbjDFQ03TxOglqEnFva6GyMvV12qPHYtF+Ya2uEJL7SQUiJOepGMu8s/27tZi6qep39hPO7jIeoW3aMaqoKp7bX7bEUyx/zhFbcaIDMJacrtHbs3IjM1zIDYuyzbcFWcT79XE/fVdOj2sg1CbDnOELfDSL/AfrXEJssE3btNiC05/IathO/kbLFtn8X3ZrrAugvVkDB/WFO7gdZdlpkz+b5XLcnqXlyr0MdW1Bl7PL9ZvHVMnF"
     },
     {
       "name": "wslrelay.exe",
@@ -415,7 +490,9 @@
       "archive_size": 685587,
       "archive_sha256": "9b09c10aaa8a3936cae14977ea02ed049deed93a9970cd09f1d13d84832501ca",
       "size": 2773544,
-      "sha256": "d864a892723895dd9b11cb895d54aeaffc308adeb6af1830e99739fa978dff66"
+      "sha256": "d864a892723895dd9b11cb895d54aeaffc308adeb6af1830e99739fa978dff66",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "MbXc1N2eHyiBmRUrE6ZJZLiydyaV+Q2Lkx7NjCp6bVQUwLCiBBOs5pWOerLZDftIOCQs8C9k9Kkpdup61Zt1Pgk8QejUpvrIHES0Q/QAup9qxXpmGKZlJ1YmdYDObm0EJQHxWDYd2UrtBWtu4oLlOsQs4eeEyaOecK4EYiCs98OtOcoAX4Aapze10n3+ZPuF6PlvBTdWNXwJayrwYp6t6/GfoOMuofGzRGurPE9oUFf9JE9MLkagBCEJoUxEGWzu9nm/hnCigFEyBU7c0eAIwA3/SW5ceMM66w3yiZV829P9sYmTXa65J+49GustftsWOGZL+XrWMm66vIS2IwJCr+Ax8HBLqubXUMvRTJU2AUhmdA+EzzBP3ez0sNF0r8Uakt7aO9M+3PAW/q9JrES3k2mfFWmk8cRXENjerC2hwF8sznXldspgNL/2Z3shlVwzaoG9+8+Rn+RrqUkDzcC7UP6uj7phK1XCcT3syIeXoFsEWHZvGiMg7WSPI37Sqtz9"
     },
     {
       "name": "KernelTraceControl.dll",
@@ -426,7 +503,9 @@
       "archive_size": 92708,
       "archive_sha256": "1fecd851d6c07a124e2f4adebaf97bc4b07fcc533bda3501613e396f9c08e6ea",
       "size": 266696,
-      "sha256": "98de2f1de4fb1711688c04e2cb0187bf8c47e627771e8f51329671f296bfc688"
+      "sha256": "98de2f1de4fb1711688c04e2cb0187bf8c47e627771e8f51329671f296bfc688",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "cSsASFS/X0P9bFbQhXkDtMY6c55L5CJURBPAnFGoWR1vEMTKBfaHXQTqpnZJz6KC7PmAwxy2jMrjPHWy5g3dFzcZuhy4pm34GiQLiJy6X1mSxyGceCJxRSmN8hefWjuljEEUs6LYA2odPa3Hc8qkH2Re06U1QA6bqk0wSatDWkRnWCIN03FfJbJy7M1l1YkjAiYwa54WPRuJJ0Vm1wx3NBKT/x1haOkFY/zdMk0tiwoic3bmWcXk6F6YkENSOkSMhFfuBEEufUMcPQd7Vk5qiO3dM8mSnpPsLQnd4sEgwo4ZMf8CygoUhNe453jkCMByJGvHHv3Iwu3/Rzi+9/VAJ8pjgQF+GTwn5xVx+GAKSY4oLJzsi9G0c685JpvYpWfVKjgNwrR1mqWNwLBC70Pw+12MbMZaE438I29pCXVv7/FLkl3xYRPSMJvzAjfl7OlJdfmTfC6u0VDSPvb9AL9+bjmslx/1s0hR34iGHj9aWkUje/Ma5cEqs5mfubjA/RuK"
     },
     {
       "name": "msdia140.dll",
@@ -437,7 +516,9 @@
       "archive_size": 584489,
       "archive_sha256": "ff5d8b6a75c862a5874fe1369ae15fd42a3197e665eb7711e86204c4a1cfcd80",
       "size": 1745296,
-      "sha256": "4ce86cf7f9f142ce94f11b8cb7d795b7b9eeaa64a24df0fa8c9a5fc3a8f26570"
+      "sha256": "4ce86cf7f9f142ce94f11b8cb7d795b7b9eeaa64a24df0fa8c9a5fc3a8f26570",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "CwYRXvjE6g/QjDcUZwxoldtGInZjkpvKkSDGEOJfmK+yuKCs0U6W/GIaiviR5mhY96WZmm8iGpXqcN5R8Mqz9t0AtOsxD5hcP6/bSZTUAOWd8U9pA40DOs/RQ0gsVRha2GbsqaK7IYfhhZJaG93ediQ8rqE6A1ozDI4TlwIt8FuIsqqOAfirLytkD1Z8JsVn/N58sDU+pV+N+U98VmNtR1vADJi9/7nbVRa3PZV4Fyff//8HM/rwKKKQRjK8iAmx1pYSaRyLMWNSFjbknfF9i7sp2uNsMvtjFEpzXlhGbjE3iTXFup+Fpn2RwP3GgXYzkfdxKCyHTrVHhlangQowXsOTwXaJdqL6R/lrmgoy2lgJzkThwFrkgxhiTwLLgc6qkIA5b0MUFe3wcFNHXEl6PabLpJdLlngC0TjprKL04FksDa2ZKG2hoC8wHSqfeWhgfvlFi2gkqkyFkp10vkrbBTbmG4acgiyeXadSXHSKrdMNYj0XrYM+Sf6WmJGSj4fS"
     },
     {
       "name": "msvcp140.dll",
@@ -448,7 +529,9 @@
       "archive_size": 128487,
       "archive_sha256": "8f8a954b1f2c705936d9720cc3ffa231482bb9af8c0b07e44aa31146a1e8f2bd",
       "size": 567672,
-      "sha256": "92b315040c9cdb42492c8bf19339f95b758dabba6e492263cc00231a4c161f29"
+      "sha256": "92b315040c9cdb42492c8bf19339f95b758dabba6e492263cc00231a4c161f29",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "uT4/kxW/9kmSwL0DrzPOxD+sOGJixYz/nJsqbqCtHYpCFYSqwZmSUAFxSJWCScFj58brU3dp1cyXDQb1UdNlXgax2nSIzg3E07otJurQStqT+ycmi6tvEgK/kMxGl0k3BuLJhVSeTYteHU6SxMkX9eQtDH8J/q95Ch6gRWIfWGzyrCDtqIzVWq7LmMeXl+bpsy/89LUAwa+HUqDMMvIK4KUupCwluWJRYWW9DFhOAToXeAj+Qj4cHfP5CLt4MaUD1/+H/lbdDEUo9goDTSRzFRu2FBB2E68iFlJIrcKnhLP0P8bx/1JDsgJ6l20UK7uV1DpVQ9mod+agrnYqGpvKT2Pn8Xa1r/nkssnCEddDq4ZGZzomp6DuvXFmXcOTF3dWycy79BCvkBlvU+BrOvOClXv+ZBziFgTSjQG0nF8hIP/mYGeV9VATrYBu5R/omnIsEGg+U32qoxxpuWh2D2Goh5NozOE1NO44Vx8t7qk3euHyiIwKOnlXAjCyeL9mw0qG"
     },
     {
       "name": "vcruntime140.dll",
@@ -459,7 +542,9 @@
       "archive_size": 43331,
       "archive_sha256": "a9676ae63c8d8fd2f4c5c7a72b2efd88c494e9e526732ed5796a6fd18051be49",
       "size": 97168,
-      "sha256": "69ae8da07c71d09728260897375c7f0ddd317499969f32a4a2971967aa1dc9de"
+      "sha256": "69ae8da07c71d09728260897375c7f0ddd317499969f32a4a2971967aa1dc9de",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "Dl8VoHaCW5Qe+KnJJFtpqM3c58M5JknSAPeFvFzdNpb+6mpFJlv/WtCGdU5mLrdXStP1h98cqhi5ljKsAFPLStDTUfVGJBBvuI3zCBL/aq9prdRzW7TZiT3gUjGfW8m33Z3wgWIIJEWB0/UHEV5omUoAh7+pQgoOvfwhki9nkIY8M09J1iExRpZHlUNLlILE1+IGVtEqnEeorS7oHc6ekyB4ZnKrsI5gRnRjW5iU0dvbqNtT7cWYbqnLIuUw1FcG5pgbsRsM68YTjkOQbPSVfAPoFC+XEM6eV2jlpg1IX8Eq5HiyihGpncCsVurREVt4LEMthhWq5n7jlYW+XCY9J9LtK6/BSi+L5b01UFA2xbeyfyknZS8NEAXMUjr062Lyrf7AkmiAgcltFR8+29AUpwIwGLIodz4gP4vCgaURl5HK7bQAw9J430zAl4m4pURO2Tqm+9+DIP5czHVRdDGi4ke28J82LMV3P4HsvWqa1PzipAVsXQxeAVge44dMuzJn"
     },
     {
       "name": "vcruntime140_1.dll",
@@ -470,7 +555,9 @@
       "archive_size": 17936,
       "archive_sha256": "22b2a2fa95f440be24c417efbd311e4420c1970192975e13fb6dd444ef97af2c",
       "size": 37256,
-      "sha256": "67a4a07ee9fa855c7a505d78569f403430d9dc4a06f04ad8dcf55afba4224009"
+      "sha256": "67a4a07ee9fa855c7a505d78569f403430d9dc4a06f04ad8dcf55afba4224009",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "ANGwMuosMIcNG+ijYQr7kyxdYX6Z1quCkRCFVokzn/UDgGviFUoi6uXJKwtsJWkZEMVl0fe63OBtXpgy0r++EBqYoOv5yZFzNwHwbZDKrw9d26ukBlUr6OMQeu/iCqirgY03Xh+NO9qiSeWOkn1AB83XmslqOv4Cd93Hr9wULjzBzOJ3MHZ1w106noNscqGr1SlfM4+5sISM/XCSjTTUIdUTrTgZTe6DgiL6+36x3mU6GlVZ+lvivDksJ7pAENhdLMA+JIvYhDVt47Nvap7ljIV48u03/roJQTeepICBGkhL2fQTRb2cpHi0iNBFJGo3GrMzEwvGQd0ZtCZc7WA1KjUOLeE3WMg37SBrJMd5OZxPjZktTVUQHTmAu7Ct+eO04HH9+Q3OlYLUdKCZw+uJVefAAPPYhswoHR1A+p7PD1crAE2isHFTu53LviMZlGMvBrKG6t60ISyIYHyIeFgmUra+h27OaVPtVK8F+oj+uHLXmMl8ETesJmrAoMDBDd+s"
     },
     {
       "name": "app.ico",
@@ -481,7 +568,9 @@
       "archive_size": 92148,
       "archive_sha256": "0d4a9b8c6ded119f2b62c89f0a697ab10b7541bc2b51d6df4413d6d8444e3b98",
       "size": 92175,
-      "sha256": "9e4586fc5bd29cd972f229a3de8ac50e8f23e49cb59fa9c769dfd0893ee5061e"
+      "sha256": "9e4586fc5bd29cd972f229a3de8ac50e8f23e49cb59fa9c769dfd0893ee5061e",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "qRRjCBOmVneYk3vtx+Va2IybvPH7U16ZWoQuICo3FuHiD1v7w0/NYWNngVmhjzC7fxgc48u3C/cgiZMyRiRAtSTIIF2pdKvcyVz/2Vcn1fh68yQx6e/jvD2Whm0/SPZ6FPLqvO7cSwZZkh4uRS+BZNe786KNsz9xsKgid9MgbOYFlbjzy3zehIMLA5v2d2EouWI9K9hu+j86qP2+b/nvpi9IOWM/pVlGT4D9hwJQSWTjaJO8sgx0vxC6cPhDV8urs6A9B7KLE2sXCznVk6hOscCKeRP5sOfxgwqagb4s/q/VP66v0h56OBOtg1Glyy0cHe4FTC+fPJvjhVbJGODz8ML10+OPg3LWQGvlEGcgY009r9lYGdyyCmVO3G0+oU+ErzaZ2Lw7oG7uGpkD3WyTYkryq973NkQi+CzGQlXtE5bpTKp2tAW8Zuhw1X53lyJ8mDJ66U2YpmNMNjHaqATzM791rqVD271ScLbViCKS8l77J4Dx64JAoUtLT9PVzizz"
     },
     {
       "name": "BackButton_18X18_PNG.png",
@@ -492,7 +581,9 @@
       "archive_size": 400,
       "archive_sha256": "8490c3d4621dfff1be6a3f693c7d1f5ec098e219d93654c1094dea8840027b74",
       "size": 246,
-      "sha256": "501bd65e85817cd44eb1e541cc5482a9202caed094be457e1064732e3d322dd1"
+      "sha256": "501bd65e85817cd44eb1e541cc5482a9202caed094be457e1064732e3d322dd1",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "kLADpieRch3nhHTf3BGG1howQD956qXKYuUOPYP4sdTAMzor80QFmju6BZ4itiTNZGt0XRRwQq2cN/9XYjF29Ydma5CCXkqFsj87CyX2GEeHO9Xd3Pm87TJ0CPmAIphxVrgoAumBlX4DsER+xLa/ce6o1T6GVmbbzWJM9hqRN4lhaIFJn1I+MmtYBuZ15ocSPZlbwgIPnZ0WdcmDCOd7w/hYnW/93DnVeJ8I2o9CI3mvGqRVfMqbGmAOSMCW35+MHmknVr105gIzZiy/LISNrLVdl7IiS+2qdJagCrABfmEaPTX0i8V7h3TZIAzRj04KmsnYD0TQPKD17ONtgu2i0E0A/z8JjUlwsHIU9DEmEUnOKKCVKtwtvEokmukaggUJjg7qgJY1LQdCpr14w5kxdAinSJTlh6XJBqXf2Vgko4Xtya7gtcLzcuYcJfqGhIHM7Aq/s4C266Ctw1J9/jWCPlQKLqf7l6YL1I/JWkS0XPBNmPc3uZmX+j/9YSRpCCZH"
     },
     {
       "name": "ExitFullScreenButton_18X18_PNG.png",
@@ -503,7 +594,9 @@
       "archive_size": 393,
       "archive_sha256": "13b7eb897b21c855e54d4ec0d938277f0ca36caa5785b11eba35365035e2546c",
       "size": 211,
-      "sha256": "c4e48e5d9d60ee26f1c2d35f63919eb7e926e26e6e67861924d75b149a4a5c4d"
+      "sha256": "c4e48e5d9d60ee26f1c2d35f63919eb7e926e26e6e67861924d75b149a4a5c4d",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "j4vMmII+2+YjNZV9g3Vle+bwrDmmne2tr8f0+H1DRK6HGQw2nEdRZxb9AWU/D3KZtO21YlYXZ+syQOUc3euZqo9adgRSwxWj1n915/JfRztAqOd7QxwbQ4VYnDWF55oOEGs5FmM9R+km8O7wnlgfoaVn/0BgzhtZzCSAijxWkqpg4HhBJ0hsJnYlVHN+KWb0UHz25KAtVS055okf1lG/Fn0s20qVKJrHajju99Js/JKWB7CjuVxQ+4fpP8rPHfPG1RlXqEGEahEITojbPZVRwRCi1XH+2apDoqNy1C5ZoFEA70oSLG80nLjJ8DiqcW0p4dYvpLU+3i6FOhs8o8D5iXKCHMQsqxcdzhLT7iGH7KH+ogZFjtErstYG+VsJ2RnOul2AgPtZaoZ3ebf0hILfztLos6SdzJsc7NElKYtLgBKKRMqkgPHn9CVc0fPrJp2+If4DZs1P8W9df4sRDVohrCubKHVD7fVbh3ovt+/eJowhf/MxI2M7k3guBsO5I2QV"
     },
     {
       "name": "LatteLogo.png",
@@ -514,7 +607,9 @@
       "archive_size": 7335,
       "archive_sha256": "b1fa6de54bea6a77b1b46122869bf56a68e75dfeb7b4671d7f137e475917c795",
       "size": 7201,
-      "sha256": "18edc7e2d1988c5794de2d89b73d480e6eff84775026bc9900cd4aa9deccbb55"
+      "sha256": "18edc7e2d1988c5794de2d89b73d480e6eff84775026bc9900cd4aa9deccbb55",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "D1S3hTXQK+KYCv4GdvOG5zFoZDfOu3XXg/3vB81TzaHbypmO0d/GEtOHNmDB5eLDWa4QRGR7vrhM2Pad+7/2k2u8NnX+X3iqUcM2MZ2xn1XvZdyeh7Txy3z5XKJPwlFhbtLN9C+dpYSTZK6gX+jOPLalvgeu2tF2GjaMEdqQigFeDf/zFft1gRWJ6hgRhkXvvKU9cY7pYHeEWkcRMYczMjBxCgUjO39MfFQjfYQauLCxCE/FmLHOnr6nuMHEkouUtjksD6dQ+hY0W+s+3E+/dkN/f32An0AsOFQtX/uUclwjWD1nEftHutZUrdk2LrBTogxdfW4YNDD4+7bOQT9Z7zWwM/QmBPcNRhnNeg6n+dObzuaEbsqvtmj7Q23N5MF26cGV77VjJgykj6ZK0eFD62ZwcUDCbYwjxOCfFW3zkdd7qrcki8XJWXu5tKoPpqsJ8QwOzh3YjICbL17IYG7oLE4SKLCmljhI7ZmzuEgOnYIOcGAWmYTmyCCkTAADKyoo"
     },
     {
       "name": "WsaSetup.exe",
@@ -525,7 +620,9 @@
       "archive_size": 137517,
       "archive_sha256": "76ea3e6c329f4e0c2236a5c56bb55a1ea25f08994826f9d947f9f319a3b3d53b",
       "size": 354816,
-      "sha256": "77385b7f5b3d67ef70ecdb1cfdae2205dd0a7c7943483a1a43b1a6283485de5b"
+      "sha256": "77385b7f5b3d67ef70ecdb1cfdae2205dd0a7c7943483a1a43b1a6283485de5b",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "c7SeSNDzXj0uKysEMtiz0YoruqwA8fWkXR93v2eS93kDMGNWWo3+X7B9MDsbIROgKSAQwljFejJW5JGkY9NfatJAFFiAvfkLOQU0KJhLCBY4/TMl6s6Wym1hROgQeRi5RpdeF4DCVSHBM9xMRJmam/H72oRNajmfv8zH8xFXm+wwMKkwZo7XHs9Pwdqkv7fgrYIpVOZtgRQ144da0RQjbIEg+CUNTw4xixmdtw8iJAazFf4KWh2qT5N9us93xXxJJ0iayVTVv6VZTwxQZpk7Hdlfn4OGUfotpywATUMSd9F4lobPE8tW2vmLlyCKkAEgNIz1alsjwSwXtuipUFTph9pAJTOBksY/nXpOOiNzUqx91cAwVvtfKpdYPHkh9ia8UPAA8wlzig27hB/ciSqE3lWP8iY3KoABAArl0LDKcdW5zMH/Wa+tiV5Hon6QtVPzsYCsXQQoK6pTYnEZmEyh82SRq0jiSFZ18Hzleso9h05umquRDGL0tdS4C8SI5hgK"
     },
     {
       "name": "WSAIcons.ttf",
@@ -536,7 +633,9 @@
       "archive_size": 9081,
       "archive_sha256": "090de1afa89093b436d33c6ae5a85cd7a34e5ef7e661ea8169b0c647625fea0b",
       "size": 18164,
-      "sha256": "be20974354466ed14add16a0be6693ea190fa9f5b5208910cc4401d3c0a8e8c0"
+      "sha256": "be20974354466ed14add16a0be6693ea190fa9f5b5208910cc4401d3c0a8e8c0",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "jbCxpXYoZJBShjTrBNRYwY2xcfPeGsEN35WQzJqniX/bUGGHGfnKqU+E+RfZTCP71MY0UVMBKkQHIFwAWHO2rjoRRI4OgrnMIyBObTjzRsYlnk5HByDSpgR2w27bsD/1Q6r41MhvcVTQCtjY5DWGCwK+TuoI92D0MlkOxshLj7bK6EEHmm1C8yi/PHqmTdLwProYIdgSZJ5OmltldLOZHKKl8XJCTW1K/YuufQjXb69xUlLaovBLBhlWhv1QjbSY9r7E0XGs5XeSc/uVKxWnwohi+Ds8LvQrcw6aSaNbGAQKuhZt84bxCG5CB7ArPktT+8weqlK34SUUl0wnaACZkUadfXX2WQ3XXv8GIcjJIf+wybt2kYmW7o2D4cL91HOHNdXwt6bA0oU6Wea8kXIOWmdk3msQCTMmR/ucrjHrkdH1tXsycMDDRqATTxrZcEM3qOLZqMK3iNIsvTT0pyqsvIRpvoN78h4o7v1ZbMmIvE2xJjDy4Sq5gZ/bL33k5ckN"
     },
     {
       "name": "AppList.scale-100.png",
@@ -547,7 +646,9 @@
       "archive_size": 3185,
       "archive_sha256": "35268558f04c3b2fcea155f2202f6a469296173b399cee1b3ef4bb6cd770eedc",
       "size": 3035,
-      "sha256": "e3b21958420dee3b2b4898155193fabd8135b4f18785b34ce29a3f7dee248bc0"
+      "sha256": "e3b21958420dee3b2b4898155193fabd8135b4f18785b34ce29a3f7dee248bc0",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "a6jaC+gXCcOHoZaDL16F5DB2VICU7EJgSLtyxsGz/R/qX+KDNq3y+rtGPCtyUxJxYNPUfPU6TofWpNqDV/OoCVR6cCxdsbyFqrpPr9k8xO85MxXnhynLmJEKIFpGEUpUvwcczSteMORgjAlPLpXGMr2v7Fk4Gv19VRju5vA+JzHYPRjjv23UVsenrWwV5ssB8uml9Tch/aHyJELlst7dyMVjT0r8IhdJ7V17XypsUItuCPh1kWMs2gemQCEijp0Jaj+CHoo2hJXVvAFLe4I1FSXWwa9PnsPFmTTOjSTthBrqYWrUGrbSA+BivGE3BiGs7U0enr+zcOR4IY7dSsDoAYbezb8lmhG8uGbTZMWgs6xaL21P+1KapPx9z+chGP2uFlsBEQkQMDzQUe4kFAkot0ZfBLLyn/NOa3JnYTuWyL7AwomkVPLbj9ZSbAhDsjimNBhroAo1oXBDbYP+7tezzVpu/QN+GRF2x2UzyJfljwLU/QJpsueeUermYO7UsrfE"
     },
     {
       "name": "AppList.scale-125.png",
@@ -558,7 +659,9 @@
       "archive_size": 4509,
       "archive_sha256": "0f98e486d18fb4d05fc55da3ec1f38256d028e6098db7003574d28e5abc0c7cb",
       "size": 4359,
-      "sha256": "111b2abcf912535dcb0cf18a488c9b97107595820141cb318cdd7204adff3a6e"
+      "sha256": "111b2abcf912535dcb0cf18a488c9b97107595820141cb318cdd7204adff3a6e",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "RPTztyDP5TOqDrhuszGMPW0tAmFphFzanQjtMqBdBbofuNh/JhzzCSVjaTSztX9/NQU1ND93tkjlh18Jusf4/3PNJBoxRcdSqg9JV4D1gUqghMUIykj/4RneuTQqIh6d6Dwa0lHZLyC26hbfo1qwl72R1W7GIVLt7ndpUlt/VcQx0LDzkLjn4QfnG8c1IDlXdiwYQoq39G1cd9/pnR2nWROLdY+w/0K0/aaua+T8rmzd237s78zILegPgFO9V9Lemr3FkApMVAsgCVPeMZnwgu6csQCX+36KHu5Sve+2K8dSRE50aMSAEThy8dEACLfdU/9/o4nXSz6zH9QJWQ7dg5Ew+XVGDQOgNWz3Js1XySqjckqd9pxfNnJrVvkadDyFOS4Qx7+MsQ7W1dmVhVGTo33UNLGd7WNATkPSU2aWqq7gGizsP6nJT8OEczj7dLQW6AEoGlaqxyPEHyy6Iq4Jo3gZUImNVSf8d+JgzagBNdmTSTWEOvbnS8Gwq8idzL3u"
     },
     {
       "name": "AppList.scale-150.png",
@@ -569,7 +672,9 @@
       "archive_size": 5943,
       "archive_sha256": "53ef3e094c2df2da22533594aae974236f7588bddac0ff21b9f4bc12518f55db",
       "size": 5793,
-      "sha256": "1363c376e90b7d56ff4d4ed775ba4542788155dd5ba67a971334681ca538322a"
+      "sha256": "1363c376e90b7d56ff4d4ed775ba4542788155dd5ba67a971334681ca538322a",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "C7wZGxJlA7BWbtwC5kpFQH278NjCIN3mGgFYON6ofrfrBSXN07PfqVe5LdRc0yoNHAZspKUD4wYyMkMCwtMHALCgJDsDr92mYWSk/JbS6/VZeat6wiTtngmwrKd/0fzTEl8ZljtuLxfb/luQ1+jID41pJKfnojTdGPCJu+JC4wgNBfP+khYo7y4489iIfH0D7SsCtzegHwWgFacf3DPUXb/37eygXh5UyPWL7kD6CzFBpeIv9jlpAivJuQ/6Ed/23WhRzQDl43NDrXGr++tDtyEmOqMsBayd9CP3bsDr//vlsjSV8WsSA3wXAYbGtTwidE/N641CBUSdTEVOCeDG4pQC9lOmQboZRnF1pl1N5ir9D4ssC46SR+qZucrSowAPEgiiwSrpfbG2yYaadJQcBvlCs56T4yG4bh+KXTaEs3VGGAdai1chlv0MLwnOA7g2bUBkhvV70UdhuminuIOkbGsTUM5+i8TRd/HyJ0zMf2jkTO/RZtoKwnsScpTbWxVi"
     },
     {
       "name": "AppList.scale-200.png",
@@ -580,7 +685,9 @@
       "archive_size": 9245,
       "archive_sha256": "871032df1a428808a178a7b9c2da8d638f9ce5ed2ccad78cc5fbc1f85f1a1f41",
       "size": 9095,
-      "sha256": "a78d4669043ebede0d258aabf5ec32c1811bb1ffff9e3decfabb33239d762cba"
+      "sha256": "a78d4669043ebede0d258aabf5ec32c1811bb1ffff9e3decfabb33239d762cba",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "OBVop52nlYkafnKEIpv8buWsk6QoFmV5CInQVriRVGAK5kpmns8xFMZEgjeigyf3kOsxbX8QeZBti3XA6N6DK79aZz7Wdv1bBrYd0GSHMv9sLtWviHiRAW0w/rj5FKmf9GKC3e1y36dNXb9ibLh5BWLVFUKeqEbZBOYQ6xfYJjLAPqOahQMVHFpsn999RWSYvjUMgA8OtuwCoJESboN0D2EEwcDsI2LbhH4Xo/ZZBn4oEZQyfvEI7eVLg+iu0UWAg/juPud8Ti6ClCMbUXGe8MjvXCGBB4kPVJ91EIEyjhZ4BW0vkOhCeOw9wJM7GGLXYDZ2VmMI6SUXTfnRVqdtQ+1AIdgYh8++0eHKpIZjkXAtj4j/+jl2mGq8evKTvvrN/fTR5HyZcTsxIFmP78lf8BQyLeR0+vBpEZSqPf/r9/TrRfBX0I28I5JfOj6qEUkX3lpfxLpUmG80t/N7HuYpIVbfHZpPCH9Wk7taLoN7z0ggWwwFp7fsJVm5iFe4BsE7"
     },
     {
       "name": "AppList.scale-400.png",
@@ -591,7 +698,9 @@
       "archive_size": 30017,
       "archive_sha256": "6014844a81f262dcebba7c4892e2b33cf8690d2e6e9a1e35a01f71e4a0075858",
       "size": 29867,
-      "sha256": "c6627b58077ac5afd160de1b781ec82ce2f31830e1a852b6b9c59dcba2108218"
+      "sha256": "c6627b58077ac5afd160de1b781ec82ce2f31830e1a852b6b9c59dcba2108218",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "ZqqJo2U4LPHRSmREleWxmEJ1+tYC8ynoRlInmE60Fo896Cc3p4mWi9Q9V8m6WvfDxBvKO8J4EsZOmJNy93mVo6emkb3ciEfRlO/CriKNuOSlTNcupR4IwTbpsTMvox7MFabRcS51T1tRTufBDQcJujhOL0qbKfiE5bIPG0wDXgmcD4/ty9YnArPQzOrgmT832FhgyUP+Q+hXnsMScl6xPS9shMSZquID+Ib3AGgesChH4hxsdjJehpFxZIC9qWp0EQijDkkFbph3jhze7n2UnZaP94ByzhlO77CNqCB9G3BD5dyQpgsSvZZUjLGN0a/uMXe490SX4wVZHBIOKpq1D1Ygm0WXKamkRq39sYU+taEzPQblgrri6GMun/v4sBrohjQ+oqwbuvPvKdtbY0x2lKX9t6LCfP3qqlwJ2Qr6fSOaa6cJnF96+g7aG4ybkdjF6Ri6tN5e+WbEy/EWVC/BHAXRUBgvmu/zDQmL4jP+blTGgsBhJ9k/p86K7EfXzPML"
     },
     {
       "name": "AppList.targetsize-16.png",
@@ -602,7 +711,9 @@
       "archive_size": 874,
       "archive_sha256": "6fceaa68a9ba3716bdbbe46e5d8b453aa3484c133be22f41cf9db6a4680fe08e",
       "size": 716,
-      "sha256": "08a9fa09f35b55fa94bad29b11e889043007fcf4f265d329b90a9bc92cd2b1a9"
+      "sha256": "08a9fa09f35b55fa94bad29b11e889043007fcf4f265d329b90a9bc92cd2b1a9",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "MEmu/gCQj2VxMryWoc5j9dvz9XIqxKaArQrpPhMVzfZ0HZS1mAJP0TPsIPgGUgvvzDau1gBHYVbM+5PwloGkmB0AZbmKVra/njINwL1pRgZCga7VCewsINmZVY7RNnsAHPUrgRrG5z2r7qhsgcAk2OTaBI76FUM4LGodanJ4hl4iZk0PjX+e2BcjrFSxnoZ6xzlZW160QM9UmSsUiTjcJtZnn+/X/KSypnsQEIbrsT0FIWHelb5kowxVYzIIViFT38EkSQMCePOSF+oFQZQDngAGIYwF/hMhZ9Koakd4l/UgvHVM+ZYsxFat3FI8yOzpQd7OVLRJ3CES22e4fV+BZpMfFl1uzYgMNVrZQHfKxKoTJxD5Tf+s6/gO/uEqH2wmrT8kjYVeY1U7XNCZuYpCWx9KEMFEYCyZnVZsM/zlRqkuQRfqX+2vfNcLySu5gve4owpVSqYDeAqUwBsBrn1cOzn8t96uJz2ZbOq/zLlaW6K0YSLxCBDSxL6YybLElpW7"
     },
     {
       "name": "AppList.targetsize-16_altform-lightunplated.png",
@@ -613,7 +724,9 @@
       "archive_size": 922,
       "archive_sha256": "4290a2b4980cb61d509034da81bbdefc3cbb7954aac73fbaaf6321455e5d1a87",
       "size": 716,
-      "sha256": "08a9fa09f35b55fa94bad29b11e889043007fcf4f265d329b90a9bc92cd2b1a9"
+      "sha256": "08a9fa09f35b55fa94bad29b11e889043007fcf4f265d329b90a9bc92cd2b1a9",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "hSC1M6UOCJBK9xdQKme64IrJVMGj45oS/42kVdyI2SuWAx8ZG/3FZ26Egyf516tfGdb0rWHiEtYaraFLzwCAlLZcUdhGQP5dtVLUlmBVJ/TGWx9ZSBJMBUQe0u4fxhakz1/FkNeyspumoRbmv0SmKehcwAT80UhcwtozoQmCL692Y40d3Q4ZtGcDI5StVKv9l62mew9eLNZbH0OzWAgxUY6Y8G4p4UiT3spBejcFT/in5MoDOUbvR6DmT6LJ4rLNnX4uKBvrXs6bPo+yYPUcQ5OhaC3qs1BmRu4A0hpTz5dBKPQllUQSNEChJrBA5A3AhzAOJyivqr4JImVfF6nZg8W5ZvzA5dXIAwnFZNqhjWCKa6kxljRifQOrqXwhYaOGkxWqcY//ohaYSlC6rirHlHHccaitirHo2RmrZ4+O6E/H1JUshLm7negQIaSsJu9zWaXa6f0XcDmWmVtvz4ZvorwmsDEzyjZyn4Kt6+Yu7dzVFBcFAofCPcaGlm4fRGpE"
     },
     {
       "name": "AppList.targetsize-16_altform-unplated.png",
@@ -624,7 +737,9 @@
       "archive_size": 914,
       "archive_sha256": "cb7d47ba4786bf8bfc8f871f0b079da4454e0ad52947af88126787f8e38014f8",
       "size": 716,
-      "sha256": "08a9fa09f35b55fa94bad29b11e889043007fcf4f265d329b90a9bc92cd2b1a9"
+      "sha256": "08a9fa09f35b55fa94bad29b11e889043007fcf4f265d329b90a9bc92cd2b1a9",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "Dy1xwcMYHZLnvQv3vpTKsR3DeuC6OH8ybVlX2fN2szPdi4DlwnSfN8DS5MluUiuo1NJjzuBpFGU1Fsjzl5iVIv3d5q6VJUFip+/1Q+RWZekToDq4KNp5bDkM//asJg7e/1+xVFSEPMVYbavv/tci5TI84SAfj9WWHCBtJUuwIRGm3hyo0k1SThc+mHZwL/OUR/0h2zMYNn020QVXggDK1XmfHecFGXr0jM6Ja9iwHqzwDIbbKVTXrb9KbN1qlOfj4+QNBilPCpmS3hCYvmrIG7g75FMCxVTjtIqLSSsdGZmPADZNciVS5Rif2AQ7r8H/JuynGbJ0ohtuFTjVFGXDy68dIeDcDCa5IShr8rJqaHzboJhHeNJwC1zgIUQXE5VbmaBJRTUOgaEJ++QsK37s5iDVBfTG7eANFx4EZ5gu1zOV9hREriL/6hVWrw9bCagxBqmFZSFmPhT9xLwETFLYa7+QZPdb9bu4FEk9HoLWsionRQnjBHFfBPBCZuHHowR5"
     },
     {
       "name": "AppList.targetsize-20.png",
@@ -635,7 +750,9 @@
       "archive_size": 1114,
       "archive_sha256": "d79a2106aadd81192cbbd42d0f2ef2b636eb8b0f75529918a17eb626860d705c",
       "size": 956,
-      "sha256": "4983d5005197d5269956ee056e2ac00ea98010cdd9e3f31d692a238fe61b0bff"
+      "sha256": "4983d5005197d5269956ee056e2ac00ea98010cdd9e3f31d692a238fe61b0bff",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "V7uvHjFufJ5N5JfUSFLOtelk8gLA40PDIcsnrwVKfixx+vweC2v1jaWdXcwPNy9WmOc1s7aj4yLJiIxMXW9UXK0thAj/737OAEX8a7lY6HVCBlQ2jpP7Sfk5X5LzLNJr8mgk9FmJpiLsvUVE074xdMlsmzorKzpoQRYBtg3bRjD+yaJVemZqwiuYTfm5aFSqOQKnPHTrDwuvdVVywpjucKSbX79fF7hwhrjc9+66WT3/k3uf1D0TDP1Pm/v1FYxPGTModdjO5q+h+O6zjJ4B4YC5DV8anBQ/r2W3w67ZjuZeIgVMHkqFMkQ0W4AiNk9X61bG4nnJqCDKOKBuRu/Aj8wnGCzNTt2Jl8rKBHTf8RcCDzVKSuDtv51Gr4X8QsPl4AIT3sa0K1Tnbx6TEgw3mqtdvlyn/fpED7tkVzP+vQLweCMH6EcElr19DyhGRpoH/bsmfUIti2+lICNjAEeFYJiNJ4IrYYV0jxGI9rc/GuRsNEni9Z9IS0TzLuG0gnsF"
     },
     {
       "name": "AppList.targetsize-20_altform-lightunplated.png",
@@ -646,7 +763,9 @@
       "archive_size": 1162,
       "archive_sha256": "1e132d3c39e936d430dae905af1da08ef570a834153329771f31da6ea8931633",
       "size": 956,
-      "sha256": "4983d5005197d5269956ee056e2ac00ea98010cdd9e3f31d692a238fe61b0bff"
+      "sha256": "4983d5005197d5269956ee056e2ac00ea98010cdd9e3f31d692a238fe61b0bff",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "fwN58AFXumFnreKNkwvIiIxZ0VbfxxyRWr365SjUQzEsru6RYZ3MTyRkdAnwu9X9+jXjOdktzpWWABz5c/pKRh76LwM9iAj/F4vVL9DD2t+XRiB+zCraJizWkMIDRc4xX8zALHvN0i/w/LuWNIZiXEjAFGv3phm/Jhggx+eaILTzZVrC6vtycy/NQTCuw7eu3EXTnDdiQnSUzCRS9b6ylGVCr+7MvDASz0OP+SeNKerzd/ZFe1Y+rhK+0fd9L3JmH/Wi8/ZfRigoY0oND2DZ4o3z00jizIb28/rhhQngp5bF227gMU5y9bzWSCgignXGBdJjRvpB5gYwpxNoB6jgPHA7s/jR/AEWTmYiwkhiyBpRBTnUVLdZaGc0kXbuLYmW1p4vp5WbjNrT0NTGpG6hnPYg3g0CTdnN8+AWO7xu4sW80EFkZ0X8MNMbIcPU09M8V/BMUO/gdFcDnn/N9PjbbBztdczQUIDNG1QenYjbtE/lMMLkrSXUv27EUKKIoZE8"
     },
     {
       "name": "AppList.targetsize-20_altform-unplated.png",
@@ -657,7 +776,9 @@
       "archive_size": 1154,
       "archive_sha256": "ee205a6ed3c743310f91a4ee2d72d188c3e86c8a7c7a3737707ea6d6076c864d",
       "size": 956,
-      "sha256": "4983d5005197d5269956ee056e2ac00ea98010cdd9e3f31d692a238fe61b0bff"
+      "sha256": "4983d5005197d5269956ee056e2ac00ea98010cdd9e3f31d692a238fe61b0bff",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "vG9EVi+LhZknymH0PDrtD0PzX2HnjXnZurGnmCRRx/HlLVgpnxrnOO2LL4nUzhKtl4Y25Fnmp5pCdFXkO96PZYZP5I1yfiFrDiJjRjF85FFnBlxhF5qMWcp7N8DsZ7hFM/+/rsTNnQtdutx9H0PeywyExbDdfaPEP9kn6dNtRQ/u4Xb5X9u99TZmTIy9zFMsegAtwVjLO4wU8ZfX2loHeJyNfOqdi9/H2CRZYKi2Tc7ENCtNslDWVGiUysrXTHElJVB+JNBvKLTNQ+N+Xo5PUz8Yv1aasDSL3ULETj1LL4/LGBfPb1Jsw1VksL5I0cUGU6kI4on3q1BtlY5KAdQ1U/C5daP72ZDbMxSWYpytJkNvPmBa+6FZ4pjgXdNCQpOoQvC6kSEN1mlVsKJmIuSqKT/gfpYAx6yKtEdv1HCKtJI59l4PfDqIc2NCrvPSRJIslzGovdFNoqDRU7vYxuScyFkiAC9canPqhnMIDyijkFQbyTb8pJ9/LKalImTLTaEm"
     },
     {
       "name": "AppList.targetsize-24.png",
@@ -668,7 +789,9 @@
       "archive_size": 1431,
       "archive_sha256": "0348a59707106f922b43682dc9a86cdd92360095f4ff872d27615bc48e2d97e4",
       "size": 1273,
-      "sha256": "73c86599c313c5fb408f55c5f1bd873c1b67107f84b0f9bca0da1f05875ebdff"
+      "sha256": "73c86599c313c5fb408f55c5f1bd873c1b67107f84b0f9bca0da1f05875ebdff",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "q1omOB7m67R1EVn/EmulTYRiadwMzoXN79/KtoVCO4fXy+gAUthsSWvQqD2R4JcjBtUhTrjuAiSQxcZhyC8lPGdKrTNHdPK6UwvXaFX/8ThqUZrnKoN0WAsza4b4aUUgr9bscYRxsIDWcyhtlnNZdGJr7zC8ieS6PX04qzDCfb417zADHnIi8kR9ljFCzXt25WAWrpSkC0uE09wm2DZuP/PUAT9SpU1JGIgTdhjym9GuzDwT7KO2W+q/np1Hi6yuTUH/erbqNPFa01cQ+J/F0x33NyPLkNQG1JkNu1HwIE0R/Aj9uAqHL3uD5MkpxOrttA6/Dl8/7STiGgGgY1I3dcFbAb8s1H1AMCkaD3842T1PyO0HcYdch3LU0zh+339vblrm7KAthLaa7eIVVoiSvVGhk76a8W4+Uy1fXoKXzIQYJz3kzhTGNWo/vtvtO3WqDyfDSrMJSDwRsP0++0eh3L1BNyXBgsLzUfBCT976KQydaTpGs9gHe4dzWGSzboL/"
     },
     {
       "name": "AppList.targetsize-24_altform-lightunplated.png",
@@ -679,7 +802,9 @@
       "archive_size": 1479,
       "archive_sha256": "6ec29f44f18ddeead2b7e7bb50c370223e14362bda44bfb095c91e1dfcabd3f5",
       "size": 1273,
-      "sha256": "73c86599c313c5fb408f55c5f1bd873c1b67107f84b0f9bca0da1f05875ebdff"
+      "sha256": "73c86599c313c5fb408f55c5f1bd873c1b67107f84b0f9bca0da1f05875ebdff",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "W2vBuvtkWzUjaspsjnM5DbTJQ/8WgNXul2TLu++oExQ+FTRe/89HUrg8ax88+nXzYzwqdg7Zu26QoQ5l2JrtRiu3N/SfJ9vCLvsKoen62SmfPVjLlC24U05/SZAgG+irtuXxIih8r7o9C4Nzh1bkuCDTG7lEpamUPiB9u/q+kh+XujGcDrW9C/6XQJtKqVlDBG0n+sSkyr6HwyEU+lhlXYuxJDYHZO0gLmh2d0X8EEeEhEd9D+mutvun+aqwDTTzqGPUaTdvD3NDaeE5PUr24U3MU0G52b6fkeEe4FFIascseg4wZ9Cr+cjH6y56qOdZhbACuL3xdqr3FLCWwqj/lKjINyFv0KFHVs5Y6aXc1hxh37zeaOLuVr8jv2NWj1oG73Hw+FtNNn2qKpfqeGEebcCji/U6C7piXmS72XT9YZQ/iedtChEG0Y9kCDNv6GTf3DCSIbmXaWEY1PR/UAfqTjGm7qyykzK6Kwd6mkCBK3pQfkpdGuQGwPed3VWo46uZ"
     },
     {
       "name": "AppList.targetsize-24_altform-unplated.png",
@@ -690,7 +815,9 @@
       "archive_size": 1471,
       "archive_sha256": "30baedd8fb50aa1d281d716792fae65493efed28690af0a52b2fdacfbbc63b67",
       "size": 1273,
-      "sha256": "73c86599c313c5fb408f55c5f1bd873c1b67107f84b0f9bca0da1f05875ebdff"
+      "sha256": "73c86599c313c5fb408f55c5f1bd873c1b67107f84b0f9bca0da1f05875ebdff",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "J6qfHpdN6nBagh412CsiPsQ7l88smh6a60EhWKj1dH7CgBbJBPLA8PZAnEP0AUwe5/q6bZ4ZKaPz6xPLzh8wL3ojsFY5vmReeO+IbKGwIQpUE3bEr+19FWXos1duXN3cBFhrHaJeRhTLhrpiwcs5E53QoJz1gCWUPMwKENCRdBQ32sv1Q6ibNU78e5ExLhn6M8Hqjyw/uJbL5148EYUVjP32BFZxm4R8xR8DZIsN7dzSTeAsZgi8CV6Cdueyx6jrAVw/FmVW0Ag32Fwju8JFnVeJ8UFAiE1+7fJoZNszVBKbrlYTaGujmta1WLt7NyAnaImjd/TeTXVHGKaJri5XVOIi+efah8/FBiaRdk2lAZBzK9dSw9d2NyM/glGPaoF+emZS2g8EO3RCJHm3jviHfQNv0+AvCtduLNnp103lhzF5/JM/IzPwlALy6AuuLJlReCfHXJF+npDwvRlmoh1n6MwRCpYh+XhURzscwebsasaXKYS7NM/aSMNSOcqt4+yn"
     },
     {
       "name": "AppList.targetsize-256.png",
@@ -701,7 +828,9 @@
       "archive_size": 58268,
       "archive_sha256": "30f29ed62a3b0baa5a8502f8873169f0d80b17e45013f114c09fdbd300853ad4",
       "size": 58170,
-      "sha256": "53c581ddcb10376c885e3f3304481f2ff7a3cf0a6c066052c5dc205a9d9a77aa"
+      "sha256": "53c581ddcb10376c885e3f3304481f2ff7a3cf0a6c066052c5dc205a9d9a77aa",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "vMcHvuCgjpOifg/xXpIvhty05DV8EYJwKZ0HM2qYEfYKfzUka81Ng+a9MFQawO8GjcDRsvLNZfHs2IPeulC7us4rhh6QGLqaG4NmnZ8PAS4R7bmtxFyuNL9kLgaV1y+0c/xx5iKijDBweVi2ng/nIZPFKxsvqLdFREk7e61fciz/UJsm01+Yyk3/Qm4Iy9o9dEzEk/Xhyb1SRdLLnTTmc+4rgZA5lsDvKV6oraH4wLuPa63jp80whwvSGaCOciFeVUfhWJuiZ6cbWp5kONl5Nc6R+MY02IttpausFoiOJsXr7LIq6u+JyPS/HG9yg/KtUxlaOvN0mLyPutFP+LJ5IEwliuapwXmuFal6V4UB2docmk5paN3Noz1IMF8GkHW+jmrZcwp6kfap8QiVDXE/EB6m44pfm7L3TTignbbj4XrJ5mKpZYAUrmbiWRlbEpw/g20PRhYcyVUV/gwqEPKgLAmo9ge2eVIYAhBxvvhlJkvRzdGAAeInFTxjyacGkljg"
     },
     {
       "name": "AppList.targetsize-256_altform-lightunplated.png",
@@ -712,7 +841,9 @@
       "archive_size": 58308,
       "archive_sha256": "106e06e79b97482d0c56c24b1ac34801e7f42df8342e17ad1b8afabc93e9e121",
       "size": 58170,
-      "sha256": "53c581ddcb10376c885e3f3304481f2ff7a3cf0a6c066052c5dc205a9d9a77aa"
+      "sha256": "53c581ddcb10376c885e3f3304481f2ff7a3cf0a6c066052c5dc205a9d9a77aa",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "j/dQFxpWSZMwnA/nWe21QHigBV7lcuNn79PTom9vNwllteLay/iCy9l3yoqFKOc054VvIfOF/loOsTOvpEbLxskB9Lm4GHk6XW8I7zty9d3le90iXAMHzzEYoKNrr+YANtD2Aq8G6KsecQEOYlLDw9KIX9RE0ioYwUQNX81BvlKCNBFS8thW8sGpnhNdF05RODihembrWveO9ESU03sWiDxU9Kinsz8dtyRfzQO2Bjp9R+qkPF0m61xt84sgePva9SXXk57SfQe1tCxhjW08GY+UFKXcSZxcyaa9LgJVSntVko3QCaqXDtgLfmyAWxOV2eTyiVZ8vztBS/UiE2UrCEv/qMo7iUQlv2I4nyLVYe0xs9lc070OzYJwQkhcvffjsNoWxGL2BawrKEGmsVDmDwSTiidg8CWWnpTrTI0jQGSxU4nyiw2MYaigxTbfvlNGZR+iq/XqYN39/DqGcPvFEwfOuaUqREQumIyf91JZ4Saq8dasPwuG1mZe7uDvvh4s"
     },
     {
       "name": "AppList.targetsize-256_altform-unplated.png",
@@ -723,7 +854,9 @@
       "archive_size": 58300,
       "archive_sha256": "eb29e3e955c4aeb1178902af81e48b3ba7a4ab918e93242e4b35b740e3d664ac",
       "size": 58170,
-      "sha256": "53c581ddcb10376c885e3f3304481f2ff7a3cf0a6c066052c5dc205a9d9a77aa"
+      "sha256": "53c581ddcb10376c885e3f3304481f2ff7a3cf0a6c066052c5dc205a9d9a77aa",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "BH4pJvOjmZIGUs8OLbxX7Be8Cqw4SrnUoII0d/wUVqDyswj6cAVH0k+0Zhm8TQTvd526PmPMqBmcPfvgW3UOAo6QLgxdV/8kk9Tst9A1ertnL4xs3vmZf7xSo+tCM74PR3AbfWfZmrxZhdBOmRoPo/CVgAbRlbU8ySW5EvjrRn1I7PU1jB/57klXxpGAfq9HWPPIix1dfWnug5aUoAXrxzwIhsKtCsXbSrs9uHNhHLi6D6+2a3d3usZioX63nraOrmSj30yO/h27pZAbU6Igu3Ef1Cq0FxJS6pwAjfrSEIHsHf3WGzg0B8h9lWj4ZtpBmkQC/eRLG01eDLBBvci+wxpYXxeCznDLOeL+BEGKw1u4C9/J9j1cFQF42hoKqFQBQwcVrkczNLmWsH1R5aptJbRlT85nEAGaK9ZkznhmepSfakRNCn2hj+634HXEtnxUKXXUDAS7HKri9+/8GS4Xowo6gZG4vZDeIp6TQ+pKKlOuSED79S4qLVMNLqYn9exD"
     },
     {
       "name": "AppList.targetsize-30.png",
@@ -734,7 +867,9 @@
       "archive_size": 1926,
       "archive_sha256": "3d2cb6bda7e46b09778931818b301b836250e3807088e4cdc11d4a091ca6bb4a",
       "size": 1768,
-      "sha256": "61b107cb0523f16a98b286e63ccf076dc20b8e675bd945d7f7d38eb92beeb1d9"
+      "sha256": "61b107cb0523f16a98b286e63ccf076dc20b8e675bd945d7f7d38eb92beeb1d9",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "IjZvST63A/KogA7MVFKJ4Gi+X6LKkWJc/thvMDNkhVihWptwuQK+dJmiIkkkht3e1VD4GREr6bUJ+5TbjGIs0RJAuq6ylNVOxC68JberlAbuWjvG0G7ggKO9SYuIBPbGohrb+kvXzEt9KUaFIS1HT1xPMRVAzPRVBaqAJaaXdeSCdjMjyqTJCykjUIhdOMcKtLqakDtYtvma7Y3lOTP2dDycryj/VnG9Gvf7/7wMR7a64ryuCrk4DScvC+WBXFe+ufQGQBYrLZCX/ewsObTVkw/e0Bwxw4Bxa3p3ybdqdNoFJ2sSZ8NNHB2xrnVsjlXxLaI3y4ai/9ZRasjxKV3uLu5DhFppke/mAPmnv84Czg0l44Ux1qJzufL6P3S8WjMpSwy2piUgEUcCluCJ0tMzGyFbez8u6jSkMft9fMRKMkwInSYGx26OIe5Dkoycv5TnLUeXmxYpKkMcNiMVuh9O3xP2Pl0bHkNuX3rZLqYzNboDiLyTy8pYfy0X/bpRWLrN"
     },
     {
       "name": "AppList.targetsize-30_altform-lightunplated.png",
@@ -745,7 +880,9 @@
       "archive_size": 1974,
       "archive_sha256": "c9362dc4425833976513d5bce112623812e2859e69ba32d8a1d000f4a390b701",
       "size": 1768,
-      "sha256": "61b107cb0523f16a98b286e63ccf076dc20b8e675bd945d7f7d38eb92beeb1d9"
+      "sha256": "61b107cb0523f16a98b286e63ccf076dc20b8e675bd945d7f7d38eb92beeb1d9",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "Tlx19iL9UQynR6trmlv9Tb2Ap2BqXMPef4m9vMDuyvJwdBDmQO/P730jBrGc/U4IWjyJ1smEHwSC4QDq79+2SSg/VhWT90B4V8KJN6WSi1k/o11g3eaxgSkVgMSOUDaS5DV4lYPFFJeFdPUXKBAi6n2B9ie2aU5LF7kX4gPn1r4J1kNo9rH/e6f8MBf0eFBlxkZMgY2RWjr4R+qqVBoV3A9LnnlkXkhPIsiXIqxt+iW6lG1syO6N9zBDld8A2GhfbaOj7ihqpN/KBIyGqRAADZeYdnh6eBNpcnm75YoDyERLs3XqvZTBdtt3d4yapYW8/pQfcXFq29qjTPF+/qL4XW2rsXOlXsNIZSlJMD6UKAMfobT1Ip/T/ztjlrx5fbEyzS2zIWgpF2kI4OW/xg/ScekvuCUhsq6Z94GEZ749S0FkW6HfDyKaPtO4rQjL3JpnyTGUhetdRdEVNFdXVmPRhlvLJ+xi5b8/pVccGG0vHrWIx4WH8Qf8LYb5sLtOA1V7"
     },
     {
       "name": "AppList.targetsize-30_altform-unplated.png",
@@ -756,7 +893,9 @@
       "archive_size": 1966,
       "archive_sha256": "e54c325101fda87b7b563f0077d7fab2bba3ac6246abadcf7946662a143eb1ff",
       "size": 1768,
-      "sha256": "61b107cb0523f16a98b286e63ccf076dc20b8e675bd945d7f7d38eb92beeb1d9"
+      "sha256": "61b107cb0523f16a98b286e63ccf076dc20b8e675bd945d7f7d38eb92beeb1d9",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "UbNhO+I1Gw0x+PprIhiqiaNmPP3cWPGGAHqex9ZL9PTMraAWX5FTRq+V7gb2ygjTyU4NB6rUAnmarLohE0TWPllZS2OFMt01ljjFFPgfhSIVU7mt597kAmMGPIJ5PxbF6uiYWBNJiN+4OSjzTbzqJD1BiYNWShJfGeTb719fxOjvWxqrlnLdUUh9iS3LqOYP43dbigKMjL9Ban+6FJAgMJfr4bIFMEq4tNNcBz+I4UnuXrfEDgv2iQJN0ZPLaQrbe7fR7YcyvEzEIHExhp3I89SkR+ZD4khjeZuPNTu+2gzzIo9XUmvWHsX/u30ULXfZzrEZrnnDFmAOvIy349yDIes0r4C3hn+dX+L+gHoqKY9sF+EgRfIPiqzxdredwjYd0NweYx8IdVoPvE+5/MoYwpVoCXhkdi7ws5jmHiJIRyxox2z4L234xn1aoeULlRTGG8eaSj5768ZRKH5GUjS8EFOy6QwutHEVk88RH+uk4rJM/Sxpgt2xHVzXoLomb3Dk"
     },
     {
       "name": "AppList.targetsize-32.png",
@@ -767,7 +906,9 @@
       "archive_size": 1993,
       "archive_sha256": "2ac22c7c4fce7d60359386d8cef6a6ec6705f77eb9d6a580e245000e60a9a154",
       "size": 1835,
-      "sha256": "73104c94cf362fe21d5075d201d5d8806b755ed64b6f75413bfa543a67819fc2"
+      "sha256": "73104c94cf362fe21d5075d201d5d8806b755ed64b6f75413bfa543a67819fc2",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "pIFe4aC7Eo50LQS7WUcu7L1HOjKdWwZlfOgbUAMsSuzcC5gHpj8mc5A8J9U9RFTMh/5BCXOmy07eCsR2Ff+CvTL1tdHCkLBXGMlpCLHwB8Ob+Fi8h3rhsZb2zIFKY1zazzrc8jfQ9Z1H1FUBo0RvJ+Xo2WzzCT9qrXspuh7bEAtATekZDEY9dKmOGgs4GVzyKW0pt6YH67KL4pIW7mAb9MXPazdh6xwptL6+di+0+Zx3+tIvWVQAzhNoMz5M4K0qAuZ/g3CHuXojdgL1uPathrbx17ntiHxdqm7YdmGwgb8S+0fO4eIsYoauVlf/kyzOpMCWJugUvkX4DmvMuWN3zKh4fBxdZjxmI77N6wZZHeux8IhJQ2JU+QwzSG+lWXMBNCZUGDKlLJ2bse/+fs/VgRFFPFlUMBSVwqQLDBjOC3/4f68/8Oc8IMS/7IDfjI3bSaYlc8x7cYYPY7xefodd9NwPQMpY/ikBa8+WFcisCUuArAe6/UQTit8fp/KpUXrg"
     },
     {
       "name": "AppList.targetsize-32_altform-lightunplated.png",
@@ -778,7 +919,9 @@
       "archive_size": 2041,
       "archive_sha256": "c80e1c74d297b5e90a5f78a3cc1b073ec3ead7ae127384c151de49a2d2f4d258",
       "size": 1835,
-      "sha256": "73104c94cf362fe21d5075d201d5d8806b755ed64b6f75413bfa543a67819fc2"
+      "sha256": "73104c94cf362fe21d5075d201d5d8806b755ed64b6f75413bfa543a67819fc2",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "bboL9IOXgk2PYzADkx8BHmnLv9J1TXDBnVqsSmH1kjyqV7E3jxQCcKuinpNyNK4vCEj1aqROssiqw04TUJ2J6bWtUvzFCKaoYzD3BKHuxb9EcUn6ItCvehmnHlOl+gqEigj/yIa+oHTw3TN1X2x7kAcBsRV7GpA97eDyDQCRy3g5Zz+PNNYuD3ni4hEvsIHpWtAiJ7LPAhDPgtSr3XxcYwK8iSOr83pbE4vroIpWFP1Vx88FFRUmOW4pExw2d3oXTxTd4L9VUO83HJJH9g8/m7x+Vy+SFK469vOGe3kfO0lBi1O6mxkM3B2xIfuO/1QwxAst7UeNiSJWvz28lTCQ0I0Ws+Xf0JmSot1DnjonGMkpSV0QOZ9+uT/Gvd3obp6/L95DUm/kww3dY5mKeoRTPbS6gTV9EAESJmZI+MClC0KSjA7Qg/N4hTztlF0+md5nZ2YbNrNYuOC4LEb1COaQTYK8RUmZBGQ5zDzWkQyFU296csrZF86K9hoRA+NPImbM"
     },
     {
       "name": "AppList.targetsize-32_altform-unplated.png",
@@ -789,7 +932,9 @@
       "archive_size": 2033,
       "archive_sha256": "74aeedd18dd98cfc9748e38eb6db5ade04d043df0d6867f875c2b3bf088afaea",
       "size": 1835,
-      "sha256": "73104c94cf362fe21d5075d201d5d8806b755ed64b6f75413bfa543a67819fc2"
+      "sha256": "73104c94cf362fe21d5075d201d5d8806b755ed64b6f75413bfa543a67819fc2",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "ix9qnZsvti7xnKVIe+eBrnsP0IIAEabYL/yjfcGSUOZp5So0fcWqI+ssDRrdB/dTZau2FILHtS3Qx3+le0gnwWUge6zgYLiCNrWp6LXUegfZIx2pxcu2+2rK+Tx3hhmM4w0k7LfecQGrAuG22oWmji5j7ckLKRfHPD7XpOKlM7DOwcLdRGmUKrWBSnbNH75LFoupr2lZxbMHIhexfpAmsDkInPOmV+1Eb+0dhUL7bjSiDnwjPXoOQYCF6lE1M41+MYz+zg7Yz3N1WdLuGlIpdYbDS4pRCzNiHldYKfPqN8Pm2FKbsu8HPJIrGSB8BEzWtrd39dKrX6P7aB2SxCKSYiqa2wkdvUn974/XwxsGDi9ne8G4yo+6ieCy04RMj677tjOUzcslmbO/qoe1pLWZCkvJB6PKzrCqKLPsplx0zyodi3DexVoO/KfhTYCh5FblsxffYZ92asKDjEKtnUrsc1XpTXIB+noTGNVnnjqGbgHtVy1nrrxsUAs32slXR0L1"
     },
     {
       "name": "AppList.targetsize-36.png",
@@ -800,7 +945,9 @@
       "archive_size": 2418,
       "archive_sha256": "447c23cce6aada70274bd996cd51f7fcf8d0cd3516fbb1fffcdc0e9dc1915036",
       "size": 2260,
-      "sha256": "543881f9ea3874560c291881c7365bb47e64df748eeac29e43c92818d6f99b78"
+      "sha256": "543881f9ea3874560c291881c7365bb47e64df748eeac29e43c92818d6f99b78",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "u0Q3mEQPmVEVb1OIDPUBxgpjF2Ete1TRjnCk+EqBIt8Z1fQ3QaK6ssJvhdvVB6Dg8hh5JOdxOMCp9j7bHv4+VwGmEvTvurWSLDxmy3AEF5FP2u5mbSJxJ6JLusWfSRBSuFQ81A5o2lCtn1wpdo04umg2fznTC2XlGM7+H+z/VSgPbUJwFJrghfbZRmQTrowObuSd7SY13MwHN0/WPnZMJQO+CKjGRu1zxMW/qBMIEDZp0xL/F0x8OLFTJyV/r1wOVYhMWLp0aSU5G5FItQ9H9YyrZjRodwXo8iMusmMNNUYtCFa+vM/jhBDU0fB0nGRupJpEr0MxUhHfZjEiphr8k2I2KfWPSLke7rSsIZD/lFnjb6GEOmI3To4annR5wmMRFC2WIbdfYBnca4kp+b9GjudCNWOBTKe96rM8l811HxhGZPoAaQqvZPlnttgJXm+YArqWSy1sySuqLYzfgzpiDa1Rrw3g5s986C5NuxwNSQM5ztZ1Lc0MwAK8HHLwx3cL"
     },
     {
       "name": "AppList.targetsize-36_altform-lightunplated.png",
@@ -811,7 +958,9 @@
       "archive_size": 2466,
       "archive_sha256": "64056242afc705539d0f4429731ce909c85b4f8ee1dfde6cc2a73ee4792c97b1",
       "size": 2260,
-      "sha256": "543881f9ea3874560c291881c7365bb47e64df748eeac29e43c92818d6f99b78"
+      "sha256": "543881f9ea3874560c291881c7365bb47e64df748eeac29e43c92818d6f99b78",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "CItEqte3szLaU/ALwI/T5YvNPMV9TLcbraClAkFpRJHndwHzjUPw6GlsWFYbpTuRAl3l3EFCi1H5XrJz/gQ0NXw5++eDUi0V7IQt+CR44zsYAI3Kob1jiquIDm0uKb69JpZ8X/XB6FBU1IYujlHdqtpUOYgdTl6tiRiz3MBO+9A7O9xYU4oxippK6i82PNDzZISylDzJUA1D6OnfRah6ZOWLLEXBwbbkagYt5KJsFyg93I13O8Q5EIDbQXs4aM2/q/9Gzca0plkMZeqR1Gsd/go+2rsYgP8fohuAHV8IsigT/EKtOTwpCZvhW2rssZEoPs0oGWOVws+U1GZOC7YfaFFfoMLD8D03zteY7gJXsDei9aEx6/P+H+B+HLngY+BDtORckaQ54T7XeyJ2AWnV9Qo8FQu6xcfQmxaa+AJT5FjVsx3Ebs+GUaasnum7o/Z15NWWT1BO/+ZhMbpVAy5amsct+CMi9pUH5S0is+zpCa9d1ET9ZEClrRr4pctTruSl"
     },
     {
       "name": "AppList.targetsize-36_altform-unplated.png",
@@ -822,7 +971,9 @@
       "archive_size": 2458,
       "archive_sha256": "63f6c05aaed94b13d23e2f2f5c98571b5e538afb1a7a35038d2a35a97de23f3a",
       "size": 2260,
-      "sha256": "543881f9ea3874560c291881c7365bb47e64df748eeac29e43c92818d6f99b78"
+      "sha256": "543881f9ea3874560c291881c7365bb47e64df748eeac29e43c92818d6f99b78",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "k1i+pOZAX1MScNUYz1qZTEn4NtoltnwVZjcBt2jFbY8LzUv7l7sY52Jt70JxpyBAyMx+rZrJ12TBMW+Jxse2kpNaLUB1WVqdhq6GD4u30tOC2SVgckQLeYj6jTHcpSIXscH0IxdI+Lubf657CKNSvwYRQE74PGc1XCnSZH86wwd7jSJ2/xvcv7SZw1fY1MePkFNmJBgIzygXENS7Got91CISJWBRPAkWatYOcHX2nLZ5AFLFY+WKPoOkzfKDe8+Nh2C9vWgb1O2iyi49LsTmESmaaEhg71aUhS2ncymUfr89pH3USNtin05lwCzyNxCS5wsbLWb6k72k9DOKLhJz5aX2VlfQ5wgAiieOD5h7IDUBhBQjZpeCjJmWDDSFeoyKNOCI4T9NvNcQXMZYUTLU8mbSwM69F8+6p3HVErKRwXZ2MGaS2bQarAG4NYQ4hb6CMXiOe3G2MnbCe+gu+NOGtkGlCVSsm85dx9hOBAnuJyzuCm2MMa92XPvlakzpoca5"
     },
     {
       "name": "AppList.targetsize-40.png",
@@ -833,7 +984,9 @@
       "archive_size": 2709,
       "archive_sha256": "8ccc120e5cea9db6f39402502528e36e2fc2a5dcca2ebf51985472e3a4fce663",
       "size": 2551,
-      "sha256": "ddee550bffc38384ddc15080c0d76f10f69ddc1c07adaa1126684d7aedd20ad4"
+      "sha256": "ddee550bffc38384ddc15080c0d76f10f69ddc1c07adaa1126684d7aedd20ad4",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "IEgyDU5DJw2WZueSxvfEXSyHo/gUIIIclalIKDjNBKFPEYTwZAldyRWfYRwxKF503I3+gvs4NAJC435osWnjrnd7UA+mdvCcwW9qiqSVhv1YYm4KshxpSD13wjFm2VivG0Fc6DiFlNs4j9dlhJWt8yEGmleIQMD6Zvs1eHXdh5lteFQJAr22ql1/VkdsiBCiL1fu1NeI1w9YTuPa9cOJDmLI9J5KpjpuZZsEkhJZgFxlLRIIthGwEho1Uv+jdFEbvjzYUscRbFQBTFchpwZrPLH5dqIZXSJRGoPnGPu7PTe8UiW7VOQ1/SP0ULVly8WWZnA5MIWa+5tevzCRnhgflRe3a8gEcRIW394rPMBO091hO73YlWKsRS7Wg7QlgFAejj6HfWeJdIOgO8bI6EEc0QHeYIOb1yZt8NHrh66UVqEnspEKaiAozwNyddQnlt3c8qwcRMo7WI3NzAVKNpMscp/UGiUbYpB2SOT1s1zEtBaBNyiG17g475zwKFq2BAO6"
     },
     {
       "name": "AppList.targetsize-40_altform-lightunplated.png",
@@ -844,7 +997,9 @@
       "archive_size": 2757,
       "archive_sha256": "fcc97aed3d677a65f30506311f6d3b8b978a8ecdc09db989298d6b37346d0984",
       "size": 2551,
-      "sha256": "ddee550bffc38384ddc15080c0d76f10f69ddc1c07adaa1126684d7aedd20ad4"
+      "sha256": "ddee550bffc38384ddc15080c0d76f10f69ddc1c07adaa1126684d7aedd20ad4",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "pLay52Bph/tN4WYcJfIZHh9Elj8nbnP/kgw/oTuvHPkKqOqfZQ84Gy9Wdi5krMF8LPNZYVFTNaMSKCvJcRgt/lDd7jnU+wRQcNSrreo1QaBf2v5XUP2Sv9I98gMWlXXppmr8N4/vJeg4ZHi8k+9EYJQmROUMYD9j/l85jHNerQUXFElstpWkt0AR3yFGRoFEAspe3xHAPnvVOFW0bS39MtOWKclkJeFEfbncL63p0tih+QSuPbWvHsoY7pU0jPcZJ+5kFNdv7HWNYMOz1ntsql3bvOMbyyS5Ba6KD3Ikq7iKdVkYXUkx3Bh+YGw8D+E9kv2Y3+mmFe+f5w/kMLI6aKs9aDh8VF0Lza1u5+dBdQN3HKCUCmp54CIE3flU+oeScqhKagv0qonGtqtpeP+A4O/4aXbI/u1wbDxGV65WJfONXcMQdkN+v+RRwAvg0FL593Uw4H8wjTJvnT3gwvV6erLzSg+A2lTYt15G54HgGEmryzxQ7sZaEsn/mHrwENAF"
     },
     {
       "name": "AppList.targetsize-40_altform-unplated.png",
@@ -855,7 +1010,9 @@
       "archive_size": 2749,
       "archive_sha256": "bee596da9c07dd5fda4b8d46a168767c3bfbebda5d26ac313cf743f30ebbe2d2",
       "size": 2551,
-      "sha256": "ddee550bffc38384ddc15080c0d76f10f69ddc1c07adaa1126684d7aedd20ad4"
+      "sha256": "ddee550bffc38384ddc15080c0d76f10f69ddc1c07adaa1126684d7aedd20ad4",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "gsLbxZImZhqrI3/AcnuOygFGbsPNL7y3PACkj76AL3IhcwW/auH9cICefxYyWS8G7aJbnmIKRBCQvDHj4j52wVfGuOxo+XP9nX1CjbIy0in2+fJUgmSzaKPX/32pb8E5uh0E26gImh87gnAaJI3XPJ1CNQH4Cwb63z87tpyoMa/h2MbbhU05KmCou6E2W8rpFfcmuZKMcf7OrFcmPYeURvVxAt/9rZjP4Ea3iWQdSUXiVL8GLgggd9eCtLkgwmqqeMjN5723B5pBFwIQQcqOAcfqPoKhaj6ZV4ymDUfUM8Qqf2QJvIjnGx4l7/FM2o+as7WQeKlYZbBa9zDTKqjkfJuUyIp5iD7Lv8VO72DzOSpjduPS/IK1P97cJoBGUmZbmZUAGx4Dn58/Oa8x/JQnUYdy8ThjeBOy40k7mZrna2JRvoJe773VkNOsezm1ksiq/2v/xwYFepx3RwvlCkUVabXXl0BKKcJuO8320t4isjO8vPPPjC6RtPYm09D/ThH+"
     },
     {
       "name": "AppList.targetsize-48.png",
@@ -866,7 +1023,9 @@
       "archive_size": 3712,
       "archive_sha256": "3505edaf90ea4ac76f42500397996686d81e23ccda8e94a6a552818400c8e38b",
       "size": 3554,
-      "sha256": "c28b6d6cca45b01e931959a6df8758f96bbc6b676571e03211b57a0c9cd3369d"
+      "sha256": "c28b6d6cca45b01e931959a6df8758f96bbc6b676571e03211b57a0c9cd3369d",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "HCU1bT45hdkGwXuBIylWmI9BKydd55A4SKyh7iby29kt2cYI/gAqRaob/pdqYkxDfAMJM+XqTC648H+3P09+A9qaxLM5N35jXkwUN2or+yN5N4mkYWs6tqo/GMCHOCawypSybC8/0wIVueUvK3VsX+XYBMr7Z4VRnbjQeyVa075Eh9BGjfcYD8Te3eJVQSM8WFZE1G2vkH+7Oq6crUE0CSweEsPFRezf/iPsRzRih4Wt7TFw46SpFElVgaDRLmhHEyAjvgsqfAZe0afpgJqm+uYBqKdoAHOYbowhGYpi50ZBufFKffE6Vn+jdaOTzypgIG1vMAvXh0BkXGsABOUcUhb0nH4whGm0HUIv9gA2lYjkJ+CUCWwUMLrcqu2h1JQh0LnJ43hxlguQzrxUsKUEDbC5AeljIvEWfnisN4q6b31cJQSMPH5CLN/PDJIAaoJGLdvFO5BPu0A5CxyDfeQ+KPp8wsApD6TUlxgqw9L/0a0paaQhs4sOFBrsHryS6yrG"
     },
     {
       "name": "AppList.targetsize-48_altform-lightunplated.png",
@@ -877,7 +1036,9 @@
       "archive_size": 3760,
       "archive_sha256": "89d7eb335545953337042a192272ef35cced7023583df5cc0f5c555436657e8c",
       "size": 3554,
-      "sha256": "c28b6d6cca45b01e931959a6df8758f96bbc6b676571e03211b57a0c9cd3369d"
+      "sha256": "c28b6d6cca45b01e931959a6df8758f96bbc6b676571e03211b57a0c9cd3369d",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "JETSbFRw0qxDd3hIomIq0C4OImraMlM/cP25ht/+WUGfC3HvXyhSlsEE0YMjOjRZG7fREoxz6Bg8o3uM0r7htSX63PAu4qxVnslU+oAvde39EbwvI9vxssVk3wgcngOe3kXjmufVGHv5/HpVdxvr9zDYA5JTSRTGdEjfQkkdDGsydLvzazdo/MQWv/oKNZjumqogpXE6UGFRXV3X/HIqmyQlG2dt3zUS/kkANEhOkyMJ803MzHxHE8jXCCnwXL1IJgoo6JB8mF6TmA/JxL77zfogotWqNnRWuLzg2OCPy4f8kCjPYZmGIRUH9xSgidHP681QeytZUo8aKEahsvWaTdoQ53HF6zgkuQThqt4xW8qW09ykR4vEG0Sr3B8/pDbIhos2SJKPHsuI7p4UFhny8KvRoCO1xA09fdNPHR3y+kH8hUVthz2R6l+sxJ84Z3/8HgicTsdp1F0yMDizHYc+CGvTXhsAJMu1TShMfX6FhsgffSGVC8BfQr262eGfkdwm"
     },
     {
       "name": "AppList.targetsize-48_altform-unplated.png",
@@ -888,7 +1049,9 @@
       "archive_size": 3752,
       "archive_sha256": "723b79bb9f834dfd4c6b368e24338780f62b5118386b390538089438c2ef4ef1",
       "size": 3554,
-      "sha256": "c28b6d6cca45b01e931959a6df8758f96bbc6b676571e03211b57a0c9cd3369d"
+      "sha256": "c28b6d6cca45b01e931959a6df8758f96bbc6b676571e03211b57a0c9cd3369d",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "ql4gYscIsVeHIx4QdTriz8JmIs6pmYk6Pmhw6C8zUg0CdEf5mjCTZ7swSQjDnuiB6trP5x+1v6yhlkDPS4VXSfvyEKFMGKcjOg7ycRQO2spFDywhT4eqv0A/TJ5/fsmavdkjAPcN1j7rTNQWe2wY03remkwmIP2dziQf2Eg4czEelz411OdmasvXni8CkKnVc86DBNNXi9/AIzCcoi34HAgtZnkzkogeGPjEevI5XBkrtz1/p1MwnqNLQnhc7o47lU0TT74b627gNDmrEnCdCA+CJlDMXQxUq//0IZimzlkvZ8WeS4VY130ugLuy1yIJruViqgLBGjv0J80/vL22W0xttAD+4PxzeJvniP8V+1eNBX9LyhB5klG1kw1N0x/yQ1Wk8O7rmG75kxRCuVtNdmlNGJEBQAS5N+/HhAON9lP3Txk3wzvtxdcSTQdf+SHDzXLlsTt0SM4Xp0cte/snHLi/fbgabrn8kgOyD2UZY/qYFt6NiD8CgKUVOiSilEAv"
     },
     {
       "name": "AppList.targetsize-60.png",
@@ -899,7 +1062,9 @@
       "archive_size": 5119,
       "archive_sha256": "b6523b8e1f9745adaff5fc441f4ff71358c2a988dde390b9bbc6c32058a71e07",
       "size": 4961,
-      "sha256": "40e3ffdbae888c1d36e7b8a907057097bb371bb32211764d7b54426234882a23"
+      "sha256": "40e3ffdbae888c1d36e7b8a907057097bb371bb32211764d7b54426234882a23",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "g5Yc3oI64cL6NIfDQgl4k4beIl33iiWzzv+2c+4i+6V7fsqXiAK8zY5py4+MiQxyRdjL+IQ/LZpV8gNbHQQievUGKzP4L41+yPF7tWJ+weY0x9I2xO6aGcvkgRy4VWbEqMpFFmO5Bg3R3Tz2POUZ0UUBZtBfNEoUyeqjgwrqvAjjwOGTCb6kJefcc+5sIWmBgCVi/lb9z3eFR+hmJfOX8oMySYfx1VjeQ5IHF4mWPvysg7P33hotZ2AXaNY5VYkaxXkn8ec2JqMvvAGPKm1OnQpxhLDaSz2JqDumIsm60n2JXYWzmHjcO3SGVAhTbI+IOy15ugI3OxtOrLqRHxyLUCgWvoPzmh0lqzrCLm1vWmd8VXhMZnHfkCW9sSDlFY6rLZay7VGmXeptZbLrNiMlMnaDEuvuzPc4Tq+odFK+mXxGOGcfO7mrlwDkwIS5C3q7MTWm6cq99harSQrUSWPGZF76p9rlwYP6iYDsPY/YW1hvF2ZBBD6wV3oxcmQG8GbT"
     },
     {
       "name": "AppList.targetsize-60_altform-lightunplated.png",
@@ -910,7 +1075,9 @@
       "archive_size": 5167,
       "archive_sha256": "6eb50dc4d4ebc6c781a00ddf130c6c6973d23ff178ab92f79ea935830fe27c9b",
       "size": 4961,
-      "sha256": "40e3ffdbae888c1d36e7b8a907057097bb371bb32211764d7b54426234882a23"
+      "sha256": "40e3ffdbae888c1d36e7b8a907057097bb371bb32211764d7b54426234882a23",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "FWIPNPWwBmvJTmkrRPm6eVJDFfLd/IRgiyM/AFdMvFmmmoAhX8aP0KLcT2X4kMTwJzWogGwp13rdJiXQBbcWo1M8Djij6+jDRmTRpzYQ14Ljm+4hFIXS6Pr7CsRtSn5cEcP4YEZc++pB3O8Xihe3yWv0SS9fI1w4RYVq2gG6/nGjej3XpFs+lev6DD8G97ywjvmaJtfdVmRA1mupQtjzS0fPnq8bvtzju5zaJO9W/dTQr+YBYrTgF9OBjbjfYoUAj3VoHNXAIee3HaTv6PBtl1GJerSfSQuKjHwyIbTOg5ZXRTkUqm34zvrh2aGw3e1k4yCgScvHrvRV1NzIp6zIxoq8YMOiGadwzMu+hvUim2ZJcOi0NMOxFhWudniMY88V2FyutP7U0VR3KlhjUSqz63ib0Jdm9iCVP02LmxRRQ66xAKkn6tJ0bCQWX8xxLhZqPpAeHhbQaUuCpIF403OyxM8kv4pI0jxhTRUkZJYM+lqBeZ1HMYb37/laRPS/D2rA"
     },
     {
       "name": "AppList.targetsize-60_altform-unplated.png",
@@ -921,7 +1088,9 @@
       "archive_size": 5159,
       "archive_sha256": "875f96b5294e1dc2ac1c3520e80318543e043d0968c570a75df68d4b7c9e6f03",
       "size": 4961,
-      "sha256": "40e3ffdbae888c1d36e7b8a907057097bb371bb32211764d7b54426234882a23"
+      "sha256": "40e3ffdbae888c1d36e7b8a907057097bb371bb32211764d7b54426234882a23",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "hok9PkUFqRP1YSZp4xQjJD8STW/887odvSZuVX+clvCoXWFVGxDyqX/ZDVeRsMGTHy3sBeQ53htj2r3CgEJClZnrWfy16S8rNW7QEKWAkTX0f8h0d0oVJTuWyqtdl2wNB5YEbxQVa0vxJlTbTXvw/BPVS98onQkt5yA42uocAhaqJ/rKS1If2AWkx2mO2BZ4A/RJBHelY8+8QE24TL62ocMG/82bdg4fKDG9mDrm1r94qQssVZDtb74wKyK+Rfzc+yYfALatMijcmWrWVchL95b6Cp79yZUXXNlKOI3LOPc7/z5aRjk+A7pUVKDxBdqZsngJVyF9GIKM/bRKPPNkdH6llbj7CqVsxY4VgX4qAkUcFg62+Nz1nx/ZSPj2BKPSk+OCifaBVpTwdinRa7/bU1C1T/JA28sKLfCpjFAtQl6JuXAZWyw2H4rKDYFhQccA128g8dev9CeJ1RnFqXfdxItz0EV3b5dMiXwJsXK8Ig7z/OzTRUoK6SVAgA5aQF7s"
     },
     {
       "name": "AppList.targetsize-64.png",
@@ -932,7 +1101,9 @@
       "archive_size": 5607,
       "archive_sha256": "a71ffafeca498169ba99b3bb5e0f2d1d33f246d001492792c17ee833088c5e45",
       "size": 5449,
-      "sha256": "c5278e2366268cf5e39c93e3406715bbed3a1e839795be35a93047b0864e3569"
+      "sha256": "c5278e2366268cf5e39c93e3406715bbed3a1e839795be35a93047b0864e3569",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "c07JcN6K4Jy2xpDlI5DKHQJXUNPgN9MYBFV8x5YrxXJeVn6iXBPrW/AEBKFxIsZutbm8rkC3WkagZH2B0C2u3uQTvGyiUaAbldDEB1eiWb55DsE4+Hm+yMyinF24xouojd2Q4PCkYr4DNGbx0V//ubo/E+z9TriMTXHxJF4zGM43HHdjzDxTbE+gt3wIEPUoNHDUnuRiKa8UTN1U0erzsNCqJ0Rc0bdsBrkjbuQ/J2OwFY3K/t22OP6AwxIu9AEI1n7uduUIy4AUBcSpr6BLD0OWoaZcexAMDwwHJT220I+5LNx0Y7rkX5tSZoe7wdV24C1nAz8BMGehwZMpJlVNuYrOpBZrOxixuetAr59f7EaUyZCv52u5Q/Tu63Uuui7QeCJsRtDd+m6kL930MzVTh4RBGpT3/4+Etm+zXwgEO5WQvGyJwuYXybn/Fb362RA2OnyKrso+eYmqTwH1HwlVvV3HA3Wpa58lz2S+63kL47W67NSa73oe8pTgZUG+W9FV"
     },
     {
       "name": "AppList.targetsize-64_altform-lightunplated.png",
@@ -943,7 +1114,9 @@
       "archive_size": 5655,
       "archive_sha256": "7f70463f73e6de0e66ac9a68b08ed73bba2162637ce0b3213fc2b1242583fb4a",
       "size": 5449,
-      "sha256": "c5278e2366268cf5e39c93e3406715bbed3a1e839795be35a93047b0864e3569"
+      "sha256": "c5278e2366268cf5e39c93e3406715bbed3a1e839795be35a93047b0864e3569",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "ABq2T2K8LG9ED/DWYT82Ep8sUN6mPwgz6VFMhlJVgS1jMXp/farkjr6zsEdCx4c+FTe2K8xcwTZ7AN/3AoX/bAL9nUl4miKo8q05rrqdeWwSXKvKlNoEOGUroCK/2Xv8EH5iVyZB4eWb90vWj0C6dYaYynwatZbAZC8jldQbEtqziMAG+7IJzxEv+L/s1uaYugRV8LC7X1yHiqgO7uWRkWC0nWb/T5sFfrvlUxZYHtb+T6PR2DTeAFSaLePspOrmxOF0dU290wULxtHTBFJdcHCeOvWEWDbGFVO0atd3kXpQijLvLz87pZ8ue2x9uIP/0pvmMHJrjC/c8qzBAwCX9EDMzQYNtufEAm2y2N8VqNsJGiO9EVv9tJBPX5KfahwF9/HfENIy11X8TAf6YFCIyrT1qLRGSw78hhMljvQfQHTgOODEQ6DFIyG+CUToVGPGF/Y3MlVbRbiCljPhAFvctY3Vh9ABz65378eleiwaJ5a2NwqCsHm7C5ociB/5+UdY"
     },
     {
       "name": "AppList.targetsize-64_altform-unplated.png",
@@ -954,7 +1127,9 @@
       "archive_size": 5647,
       "archive_sha256": "90f675e9d1643eb6ba5ba03f0eb11cbec33d5f2b0d1ee749bc38845bc21db211",
       "size": 5449,
-      "sha256": "c5278e2366268cf5e39c93e3406715bbed3a1e839795be35a93047b0864e3569"
+      "sha256": "c5278e2366268cf5e39c93e3406715bbed3a1e839795be35a93047b0864e3569",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "akCbuRIUHBiNXObpB/rb8EsKJI3W0izZrdbvu47zo5Xw8kbNpqnyyhm0gK+M6Y159bRWnLu7//zzUIubTxZVfO8T+UXB8U2YlxvlaFNx+a0LnM+lgkdNilkc6+bt2M/phTmmETtwTSgH6c5+kQ76/CW7WB+I75RzM4kKG+UEDojZP7i3hxhCPFevrm5T+LiQt2FuINVMm1OOAJJJbJjwOCkun/ctcTeCnnUvcQ91VKf8tH/aB2nUAzjbb9s8yUiGFrKOAiS9hbMm0gyB66Jw9a8/DgcGhsSrNHF69wuQ866sqaJeRPH0mldePQnu6oB3LjaSS8urjcbGSAgj3I70MlZbRdnfS/B5R2kU7OjjJLhMDQLKhyyCIHZL5nBwpfzg3QkBUa4ATz76VPafxsMLy39ex7nVkOqZYvuQWqG/ima7Iza7lm76LwdChlvxePtZBdpcL5u2L5IxqM0yrmULrnxkEqPcRYldHItGcwUNRqSHTtAktxS3EnDEbN49uAPZ"
     },
     {
       "name": "AppList.targetsize-72.png",
@@ -965,7 +1140,9 @@
       "archive_size": 6814,
       "archive_sha256": "d681bd26c19ffec23c18dceaa5a8b3f2f23c19451e2d7c9f21e709eb0852d698",
       "size": 6656,
-      "sha256": "504d7f107bcdc2f3874e5b53cb0f2e1073baa11a57e664007a9dcaeb80414977"
+      "sha256": "504d7f107bcdc2f3874e5b53cb0f2e1073baa11a57e664007a9dcaeb80414977",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "cWllUegXLOzYmXaoZkXw11D+aPMn0Oze2D4c+7Q670fdSAV1/1WM289CWkACfrULEBo1CGCBGFDNAgKx25f5tllgMVSnNF5kvFttvXqZysFUeMU7psRU/mnBaKgnSyDBGGBsJC/cVFhGnrj0nZSt3QbDi9KSuN+SrJcqNoqZaVQopIC1PuyhgKIW55OoiGY9qf1hKQZGoC9wZBwPgIcyLzRcYaXFbhFtFgePciGynjdYLVDAtZaIw/ccQU2toxIdMU/S6VvGNGqco5IGc1QqRofkrHmKiuIggiM8Eod4fIYADAfulVS7MiHRXdI74rOcDgiDNdcVoI0NMCIn91iPnMN8qre22eHoPS8tvm6dJROjvCfeAv5QLWXndDadsEwmlFtZ8trVGWQ4HBq4Z534wne101f1e9RKvCk82XRqGFoetK+Pma2/mIWmwqWYv9QCrnRHSdfLb+X9E1aU1NVtm9/THtblYFehvRb/gt2EBgm/fMCZGq+PcyP1PkkuTQfp"
     },
     {
       "name": "AppList.targetsize-72_altform-lightunplated.png",
@@ -976,7 +1153,9 @@
       "archive_size": 6862,
       "archive_sha256": "3d46c41cf4180eaa953279e0996c70ebadcf9eb557503262bedc74bdf708cc03",
       "size": 6656,
-      "sha256": "504d7f107bcdc2f3874e5b53cb0f2e1073baa11a57e664007a9dcaeb80414977"
+      "sha256": "504d7f107bcdc2f3874e5b53cb0f2e1073baa11a57e664007a9dcaeb80414977",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "sLDN3yAhSz0dAjIXr8Ku+E0WPyhCVTvkjzwbpikzn+Kl6JI+VH3iWK2x2ncHIc2GPlqD06ZqoLsERMKv1148iPqGy3rqoAFH4GLVJ5eW4CKOxQ0YC8yTvvzQGhx++6wjO/7shvz26+RwO1Q0tJEV4et0J3PRl/hzsDkOPFEpq9AGCirv4Ozf8uOU4yHZMDzurk35f82gnvX0CV2sCPsLMJWBcvwljXO136pvbCIsAnQ8zYbRHTaixgc2IYcmZgIlNYSODgbJGD74Bfecx6PNaYmNT9LPBcWjNWlkZGkNwLmYzmNLBlq+uO5zBmaaQ0JBTFMI42TW9AdZK36iaD096M1DW3m0t2UH7fnkuyxfbEJ61GaRh4bTlRpl0Z+T/1LK08cMW/wwJXzKJGqkQ8o82Ze8OIwgUasQVELg2a+lWqZDy2uKXVYKPsB+Mr+/N4ySogVCwN0zjf0yhUbX/pHGQsGT8mppQJNxXMZtUihhEU/FBrsx6O0HlOFELRC2GaGV"
     },
     {
       "name": "AppList.targetsize-72_altform-unplated.png",
@@ -987,7 +1166,9 @@
       "archive_size": 6854,
       "archive_sha256": "21b425c4fdf425dff9965d4b94ecc88d338882aa4676511a7a1e4243cbb70299",
       "size": 6656,
-      "sha256": "504d7f107bcdc2f3874e5b53cb0f2e1073baa11a57e664007a9dcaeb80414977"
+      "sha256": "504d7f107bcdc2f3874e5b53cb0f2e1073baa11a57e664007a9dcaeb80414977",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "agsFKkCZmfp9uSnOGKTFgyMWgovj/DaLzPhWlXncLkyhkVN1hKEVXt5O7H3thI56nfisjBo4m6zolREJPApK+R62wde/h5HqlOvGaF/8S7l7FiRSwqQW00bi20yZYgPCBn5cEVNTDd60MM24AV1qkyOjz2eprxArUjNlwU0L7JsrufaCHPObpdAngctDgT3UJDoGPVJ+2q01MMya1JqpzhjPAoO3zWrCop1FQh0eJ0Rk9fcTM8L/wCIPTQmvJup0fgH7EgnXN9V5TjYSiDPmjwbVydFcw+Jp93kr0FqRz+T5tIPwRdvhbpti5h78+oNVGXrg0RjHy84lWQReJWGVVd4mO8MA8rgTxxSui30x6Fj7kYa27vJ9rhJWMZ2DevP5h23feJspR8+BqWFg3ihkYdgKEP8U4D9fu0jFdnDHcX2vBeze2uKaowW1qytovq7uHCTdfXjOL7kpVGY3QXcCPR75EeWy8kOPDv6xUvmtXRhVKYtBloKociYqASJJT7qo"
     },
     {
       "name": "AppList.targetsize-80.png",
@@ -998,7 +1179,9 @@
       "archive_size": 8167,
       "archive_sha256": "62d02f877e772e3aeecce39480d16a3f04469cc63bfe7b6e7008998ada008637",
       "size": 8009,
-      "sha256": "a85a5efac7f54b1609538f16b064711912a7483208f6ad427f22455aec3c1ebd"
+      "sha256": "a85a5efac7f54b1609538f16b064711912a7483208f6ad427f22455aec3c1ebd",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "gSoqYX3zFDyFHasyKVElQO0hZRsE7PmKgoDQlHERASeUJHPB/YVAtfUu0xBitkAuAtXHRGDj408n8eM7IRnMc+32h17LoVqMzumIQWmlzs47InNGpFjj1WRKZ6iQMo5cMG1zcagT3Q01jbPVU6qWdGWWHtpL/QcTqEAqJGWTURex+ipYW2lSw9jcTd7eVeiOdqyP1vP5uSlWdEIjPprMMiXFOPrKUAGz5166dDLOZfX1QDJ2FtI8HX6b/uHF2b0dlRJKeq65Ta9XuPnaUQTAdXkv5vmnLopoWtvbAqejyo8rL7qyePrVfbb/spMC12W7o7AA7lYICT+pF4erwzXF9Vr+Xyb5+aRl4guz4uqkvPom7wEikmatBkRH24LSDOlUu82frGvKruXY76JPGsMRLonnn2nerizURObXCy3evj/rwHdtnIwmD7myRAgwzrw8cw5fI/RvjBhYBXo4Uur6RRGn+tYSLYFP967WNsihPZUczDqxCyLWGLMAZhpwMhXf"
     },
     {
       "name": "AppList.targetsize-80_altform-lightunplated.png",
@@ -1009,7 +1192,9 @@
       "archive_size": 8215,
       "archive_sha256": "82e7a5afa85bcfbb20fa5fc606dc18fb3546d4963f59b4ea3e9fc9ab3e9e9f47",
       "size": 8009,
-      "sha256": "a85a5efac7f54b1609538f16b064711912a7483208f6ad427f22455aec3c1ebd"
+      "sha256": "a85a5efac7f54b1609538f16b064711912a7483208f6ad427f22455aec3c1ebd",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "G7tNAb1uKpuYjLIWSH4K2Bmh9Bbt89MFXPQT5sIA68rUSdAyFN7/HzDbmtChjUtP7Eyy0885MBpEjF7aqrEyuwJwnfAQA3lG6M3cQ0EfpEddmG4GBHtBp/KkWbR0RhjpuuHRSnUr0iDuCNz6blpIwEPoR1BF9fX+dyZ1PmSJASm8Qs3sSlrQx+7xOIdiyBLj48qlHLR6ToDoQKTvwdUE4yD6GhbH+AraZ1Qs8FwR81auG3sKpoCPpT4tJveAl8JbOFUftG2lg8iC042SJHP2FK/Uo7eKjHufoPw0IGWCcdKiCgl7QFykyUrYHQqzRXCPLH0EsWEisJjkB14ihZkSwOFPAuZ/RWNt1yjArDMlgp8eR8DuK/gKOOp1+FHLeTta/HYaZyUeUlTJpRpEeYrSR5Zg5587BSnolrGH1n3sbRSzNXIqvOckUPj6FgaocCSHaMEHDxtVALrLCfrmmmR1GBIRVv6jwYsLCo1x7S+YJNcWJJpRHWY559aqZYivLaPq"
     },
     {
       "name": "AppList.targetsize-80_altform-unplated.png",
@@ -1020,7 +1205,9 @@
       "archive_size": 8207,
       "archive_sha256": "64f9605bb7b89fefb7cb0833b9af7151754a8d100584c67d5e8cb93479abd400",
       "size": 8009,
-      "sha256": "a85a5efac7f54b1609538f16b064711912a7483208f6ad427f22455aec3c1ebd"
+      "sha256": "a85a5efac7f54b1609538f16b064711912a7483208f6ad427f22455aec3c1ebd",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "IFhzxjACtMA4HGfdRl0jVJewf+bVz6y+meDcmichD5bNoQnqZuHdTzBnFGiZbyeEzNMCtuOhPnqYBVo0T1uEqtui1r9qm4d+6oN/Ft9V/TxVcClPHesgxF36UbbbfQb1fO9GxhnFqpKmk9SX7rGuSTcUDk22b9ovHplzEaS2kXxBHEWOo3+EX3MxwQIBK+RHdwi8Js1DxczmK0nRGf4YEVybg7mH6cqoAZGASHGzUs+9fKk4/vmekTNqS3uAQV359ZlrsGE6b2BOHF4MDai3WIz+ywWUlOayhbu7hQD1x2rPTbJcYwVzO94OvFF0FGX5MsJhKWgpj5qrJjWH1AaleLBuEt76CS0nYSDqYNO5qDAUDhWQN3vX2gkZM8Qz7veLoFh2M7VXcHjVkVtHyjopIhWZDArj2rm4cr/Yt4ih0c46xP/GqDwGaJPY+rcO4VfceLea+Tj4Ah9F/8pjtNSC42zd57435DtEv5jYzGEWOM5A8xwaN7LevigTLGCQ6kWJ"
     },
     {
       "name": "AppList.targetsize-96.png",
@@ -1031,7 +1218,9 @@
       "archive_size": 10858,
       "archive_sha256": "46a7535f4100b0579da95239fa819563353498ffbfe1dd025e6d3386ba79f2b1",
       "size": 10700,
-      "sha256": "04a14c13692f22e0fd9c1f9f2d4b0db5a6359346624fe78cd01d4b54dd4f82fe"
+      "sha256": "04a14c13692f22e0fd9c1f9f2d4b0db5a6359346624fe78cd01d4b54dd4f82fe",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "WbyjP6Y2HNGwlHd+7wjoqrEcl2LDZHdrkMk1cHJQn01BSxA7JgV7MluL+iyVZGoI4ky1MZumz5cKHThiXoN/3pzPEaX7l3Xa7geQlVFxPfNNTvxf6Y1ABYwBQovsJ11iTYhmrPr7movXq5JUUXaira4KNyM11JaO7MG63+u9XQfbcrC+B6auyQSwRahnFEFHuYLkd/wCwnct2IY8LHUSh++KVrvVR1D5MxK+ANvAMCjTpxbP+F1yu49fBgNTFeTPYnM5bT/GL1oNn5xOcwHe8IqTgNeniGe8Q6Mh+46IXsSquWWPBsx8qAziS98zqUrZ4GHdnHcPZbZ8jn//PUL5gjncPsQP/jhEzTORseYPGjFmJgkqYEaQnnmwI8bgZCzXuKuMoPL3u2o8WQQOyvU/k5JKkzarLbmHhewYX81miL3siB665fIcvT3oqjjtrLHs3Tl1aqkpehTH6V51AZ0rRpVgIqPZyl563eK1oZR15Ui7ZSmj9mlnJfdHSZ7IzJ0x"
     },
     {
       "name": "AppList.targetsize-96_altform-lightunplated.png",
@@ -1042,7 +1231,9 @@
       "archive_size": 10906,
       "archive_sha256": "16fedcaa22cb326e0e011c8a86ca910a0561de5d654c86450ad8af644f34bcd7",
       "size": 10700,
-      "sha256": "04a14c13692f22e0fd9c1f9f2d4b0db5a6359346624fe78cd01d4b54dd4f82fe"
+      "sha256": "04a14c13692f22e0fd9c1f9f2d4b0db5a6359346624fe78cd01d4b54dd4f82fe",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "IojRTcOvCIBg2tgP884J3KrJbpArcZL1nuOkamvGSz+s+v4gMfGfn9hes3OcUeioTAmPPzp7YpCDuEa1Tivji4PbcE3QaJ+SgXVcYUwpkhCOXO4/5My6mttyZhlD+DaaluiaEQcY7L1Exd2cVoma2tMM1ggMsRtO/VhiAtgUxSAl3w8bLZ9pkQCYCJQrOFutLJ7h20g/remQWYgjuv4m0HsSPzMz9U8IcxAVfhb0aiIDSlEEYAtDWILVvJt1eGmapaSdFS/qV7jadxuBD1Gmn4gqjyGav5mrKiWGKwvIoupxIuh8rubizBTubk1pkxsYnfV3sxQpZDDdSSHujEApHjHsk8vqO5jkTVSf3agc1y441ho1pz0t56+KFRTQbpTdc8LmQTAQA0nna4B712a0zNBMic3aAxew1iMewd5e2XCCNXhEgjS49bk3u2u45qshd9TqO4opHVdyC0dd9aqCvnQaoloCJaiyWvggiECbNli6N80a+cHdUXrgWd0h18nT"
     },
     {
       "name": "AppList.targetsize-96_altform-unplated.png",
@@ -1053,7 +1244,9 @@
       "archive_size": 10898,
       "archive_sha256": "d61b7f27bb3646fae33d141701ec6a12dbe4e11e5fb42f90373cd98e842943ea",
       "size": 10700,
-      "sha256": "04a14c13692f22e0fd9c1f9f2d4b0db5a6359346624fe78cd01d4b54dd4f82fe"
+      "sha256": "04a14c13692f22e0fd9c1f9f2d4b0db5a6359346624fe78cd01d4b54dd4f82fe",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "Si0HkiMOhXLcIJRsgOn79K2wHxhZ1cKHMhNPB0LUuyhNGDQhzAKRyL7a+HABM6a4dAIeYllCKNexNhKwbKN4xoPTxk1GuKT825XhLvkXpepAJLaBlJBd+TxbFCFEbyLv8FmtcSlJQQEIWQqMaVFKdxCnnC1/1aaTocLcwqs1IIxVdTQDywrm6NaVO8OPuMYBFDXMM6j2v95yYKScyQvxukCEe9oNoCx9DoJ2pLSiTmpqMQvEDTbR/b/w08QrAG8e58tyc29zNHE7LucIbif299BHD1di67AvPB7ei2xGSsHpuRgg/BderRR7y+Kh+N24deq/p9mL0trJbfk+qJN6j2KqcT1pN/zuGKTfbcsNI5fZkBkY4uGFTF3rVKj9CJ8GjxowGBbEAMk4Y3hwpLdudGKiMN/riMWvlODt3NZUnmPS2MEZcB5Yg6Q79SdoF9f+a6T2w51rG7jGRHw7jfM7qbR11/jElsDY+P+1DA9wSBB+rmRBfYm+8H1OgLGJaCxI"
     },
     {
       "name": "BadgeLogo.scale-100.png",
@@ -1064,7 +1257,9 @@
       "archive_size": 1431,
       "archive_sha256": "d617d91992a4040ea3e594a55356894d56d7a96739d2efa6dba5c8e6909d6c1a",
       "size": 1273,
-      "sha256": "73c86599c313c5fb408f55c5f1bd873c1b67107f84b0f9bca0da1f05875ebdff"
+      "sha256": "73c86599c313c5fb408f55c5f1bd873c1b67107f84b0f9bca0da1f05875ebdff",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "nA0nxYmWc7YXWO2zKmZ22rP6QIQZO+Kx1PNObtg/ItNbHh2wBpsLjna8wT8XAa+Oexc1xmvt/tUKDeeRUfvuXuYxBt7aMl5UV72Ulp9jByJm9tYKkhl0OjT7Is4HrARF8p38QXxDXvkEJu9xIsqLjYaC9Bww9TY6GwiX/sq9XIii8e52gbnQPr2UqHQ89CjfUVGYgFfew6xvoBFchvRBx+dibOvwm00d1SJDC+PzAxG3Skx7Ea3waHvVVRgBg0GMgzcFWTqm+z4Mx/h+VCORqLlVofi+Ia3YBiNHrbc0ZRJ7gMDBZMU1JoTRDVGNJwvrO91bxfkpBvUGyR76Iznm3HKSNmlSfQD3zx7nd0ag4lHNUdmFF/LfwWjU1Aa4TzpfNuleY9n5PpAvkD537ireuAIzGLqzNGQkbDf28bd8VzyRUEIrn56CujBpwIjW6xQDAG7z94jKzYvINiL05T5se9ZCDCFWupSgbPwBMwZ9zrgVLFZUZKitz/Qf8Mn1bqXd"
     },
     {
       "name": "BadgeLogo.scale-125.png",
@@ -1075,7 +1270,9 @@
       "archive_size": 1926,
       "archive_sha256": "5d5d21ce35bd13a70dbaf972de0ce4b0ea668681668ac0106a22f0a092b05871",
       "size": 1768,
-      "sha256": "61b107cb0523f16a98b286e63ccf076dc20b8e675bd945d7f7d38eb92beeb1d9"
+      "sha256": "61b107cb0523f16a98b286e63ccf076dc20b8e675bd945d7f7d38eb92beeb1d9",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "hA/v1oKaq82uYR1loSC2072WSmv/ynOegTdeiOq+Q7FnEW6O8xFqHAQsdomRjkWKTgvWoSsWPHYRDcrMMPG79W9wBtt4B0UOkTVXb6bv2N3SdgQiK9k3cGPj3Z+VDNRRZTmRoDKwzEqvqDXjv0qJr1x/9dE19ug6Xx8RxOC2CT9Fq8a34Yjq7JhnNhmeEQMy03ERf4ThHtEkLCoR3C7CC08h28e1NxQpugBH8xE9cWVy0WweH2M7ktbEvvXA6xI0cJEFm4qcqaAsGooQ+BIsDjDjqYARYszDNvoCK9fpQfQW5mRsizP98I8Qet/EU8ItUTdLmPCFUZiPw5qWOzReP+ZoX2WtnRU9LIgJA9wcfim/cgXWX0SlYdrxmK8tpNiT2F0+9qx1lvkwIANGik/NQSR+KWiP+eHP0glozRP95tc9nIctZmWtQhBnTbqfom6eCM+RT360Oxw5LN51Jcxl08iVHDKDkViHzDp2kHzinWiz5Dto193QO7D38AfIlg5K"
     },
     {
       "name": "BadgeLogo.scale-150.png",
@@ -1086,7 +1283,9 @@
       "archive_size": 2418,
       "archive_sha256": "fffb61ded9a35ce47638204798669bfae0d53377ad56c40477d788b34329899c",
       "size": 2260,
-      "sha256": "543881f9ea3874560c291881c7365bb47e64df748eeac29e43c92818d6f99b78"
+      "sha256": "543881f9ea3874560c291881c7365bb47e64df748eeac29e43c92818d6f99b78",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "fdw6L6qSa3RHAYTIQ3cuB4joGVwR8WcLLhVYt2m7+XvsQWM+W1BXIira4UIHDs4fGn52S2XQXwgxg1dHb7td0ewLauUM/RNSPPfnM/1giVKfHovp+41ZlaZiBCXKLLLp/W83/wW5IVuG6HoCD0Kay05CYQ6jDfXAwyd9pQ6EOiKOXF+FWK9Gd6w6PpySHSELbCibO4oymylN9e2W0rmRSpMwhuhkMLLZlnXrsU2uTBqSjrshgcPE2PVVly4Nwbcek7TFZwmUAP8r0sIEjdBOd/1tlocSLSaVONs3ZE5YPVGHbEaB5RRjKzXJgx9EsNAZlGqfpDieMVjF2gHEMeFS8MePSKxcgypCc+eFCi+b4GRvaS4rm7AExy+mz24fxhqrAopKPIB52ew+WBpPiTYXbPL1keOiFSZVLGXqmOK84gvvzo25HdaVFREd8bnjhb1oRxK246pIMXPEujyyJlhpmWaKBeQBjH4zkxjIeOrf6lgGGZzVlDwTOgkP5ahp6+3K"
     },
     {
       "name": "BadgeLogo.scale-200.png",
@@ -1097,7 +1296,9 @@
       "archive_size": 3712,
       "archive_sha256": "78b989c9f8bc592089d3f78cc1363b0eb0653b1d1bb3ae2d97c4e7bc34a84d6b",
       "size": 3554,
-      "sha256": "c28b6d6cca45b01e931959a6df8758f96bbc6b676571e03211b57a0c9cd3369d"
+      "sha256": "c28b6d6cca45b01e931959a6df8758f96bbc6b676571e03211b57a0c9cd3369d",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "UftWqfcQ27Uehzl1ULmqRNfkOJAjvZnD2q+aXcLJfTljFwItcmYUKZBeUzPxComJpUMBTeHgr3sRqumg7AIj2R3dz+0Vk2kRsSULLDaxZLuKjwFeui0pKGw5/FV5kS1tSiVTWJ9ls16mC+Zl3gd8vInJmGuouo5x4eYbySz3GEmr425Quzz3IK2IxRCUnZyuQUCrf0P4cOSi0bOpcfJFuPRDDZcmtw6j3TN4KK4HJcVvJGzBIh2TpAQZf3PSRYEOUSfpiNDJgumI4pWzcc7LXDVAV/3kMQMBEr/H6PjiZ+iFEK2BrkelJRsfhDKmMiwdBco+2JAd3ksE8iG/0SJORyXNeApK6Dt9dgBnFFkxwFZ+PQJ2EpNa5Iq9KMhEms2H9gvSXTfJTuWg7sqcwFI7hssz8Vo6lr1+no7n5PqxKwfcw8AvH+7x8jeuLAiVWM9HLotmOj7ERI8IAk7/ipkPOVMhdaeoO4sdrAGO+5j8MD6ZM+puy0nNpOGaA2S+Dlat"
     },
     {
       "name": "BadgeLogo.scale-400.png",
@@ -1108,7 +1309,9 @@
       "archive_size": 10858,
       "archive_sha256": "5666f82d2ee80ebde5831e541c22580df067588718edaee4ec42572cdbf81c3f",
       "size": 10700,
-      "sha256": "04a14c13692f22e0fd9c1f9f2d4b0db5a6359346624fe78cd01d4b54dd4f82fe"
+      "sha256": "04a14c13692f22e0fd9c1f9f2d4b0db5a6359346624fe78cd01d4b54dd4f82fe",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "uTGTa31xIsxCrADwyGvnwvYfWzOJ4X0g0v3syeIu1m0Q6TIKO7LU8RwftKs++UgcCGqCqfSM4Im7E7KmnS3/JitaMdNX2peYCIfhrpdweies119Xo52urGG+wowIV4t8t5/uQblHIfs6hgEP7YqkDqv9JIV9REzcP2F95hIBbr0RTgId3KMZgGJU8IXPoJYLcYAFIhdpd5yDK+73gKDBgHPtQ6LZDlK+TeBWcyi/fVgNEtBDAv+wvdmBlzliKpuT+DKfjJnhG5dxyy7voESOVLFH9W2+iIdZv1pdXRzNvpOQLHEqBxAOLyTTxLwHKpvALxcnFZZsFCNQlMSaz7V3tfybXCWI9G7zjWrrKnLJwmznse46InE8PN/ID2ulbP4xHl7H3fhTAsWxyUL41qVcOXLU94LsD2ThQ9ZBPmV/UQf5VLk0Vov14R9V2jNA4j/6xPM3Iimyby8vCcXymhdTGxHOCHm+NBce0xTIKLqOLYNaGyZPvSf9FcT6Kt1R2dQo"
     },
     {
       "name": "LargeTile.scale-100.png",
@@ -1119,7 +1322,9 @@
       "archive_size": 82049,
       "archive_sha256": "6434300232381a02203ec02468183021841fde6f6f549f6f4975fd4da6cf28e4",
       "size": 81888,
-      "sha256": "04a5781943a289dd7f0c3432340322dbc3803acd73a2673e8cb644781b70ca2e"
+      "sha256": "04a5781943a289dd7f0c3432340322dbc3803acd73a2673e8cb644781b70ca2e",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "LdXgJv8SfGr+wB6Qykl/rF4I5/OzMkfueugFy0QyfC8rD1UF77KeSu2m9b1UT08HMU6oslfVFY2yF/EeBGtRPHGoa46FV5TbKPaa+cwd9AaVgrFp/q8ov/p2Rq3S1egY5mn1GhZF3USKbmy5SJSTqteCM8ixhq1RSIp3zcr+jT98cfF2dDE4wyadCmYxyOAZr3QkMyNkJ0/AQCuZLNrXsn0SieW5eAciLGDYZKsr+7KKEC46Isv1u/WM9ZYO0mTB8lEEmO+dIDmfzXGKrvIKAJhk3T/ocomDTfjKVrrI0E6AkVPjULLJPE7u5z2r1/zMEYbKs3zWrqxraTRKOtLuDvOgWmZUs8/tHVvw4hZTM200p4p2b39MTanKZ7q9YlcoQTcUvM2AMqEh+mFHzLpCgXvx7fTkypVVgFGY8FVTUeH/cYy3EgBOslwlaHzXJXWwGcI7i2Hox0A/jChD2eeWnb9xpP6AoXBUsTO8aA8rO4ODGNIwixFJkVuaLPR4VSAx"
     },
     {
       "name": "LargeTile.scale-125.png",
@@ -1130,7 +1335,9 @@
       "archive_size": 123606,
       "archive_sha256": "aab33556f4bf1ea8746e576b537781946233ac9d3509633bbcc4e714befe50e0",
       "size": 123557,
-      "sha256": "a5a953423e17e10b459951ad420195a08ad694114b7c7e4a490843f38ed6bb68"
+      "sha256": "a5a953423e17e10b459951ad420195a08ad694114b7c7e4a490843f38ed6bb68",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "u1eB9tgHGmqrNFBSO6YQfYFErMAsz4hOqMJDvGlFTWhAGVOBTK4+aylfDe8X/+qDpYLLW5h74WYxpsfRVV9Te9FJjrsza3g9HYSS1NHh82J3r00scmfijrj+nUzQ4rsT5DrBnWKR13McJheL+dnp0t1aI+QPRbIToTAoB6gUwWn+A0zFe7vePmkPUmUT7ruxOP/CLp/gwTNDaihTASiGHmaxC1t8xBuk+1quzDyvl90z86tRHjOkFA6/t9fAGk/FfNJp3wjjD7JRMNloiirRcdFPKvkiwhLF1/18u/KRWCJb1B/ppINK31g6t/71qA6y9aSJTHuj9p3NRLpmoMc9P/C5W0F6U7S+t3gwm05deL2hESGcq5M0vyq16ysG5AeAjw39lxxWiGkNRwE6H47Q4/6aNEHaHyzOAHiMxkLZujzWod6laDkSeTZw6dOma+nd/zSy9rhIGU9t3SxhpQggqetmiqWgpG5cnT4E53M87y0UJqY/Iozcl0kEqhFY/6Gw"
     },
     {
       "name": "LargeTile.scale-150.png",
@@ -1141,7 +1348,9 @@
       "archive_size": 173636,
       "archive_sha256": "802449c82d511ebf96458707526ef299df3e107f1f9256feb941a6694d5b3f13",
       "size": 173777,
-      "sha256": "c6c6d77bdc2ff09fa210b2be7ce0730223007126ba4de41544da40a58a5f8be8"
+      "sha256": "c6c6d77bdc2ff09fa210b2be7ce0730223007126ba4de41544da40a58a5f8be8",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "RX3efzDvQBrOx06BgGI7wF55QlwvnnS8Fu1u0sxGr5Szx7u/FtHBUBmrTTiLfgQasMjPeQ4eB32hnBsRpgBzKAZM09kyRygAHH2CLTwy+6UEbS6yyYzEH/Ik4XVWhWh9dF3NKXW4Ds9zHQOaqCwQhbaXbTT572rcPh3RRUv3dhgWoAhaJMX/b45LiDoCa2tzRMKvITh3nMqAa3vKv49VzywrFZ/KCyeIQph3nEnzQZnuBByobgwCZvuRubrci/kxYf1ZTf62xv8/sYcYFEAXZ4kkolm8iQiy+/JcwH7SPrvxLcGqQO2LrYpsJFvulqPIDeOukGdpUcU8s7tws/rMqBgF0O5MW9kWDZyjb4heew978yt2zbBe5ZoaAoT/sL3DN8XFJSvMB8yWhxZMhOZtG+Q3+i7ayiuI6zbU9+wfwkLD+ZeoESiZVXZfO6pFJssKdSyOJarH15bP7zQXJAmjbXhlL1sf+RmtfGXp1TxST65wHqrD4fLEsklfXrD9bVTm"
     },
     {
       "name": "LargeTile.scale-200.png",
@@ -1152,7 +1361,9 @@
       "archive_size": 294187,
       "archive_sha256": "6cce7eaaf7f5b33992ef88ecda757320c65359d7246d189bdcecc8d86c97f91a",
       "size": 295308,
-      "sha256": "aa1e2f8e66b637a7571b44c3ba501c5c2bc1af938c4513e0a7ec385e49f15f61"
+      "sha256": "aa1e2f8e66b637a7571b44c3ba501c5c2bc1af938c4513e0a7ec385e49f15f61",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "oMqnNKrOzhCtyuG2mYn3Mn+F2c2J36wGAO1dF4f/v/mfVALLFptKHCRMnojz0eeIeQzkBNtjnTOi3vuXFIEJL8O0JAFk4eQOSmPkkm/v+JZO7QZh2aDUJLnm7XUrs7aMnl709qrwB4D0kX+9d4CTBg/zg+htuF/qi6jqDFaOqCWRxZMHuCyJf3yJNbR7vBOa4vNt5sh2oGXhx/akSbrtggB6vICdT2kxBCY8Q40hegMZ+mxhfvUToq1mteizmD0Y6gO4xBxWpF0oFRvKtRpqPnGTeZ53DQuj3vvaT9L+0muYhS6sK29PNL0Lb7KjKuKWUm8Z/A4Fci/OeoiWoaF+kBuM2NR6i7CuZJlAoA23AcIM2oDxvs1gk9EmapXGiSa8YRogifjn6iS06rXnys9Wg1kcepp9870s14rreFj+xAQ2Su2P+atO0rOE/r6FBBjOrdXUNQLocUSywFDJlHLvOhenWWp7TQf0Z6EbYQXcQrwEKVFpoIQCUdoCm7YF5tuj"
     },
     {
       "name": "LargeTile.scale-400.png",
@@ -1163,7 +1374,9 @@
       "archive_size": 829665,
       "archive_sha256": "d30e3fc99e0399148ebc280426e106872e4524c49201515bc07ee871a30f23ec",
       "size": 833752,
-      "sha256": "86c425937ee8b67f9c56a41014be9464b7b5c636d4a0594f75765328f476ca74"
+      "sha256": "86c425937ee8b67f9c56a41014be9464b7b5c636d4a0594f75765328f476ca74",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "LFcIRpYGe2FN3GMNnW7kfE1COTQNGeuz2XxPOjikwoGuKoE8kRTEgZkSV4BRow2VqSJ2YNHU72RgPRQVMWaikqziygHmbuhKTBfjP4KERhefqt6FSeZaRmjHnsC8+qyHcxc76bpOb+98btWAb6Fu1m4IqtVNWJGMQvfErCLLFcAPGFR6UU2zPAUvmnAH5YRbBpPN9HRF/l1BINbnR31MT2qDfEuGBKnM1BkzD04MccjZB838bYZfPBtWa1r+hPLxPo1GxOad7aLcexF+aHRZeIldTJVbeO1gCn7SDYV9xo56NgxYPTgkdiDwAqwznHy5JWu08h7zC50/GX5EeQ68zkYXlqrnrvUSLHvoOVgg5EOV4KmJHFfygSt6tV+CrdIcTcPA64Gvj+SQnQID1Qz67nvnYNs0H6MlR0/Fp0M5YIr94QVTdj6kM39D3x7KhIgm0RhQqzoI1H5i+fJ5zoX8Qm05+rlQpeNbzax/RP8OkjOh7mEeFtW3mS2ZO+H3ZUCW"
     },
     {
       "name": "MedTile.scale-100.png",
@@ -1174,7 +1387,9 @@
       "archive_size": 22968,
       "archive_sha256": "112d56fe314d4a677bef5e793404a075abe07d34b74e7246b53067b520559204",
       "size": 22818,
-      "sha256": "fe807056d06c4cb14ac95e0a7ce5720e5609ea1b07404ff9358bd33f277bcc79"
+      "sha256": "fe807056d06c4cb14ac95e0a7ce5720e5609ea1b07404ff9358bd33f277bcc79",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "mM1d98Ytu+xm8cvBXT4ysw2n6IMZ6d0l0HWVKLM78ANMR9Z9x7rXLta4LWQDmDEaEFYYGWnWNdeZA+sTqZBYg7wRtTmwoJyCsGd9ngxpmHiJJNXcMJ2UcTOk9PCTtpI6iI7IV46Of7q5UEW8FlOZm0QCA/XepLW72JlK01t74Vz2c4bpshuhFt8udIPb9Ydst8owXl/UR/FPb/YKTo6SC8/hVdH1brusjTUHFLUWLKnDwnrWWySSILmO+vXPMgGXyRynqN+9CwerZJVMch3cRhwwmdt1U2MCmvTHr7wsoJJj6FQ4L5y2FIHng/BBZPLc7Zv8gDlw5eoOYLq0Qw4CIRgtLGKC+1F9ORbKAX+GHwMF3cLfyNvH7tLuSPtEXq2YSeFqH/zDJuAaydXut9s6uYX/tZB4dxwyGLHHTkFyJ0XcbKy8SLb4ql96QwlTCC5IaknFWw6IQLRlTaGTdQNid6Lqf1DK5JrItLt67jfRbE/qH3q85cHMae3acKrEILZo"
     },
     {
       "name": "MedTile.scale-125.png",
@@ -1185,7 +1400,9 @@
       "archive_size": 33521,
       "archive_sha256": "f5373ac0b4325ec771150684adf2f89cb9f828d839958899653d09bc04c3de3b",
       "size": 33371,
-      "sha256": "0f173ab3abb392bd9f59681bc68d4604c19ff52500655be843872c8db8d57e98"
+      "sha256": "0f173ab3abb392bd9f59681bc68d4604c19ff52500655be843872c8db8d57e98",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "oniyQ6olr1xDd64nWmjJjr8laoBLs/rylzB8YhoPJc/l8+YCOTeEj1gr4RJHUK1kDZHCoYCdcYpls4guzwz2gmAtkHDL9slYhGS36e0A8bD0oZZEgLJhDgdVy7GxeW5P2X6vMbtiABuOKevk3j+JCOpu715+A1Z5l6mX5h9WBhsSbSoXcS1aas9BvFWBendd2u+do6roarU0FcUoRU+PtzWkrougMWp9DbPUNCvEB/y9bfTrBnqjJfzgfOGm1Z14/1XXlZyTRaJz0pvQu5Pil81pggF2C/rmB680XU7Uw4U1DViOmcFco3RwIsXT0gXpoEByUmuEq5GXD0LhjuD+SuPE/BB2r32bNlGf97T2xlVzCMag+Uv8vckbcSGi8bmBZqSqI0zXfQztGS6MEVxLcAMTobvSRmo5AeHdPwq6LRREjSfP1onL58DesrJiJY12pmivkoa2ix/eDKlqBzZ7E+SGXnPllZP70UrFwqOji0jY6+rO7T42kzCVt6icb+cZ"
     },
     {
       "name": "MedTile.scale-150.png",
@@ -1196,7 +1413,9 @@
       "archive_size": 46190,
       "archive_sha256": "84fd6cfd5372e307f5d5346f60e4e68b330194e7b804973d04c77c7142474e5a",
       "size": 46040,
-      "sha256": "eab5fb6b729b2672ae72a4d79539841793cc4cfe5d571ea798e5750611cc02d0"
+      "sha256": "eab5fb6b729b2672ae72a4d79539841793cc4cfe5d571ea798e5750611cc02d0",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "pioyNpofM4/wznXAQVcfdZkXiifdTKWriUgiUBxsUof2/Cz5lG9sp8VxEBa5EUipLpP0GVL6o2T2oVujcimLLsnMyPJlIwezD7uE0MQKidIjxit+ToFoum5st8FqCIIo0pV4Go29rz5GOUQXZSZJBgdOxIkgwW/GvEkl8a9dkQjdjoUXK4ipKWlz7KEyGZVa0t3N+PIAR09+v4uuV/yPReTiqiiLbmgHLa1yMz1MDFehFIMyj6CEQlvoT8F0vqrx8+pLg6/TESoQcrxNOnPZfuEVMavVqqbM8Jo9qiU6V8HvU4z7rmeqCcT7VYf9fv57fVChMcJ0hI4aQ71VNce1+/qT4FjtxC1YXT0pdgFkQBWUsvWR9ELe9m/NfAFHWddYfd3Gww2ZiOBI5IpdsUV+nib8t2vXBMx5Sm33/En8QYNuLMtC3O2k6qymj1roDEcLlk9r1AZJRTo4LYK1fGNBoSFU5x7eU8mgVw/pWAj/mSmzJbivzoku67+pnn1GIo2W"
     },
     {
       "name": "MedTile.scale-200.png",
@@ -1207,7 +1426,9 @@
       "archive_size": 77612,
       "archive_sha256": "5056bf1ac6a9acaeb11ee0b54ef93acc4f87c8a9734d8f988a353e5f3f1df21e",
       "size": 77459,
-      "sha256": "e92c8bd8d211d89df9c8f3abe2b1f19710152a2ae4ab1e504982d286e3d6e23f"
+      "sha256": "e92c8bd8d211d89df9c8f3abe2b1f19710152a2ae4ab1e504982d286e3d6e23f",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "HxDh1DoAOz4W4OImyK3d159fVAojK+wpE6QOsa3LHJ4ugN3bpfXehYPoikg3X65pf+zO772B0bsWLiGPDhgR5EhBWqbc6y0Q+iEbmUxbor7FBPLIUB93wg8r+E5xeIjQs9b54FwtIR3uvWAFM45TyPCTCqfg0w5NwLPOUI7hbSFTDIgS4HfIUu2tCVn4bdVisuLJK4uScTUvVL/v1EdgKCkaPSzMbudZsySiaGdbJaPa8mIEyg0e+42aJGpaZ75iqxRwEaVJybKVEcvdJF6+PR+Z7QcOSJSlMmlG2Nmoy1iqtLkgJgncSoT+bU5cgB4HHIXoSzJH2mEN9SdLzARg2qskHFtCM90JzpOjp2nvm14jbiF74LRFXHdkoEibL8dkkPlpkmcDA+jHiHRE4Hhc/TtnRyKx3XxVtf7shkavlyjLt1z+ccscuIj8vbWxPkWc1nFFuEWgDVacQnBYQkzP2mx/nf0EnfNAEKu8vUn/ZCV55t1wEj9agCkLtwoXW0lJ"
     },
     {
       "name": "MedTile.scale-400.png",
@@ -1218,7 +1439,9 @@
       "archive_size": 335632,
       "archive_sha256": "74e8b19e0038bd22f96e46f206d0e2d46f2a03da8a1b0b31d9aecbc8c44b1dde",
       "size": 335464,
-      "sha256": "dd9c4eacc008210150fdeedb08a7cb661ac52d1bbb827b44c06fef4bb1244d01"
+      "sha256": "dd9c4eacc008210150fdeedb08a7cb661ac52d1bbb827b44c06fef4bb1244d01",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "LgTbL4aUG9CksdGADMzqRKIUE50/YTFBx6+eozH2hVJOMsTsCFSW/fnOcTBYNsCZ8T9Yrhte1iTT77HBUGwiIUsOSpB7ikntjurcVnXzjbhR0o4XLH97QfzT0wsPAvHfH31sby6IFCGEgjpTZdGFUf4wd8r/NePhXmTDAO+RmrX7VCHBBij1eC0XIvj+e8rBRhtUCeK4brqYeV8oswEsgr48atMZFIcsV4rF/UgivDAG5x3rLb0Kiq5w95vsELhRlOAjNAAcqubN6bD5s5Op1R/apEhTng9mYUmmgPmRG+q/NgeTgHIhqYt7ZYp9/vdF7DSCFHIoz5EOe8A7szR0ZrqPKANDrfC/0voP+gAAD4bNRnwBumZx5j0PocOGHr5+Nn3Js/sWq8pXyaqypyXvRrLlEKU36g0q3uvNHAiFyJD9VleN6INl3KuJNeNGi+gotLkNjLkqIUmnx3Wm6/+xl1TYXpLtBoTkg8IWOQgSPB9TUMVSKwAVQeWWfuDLQJBh"
     },
     {
       "name": "SmallTile.scale-100.png",
@@ -1229,7 +1452,9 @@
       "archive_size": 6587,
       "archive_sha256": "3a4903d5f2f47783f5325b29f9f127ebcb67c4452cf6cb3890d1bb810806b8bf",
       "size": 6429,
-      "sha256": "df753acec69fdec9e450c3e5a87aebd8a8d958665a15a48d33f2d56bacd781ba"
+      "sha256": "df753acec69fdec9e450c3e5a87aebd8a8d958665a15a48d33f2d56bacd781ba",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "cBKUGFF97KIrzqX3iSw6AHUlvE2gxg7u5oTEhX6vhsDrGjUkBuAm/ly+nJcjOS2+c2I15kPv9QfZplq+cxRPN4d7NK6wrGDtwyVi60K5rmT7C+MqTrBinFCLcRFGozPS4YPHvUUdrdBjXCdkUAfK2y6+w4DWA+7QjP+7nj6KWyLUOxdWz10bNd+mKIqTIZci3n+/mockVJVZ0lRoDGup7wzm9E2aEbCpMF7pAySvRS21naL5ucHdJ7uNZju+VGVFmQ8YLvL6Df3GmR08eoOotLCV4loaEh5/qDtAnMTMt1dplQ0+sloYVAy07GhP9NCQlNTLloiE41KnTnrqW+BO/6m7NME4cH8Mle9y4/SE07wYKdR4glYZ82GOcGWePVAMnV9MZ6wFMWHN/EHQUeby+oXqc17mvYtsGS1m37ioHF4slm8UkFDlkFLEf8LaUnNGffbREMik+wQc50kLbKOQzZUhMRN+xJfiFZ2amUmT4zCq15CxC4g61Dy+qQha9JYV"
     },
     {
       "name": "SmallTile.scale-125.png",
@@ -1240,7 +1465,9 @@
       "archive_size": 9471,
       "archive_sha256": "c3b85936e341848af61c5baa35547f23f6485f5f36ba9becd87330cf59a30223",
       "size": 9313,
-      "sha256": "d02c54a6951517f95c84580b4489358200386a00cfe4fcba6e33e59550a57dac"
+      "sha256": "d02c54a6951517f95c84580b4489358200386a00cfe4fcba6e33e59550a57dac",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "UZwxUZrwOnCjM0uw1pvQhKCdvHFTjCWxJsBAYDchNWxRGn0skaw4hZP+akOMa9yLzmHBFbqfPBBCShrzlHIgVBduJcDj81NbrnNiSXCqvfoSUnF6ITHXRgZnkEHxF3mqHT9jNWrCmJg9lO2G00M4wmAlpnVMuLSVZYLEMJgtm2R9/kp2Xy3ZfaIlQ2JpBhjmTwV8zr1eoqr0aOd4/XzipkZ22CCX2CxnMc9r+HTbysiACU4go2NRzYo2XTTAYYiGa7M7MwbeTlbuPab02iMS0P5et4qCPV1MBm4+bZFtocRjDTLjfFbpVcutS2AcM59REEkRlPcOppxfJMhxR4mdOGphYjalyEuSO/wayCVZ/DTyHhKK7xI9+8QVH+mWZjgK1XH++t20x7ruc71H/IGBEoz0LOSnVuMa1Ei0rl+UwXVHP+oMrGQqIXtvOwfojioH6uIRUmm/GriEG3i2J38NE5I6x11lHSnAZKdGHDrIOSionoQvIehaVd05zG5X4z8d"
     },
     {
       "name": "SmallTile.scale-150.png",
@@ -1251,7 +1478,9 @@
       "archive_size": 12821,
       "archive_sha256": "320782e335ab1c45efe9e777291e377bf2d97e71261a20d4e079247daa0b2240",
       "size": 12663,
-      "sha256": "a033d8eb7ef172c8344fb9915ecc18f32a47e7577b85a82d18a9bea6b6dd4c0f"
+      "sha256": "a033d8eb7ef172c8344fb9915ecc18f32a47e7577b85a82d18a9bea6b6dd4c0f",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "oFxOZ45En12lRhedf5YVCRtEb8T7d9Xmy0qiC2x5zsJ7ArffThxyEtOtQxqeivQq8lBCLKXW5khkq56cvKOqv5Tx7LRcwjo2b/xHJFhzHfv2hvg8TcBSOBILoT8oSWAdWO61rGtpk+m+sd+1p9gpIG3EeYiZOmh4lDP7ksHqZ+Ki3V7E/lb7B8RXxadQVtYteMiAmCs0Lx4CICtKJvsyLx36kya3nCy1VdEsFvQwl68ICCURNk3jAd39rosaYM+li4wOkIqhbsVGeIRiF2sye7h+BhuVn1UUjnCBwwVYd1uM8rpPc4dRgEqaI+ZCq5HJs5C/1GsYoIHid+rfCGLvZEUHC1ln1BXaUYzWnUOThZ270KDm7RImWyYW9V94Ios2UVMuwxy8SsbT3fR2JJY2w8wtH8PF1bJNYxv+8Bwx6Xe3GTLuAEbZAd5q5gkJsoqqn0yp5W71g9YB1Q9QtMtDi6dtC+IpHD8ng7Rf/VYJLieG31SiqBJOPW/BOLAfmQuI"
     },
     {
       "name": "SmallTile.scale-200.png",
@@ -1262,7 +1491,9 @@
       "archive_size": 21075,
       "archive_sha256": "22c64f510402e32a2ba1b2af264ac228aeb211f80a1d0c48a0677e5714464e6f",
       "size": 20917,
-      "sha256": "d71b2111f57b527c18fa4396e5841115a3cf198e4de6e0e12ee5cc526a1a1a00"
+      "sha256": "d71b2111f57b527c18fa4396e5841115a3cf198e4de6e0e12ee5cc526a1a1a00",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "ntlqVQeCFlp/vDFvt9iuztp3YCSYuEQNLf+D1VrnHAul5EsJ9VHqd0Rnu8Zrv2vEyBHx2lCtNYdlUI8ObHdh/uFzzAauentw4CM+4+PDBBBYgizT2G4tpaZsK900hwr+kpLtSmZiqsgyMleJsl2FOJY3l9PbEKfTqu8Vk2wAYrwVzimsPzRGdlllTHmjxl3Wsgpr8JeHfcBv8lYXvfrBRG5nNnYff1Nfu2gJ7D0xjTLVGbVe24y9WLjc7uzSovLhoWbKiLpWXM6Td2o7rJmXLqtyY79cSsiLTM7zbVhmJyVFafOIw7FvW/ip0OFifxDmyTacy9xf7orDGq/XVG39R0pVPHUDv5gSlwhksYuruYv5mPsJSdzMiiARFe7IogWhQar2qiAXMhY3+Z72YRBYwRcv4fYzoLOyvsiwmtnKWm9x0yGFqaIHRl7etdddHON/DeMiNoaIHNb4CvR2szCvI3E+Y74UfGR7G7J09wTBU9ZyBmDIWb4Xcc9k2gk+IP1j"
     },
     {
       "name": "SmallTile.scale-400.png",
@@ -1273,7 +1504,9 @@
       "archive_size": 69906,
       "archive_sha256": "091618ca328bcb5d516be213a93a9e7d4dec5b4b3cc63dbee4f625174689a587",
       "size": 69745,
-      "sha256": "dadfb21eacae4bd7c0cad948f70314570f3f2a30af385d24073133382b868b1f"
+      "sha256": "dadfb21eacae4bd7c0cad948f70314570f3f2a30af385d24073133382b868b1f",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "MRICPqBN1TsGijMGa8puR9hw3propzG83fOWbcDJfaWyTPtQKvUBfLPLpE9v4DMt5Z28otHskuBe8puYS9Qp9Pq0bK9s4pHNUK2SVXsw31a+M/aKuICWeiul7VNhRd1w+OMcNtCQiBTeCFSsPlaHWNQuzLpXk51rK6ELV9q0R6k44DFRhUPEcvpZNJEX2+bLiNLSmzSdCKrTvGzcIhkaCdD+ThA8r74CzAxJuR50WeQkZzUnvmuMBg1LVs+GUOEkMbGDjLo0VUqX5KBoCg9JTPbjABoyYyL14tz9uTpxVIKIdStQvYzShLgoxLCIXT/Roi7fYhESajc2LmIW9Uwuw00A8+YSSIPElH1XdtMu4EBuPv9JzJRLnp0oaVbELFwRzD9fpDI/DrLaTAQZFlJ+tAo6hXhBSkDTy6RNwGqpIkKMgR9Ll40PZTtYNuFDTih7fVdEijmx+/dHRZlsccFB/oU6WTFhD5R+e4SBwY8PvF39L2i20zYr8jN8IxdWcD+5"
     },
     {
       "name": "SplashScreen.scale-100.png",
@@ -1284,7 +1517,9 @@
       "archive_size": 34007,
       "archive_sha256": "311266e87c718af038d87879e94060319fdf863f0fab68f4445a56934d3bca9b",
       "size": 35004,
-      "sha256": "54dc51b7af1baf43d4363f3109ceba12f7774fcb5dc70c28eaabd7f8abfe4823"
+      "sha256": "54dc51b7af1baf43d4363f3109ceba12f7774fcb5dc70c28eaabd7f8abfe4823",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "p47Hyp7rnL0wATIWzV487OZh6rKlqV8ge4nSgo2m4obD0Yg+2MoiVP3XhFGE7y732ZFnuNIexHn8+GLyrTb23V7m6R1+PTKlPUKrExgIkhQ/jIBbnsOO67bvnJeFkiWc+3A6ap14IZHgPxbrfqGa6sYuvTodTSLkBaqMr914+OfapnA1gWOPf17nxpA4d4NVnK8TKCb7QkytwwUbLA7naLDWnV7hNtyrwtb0h9hxJuSNK+LyG6StavjllCmOZAUHMYRx+YLWphFjH1p0rA9wnoJENN/CTtLQyN/3m9Ckg38mg6nF9KRPZj8lifAa9MzPAxeZqJGHX38P4S5Bb0n222EM07yt7wgE/p0dPx57akR/Z++SanH6RAItDv4RlrsHFRny5xVhEzcueEnaY2th4P+JoTAxKENiVNUJ8B4vByf+NP69IVTjoVpMiX24GcNZWcVIg88zkpbZDgBRyOEUgaWs/bMy0VEJSl0dm9NysRZ5JNBukIx2tDiJugfUWtG6"
     },
     {
       "name": "SplashScreen.scale-125.png",
@@ -1295,7 +1530,9 @@
       "archive_size": 50218,
       "archive_sha256": "a7c41fa3420fa861f9d36c3380316b89f2cf266e63307cfe125b59fe8cb70d2b",
       "size": 51513,
-      "sha256": "42a44859dd83bfb8c495cf550c06006483b19ca611e816a5690b2cd05018a3cd"
+      "sha256": "42a44859dd83bfb8c495cf550c06006483b19ca611e816a5690b2cd05018a3cd",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "n5GsCWYMb4OV9LmIj6SxT6sdZG5ZVIIlYvFK6eeZ4LX1C/EL+l7KSpfD/rt2bZPDKJHaAzhFBQ1Vdg0AquD/3WLM/Zvz4qTOGoj39Vh6Vt1ceQXkpmxydFouHpEYZusNnOvQ7xLb1MJyftaSu830patri2jB/KUxK8N31HQeN5N2xSZobebRxioQIxhIDLP9eFb5aTV7hrfZhIfyHwLl8xCQWCaIID0ik9Id6LP1iaTv3SAYFSZ3dE5z+lOgJCosdlq7fDmUrN0iZOvoElwSWWhABa1D9s/mXRbn6NV9cANDzKLmmZDju4yVJ9XkDVovnjLPF/jLvIIkUW9gLHFsrprlaw0PkbJZ4BXUp/p8L0n04nupsHH/hXplafaq8g7aGWGJ3JIYd6JUwXvrn74HzjvHfInTtUB8u5ptkX3Umz91Vb9C88OERzW8/Pp5eHarr124UI4bCvG9dia6sGF+Oc33aDXqxUYPh7i29/G2XpHgKjJXN05rUN1bikuK1c8C"
     },
     {
       "name": "SplashScreen.scale-150.png",
@@ -1306,7 +1543,9 @@
       "archive_size": 68817,
       "archive_sha256": "eb3aa64c0c19f2b9048fe53db89226c7c48522370c66f047daf09582a58910c9",
       "size": 71112,
-      "sha256": "d35adec24efc80612a362b5830b3ab5c8c96c5f34617be2f80f135cdf10f0766"
+      "sha256": "d35adec24efc80612a362b5830b3ab5c8c96c5f34617be2f80f135cdf10f0766",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "cUZOISh20XPLNizffZokPBf++iI+BpFyVjlExW72Nnol6aIq1mxxscBWodXIRALvt8dkrFwLZHw8HADWozaavdn/gZXAGl1xvOyDX62YdPxcfFtn0OPb1Jx/ii/ENaDm194bHnySog+6wUJN998gX2oMoIQ+oztVgU6SyddnSWrD8MRiIWhlnynEzd5qx3o3VPnA4NO1hK9GvOMhofHDIHIpQVzBzFyAASYATMsnuRB46bw6xCNm6S3+mCWImzkBhfA2E2P8PZSPLobUrstJzMd6RkIa7K2NUqsWaZxUXJ5R7bvr0kacwN/DkFDFHQixSCrJn+JBPoDsybBBjbeKLZntxntgFSTXD9DPdWelGFL9Br3yP/tLjJrHYu/5M+DVWG113hMnvTwUpMRq+F2N4DbkRepiZVsp6sj9Y3ku7CLb+UPcAKTVCNXx9rUqb3MqpLAFLPXb7voVBVYRfsgojBHaujILjzC+WpwU5871UH8sO+lqjZVGHB4vt4zWodq5"
     },
     {
       "name": "SplashScreen.scale-200.png",
@@ -1317,7 +1556,9 @@
       "archive_size": 116757,
       "archive_sha256": "7ce753d85c25043fd784db30ab68bfd4d7d68b4c8281249d0b12258f3f05c5a7",
       "size": 121308,
-      "sha256": "4fa8282e89f4764dad66f3096a3874892efdc038b072df659e6627b2fd1a72b6"
+      "sha256": "4fa8282e89f4764dad66f3096a3874892efdc038b072df659e6627b2fd1a72b6",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "VLUPR1PRDSCrt0AwslgNUGFbdqFlCKPx7LndTaNOkjyP3VC3Qg8VYvOZGFo/xbzwcbqUje/CSloT4BpTj9OwJjrusG2JVONgqvBnN0NaO2NCbsDVMNm70KdxbQY0aVLTVjB8PCiHbck+eReCeyiaNuIBrcbkG4LbE1O0Xo+d/FeUjXAmWxIkgP9+KvCv8DWeqDnn9k2ndUub+6hKKy/qMBPNPh2yfgDMqdLs7px6j0cqLw3ebx6wDZl6SpXda2TbxvmZTu0NzQJTOJcHjse4YLS8F642z4O6a2QFT2n/Pm5UQWIV/pfcZsRh/Li6wkiB6fsm5SlC+/dkBoczAn86jSOIeRfC/D7uNS70m5/foZgMzt4MVoC7kw4p+19j+QHo9gwo5pn1mWyr6oEWlbWEQNeTqlRrUunyR9I+pkaCj3/d3oeW/aLDhVJJtQ5mYVjE55GYOiZ2l/35dIlQ/mLBM1li6UbHtLLx1FMgZLOMtWUzG1h3maOgjGp99xTiYJw3"
     },
     {
       "name": "SplashScreen.scale-400.png",
@@ -1328,7 +1569,9 @@
       "archive_size": 400870,
       "archive_sha256": "cbb52eeb72a1392cb6ce81af8cb5febdfc62ae0feceaff32a11825b49981105a",
       "size": 414801,
-      "sha256": "4966335108dae45d00c84da2386f52972c32129b8cfdba0d3fd7fde465bf79a9"
+      "sha256": "4966335108dae45d00c84da2386f52972c32129b8cfdba0d3fd7fde465bf79a9",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "A7lraJYLnIbH896nWJbPbVOstATA5mqe+AhQGgt6w18apnM/dMiG7AKt6TYbCz8sb0aOKNZoD8GWB0UwAHVQJGtvgmxr3Es2CsPJ43WkUzv/khz5wmXwsZpOE+brOwvrnEehiWmz70j3fu5Ndpogg/jwoiKllu1BOP5qLs2lXoXwJCzs8G8c007IU2WNz6wEFuQi4/6aI6RJEyBCDx8tFq7r88RnYk4lxOfBStpxtFVBt1LQqPJnt5OTcDQfWUf+DLZe7w9d2OyAeUpz5RGVCi5e5skZRnD0W+1lMqTJSuYejkNGqBQ0oROYjcUpefPYvpghKOCgFbtLto0UpG4RJ9S6QHB9rZLfoEQ9LCSlJ+r+IbH7OVqIo40uLP0uUYKCGl0GUZWXAQ0fMVurRE+OSYd8zdSQlXpeZ+QX0bgGg3xKADK35yBlf2ABMfj6z+Z97yfri3Sj6ut6+/A525OiuLS25CGbPBPftTZgvdDIUhciYYATSB6yOW7IywH/tCWj"
     },
     {
       "name": "Store300x300.png",
@@ -1339,7 +1582,9 @@
       "archive_size": 77604,
       "archive_sha256": "fcd69d084c927750e90cda8ad1bdd322269cfd56700a4d0d63a4c6c90554cc43",
       "size": 77459,
-      "sha256": "e92c8bd8d211d89df9c8f3abe2b1f19710152a2ae4ab1e504982d286e3d6e23f"
+      "sha256": "e92c8bd8d211d89df9c8f3abe2b1f19710152a2ae4ab1e504982d286e3d6e23f",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "Ph1s/Nse0BvDFwHfUmLxUyMpGZwk2OUWkZDRlL468vC5ClvVCeRCbJRz5PcrCU0OBGT/GwuAYE3o5qBpFwRQ3L0an2EZxDgDXbSiWM4Z3Civr3QfHQ/pkMQsYQ8N9OJqcurzEsBvLpTejNvuInLrQD4DlCuNMTdXGkne8zhG6uC3MZIRqY2R9hQlPVrKqrXns2jf2LHkgRvgF48aGXeJCikl978+2g90vF2BVypkoZKBFglvq1jzJgAn8kes7908BJPFLJuy/Vq/3ME2nhUkPgvVQOO4cqjBkCnlo8Ay+2coBiB8PVdJTqFDGaG7sNWfYCoKBRpBaL5RAFaEi7xssFodUA+CTHpQ2N1BrSqcjbw6moNt45j1sv3KTV7ydazpMzTcDVcLMPs9piAC5qzEah5YvecnrhgEwSt8T+75OKI6FSMHZDNSd/iuROObHDxNU1BqdLw7F3Vjx7xBxzQDRdpM+7vlQOpaTP6jY1CeoO88CF6/SMO/cKMsIK/cWyXo"
     },
     {
       "name": "StoreLogo.scale-100.png",
@@ -1350,7 +1595,9 @@
       "archive_size": 3871,
       "archive_sha256": "a4bf1e508c5a1dbf21b2802adf7b134dc2f630edecda7096a42253009ccbed4a",
       "size": 3713,
-      "sha256": "33906e41037477387fda7bde530541840d6e8e2a452f4c6bef1b8e8337153fe2"
+      "sha256": "33906e41037477387fda7bde530541840d6e8e2a452f4c6bef1b8e8337153fe2",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "E12LVG5WO+ojhR9RTCkKrDrEAnfs6ygMnIWgzqbF7N7qBwKiuI/SkuUlElhlGXwWIJBiB32OMfjdFP1LmleE7TMQXK2rU7ex4FbxTpqCex1YC0AUa8TD32KyA4mtJIEo/DShwaIsnBokMiU/5EPyByP2ToiPj8Q9IFOmC75n5v0XKViTgeoMazhTn6bANHsXWf7jrYaFu0XhUOSHEqIF3o5HnJiIwQZ5S4cf6eY/UuTH7A2qYFWUmd4ElDhBl1OI9Fas8/V/9J7yFxsdFrFEFSpgbiMqeNs5+rj6cLMIszfRca4oCcWuHI6y5cibEOklBInlHaFNttnq0Q1D/uWQX/kWzSjxgWX1yc79bNeB797FuialXMwB14av7ZFaPAMCQ+eN0PuIMg/WzFhZeJ2P/xvIpLTuU26exgcnCykO8zNA83+lplbCRMICYMmubN8AnKNP9OXW/Z8Y/4Y2YLAPQ5f6+gDdZf+lveaH/mIjTAzPksZxfXw2og0F0M+3GiNR"
     },
     {
       "name": "StoreLogo.scale-125.png",
@@ -1361,7 +1608,9 @@
       "archive_size": 5516,
       "archive_sha256": "d93b59a70f920a657e630ac77071955d253ddd9b3290d5e1236e6b7ca4d2895b",
       "size": 5358,
-      "sha256": "7e1c425bc31ca288ee6002deef23826a7083d168a4a2dafff7f28c6d3c1ac829"
+      "sha256": "7e1c425bc31ca288ee6002deef23826a7083d168a4a2dafff7f28c6d3c1ac829",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "nczv2enInRa8akdPPjppVi7Va5Yt3rDOSA2dvnSDotyP/fMvbh/LGhtzVo1XJnuBzHQUV5PG6VG9RpZcb8hk0cPEQkroPRWnY50Gg71nMDcUkSKgBZ7oa9Onobf7z3HjO0mK3JoJx1XRyOA/KsnZxUSChBbig+Upv+lY/bzZRoBZ/E9IvPwtpMQx4hv4jCSCK3PnNah23CivUoMyygYWKJvi3GP2hrKUFGZs/Ljxebm537xWVR1ljbwtSRLDkxrS9hznECa13/nHoQamxHtqt75P0iNj6GDaskKsQyAdvmHD84WmzGwA8mvqJjcYx7vgBSRguZKc4Fetazj9iZ8Au+K17oAPmrlVJpbKsNoMlAZl98zQyu1iZhMwAtVLuo4kDUAo3VVElMzFZ8ciJXlVGpY5x/CAmZWbAOmYFDau3RpehxQhNsyhntPJoI2aPxCO4itgtZFM4eCCjvTyUY3MiW5jIvkzW+KfF6IfzimNKkMHOEv7jpYMAPWRszy+uDL+"
     },
     {
       "name": "StoreLogo.scale-150.png",
@@ -1372,7 +1621,9 @@
       "archive_size": 7359,
       "archive_sha256": "88164d2c625f774a5580e2851f7f2cb5f414b1d5ec7f0f3b36ab6e395d215954",
       "size": 7201,
-      "sha256": "18edc7e2d1988c5794de2d89b73d480e6eff84775026bc9900cd4aa9deccbb55"
+      "sha256": "18edc7e2d1988c5794de2d89b73d480e6eff84775026bc9900cd4aa9deccbb55",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "RDzD2mWOE/EVJMSjUhhDwFjhsnrlI/mn4VIV5dOl5oSPWIutdQlnjJFQdoivz1T8lszIO8YB0eY2DC7ex7OwLLjgVDF6eqGvs7uGqxSAcqgNYLK9LkctnsJKgJgOnY525Bm4GYh2ZJv/FJyLUYhjKosHk75Z4YPV3wTsFexP+WlW/yWmO8uaT4O/SWCIizEaRJhsk8IywlpoxneKyT9XsXczn1p5pJowril5nCcKc9muNnjcNlq67H6Xz7ou4iO+BL/SvkeqfTtq1eHGvT0GfOm1k7KpfA/IZT49XE+r020VOgYscfRaMq432TrzXksAAGfmyWE/q/YQgurWRQFigf+hl6cntIvWjDDgjwfNBB25//y47jTqXYPsuGzdaddotOESYhGsxlL0eeBYzYTpia615IH50pwjvmTQLxCs5kMR8evypG9TlFyXCuBaQ9ozJvZa4JlbcrxNhB3xgUEskyoagyEKYFuwCvGGbBO0ZGzu/6X3+dC22MOk16XJhOTK"
     },
     {
       "name": "StoreLogo.scale-200.png",
@@ -1383,7 +1634,9 @@
       "archive_size": 11705,
       "archive_sha256": "8aa8714611464a3107c9274d0d504574d9771bc6e2ffcb4b183a1b00633ad320",
       "size": 11547,
-      "sha256": "b7d9881cc55daaed4a36cb2ee9a558694a827f39698a1a46d8fe1deb9ab9b185"
+      "sha256": "b7d9881cc55daaed4a36cb2ee9a558694a827f39698a1a46d8fe1deb9ab9b185",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "KXzJoZqv4/qcouh7VXF0z+dLKILxzEim7xJMSxIr9jiWd0SifDnuApNZoA8FbGK95p7MEb3h3QzzkdvMUIpZ42trEiG02MebL9UwRTg0nQFo9XiihX0r8Lh+kuc9nClIUKWYjGHFPmpJYJyXVbfz8Ijv9wKr40ApEJvpryYrZOsEgQYndpHd+vwkP8uY0xN0k6UCnK0yUz4RXfDuift42d9RARWvJbZnftJdTcVoLnOou5DZi2kVlkwYjLTa4neWCWRlu+h9gFJyewRlF3n8Ckh35+GfW3vm40zjNJzrm8ld3My3JyzX3A0M3RAs3E8UWqWFXUJvx7nNUZrIHmYUUgbCi1iU+F1v7UIANXYwPm+HvCuaqGsACllPtmFbdvoO2dX3RZB+Cx3No06yipPqg/5Cd/h/zTcOj1q1QNosNMBIETnKUJqWrPcfeVkIutWAVfoSUYPYAAOXtiwvPqix5daeBtVQfDvWmhyYltQhvelUvOS9sKhAXgfXQqWkUDEm"
     },
     {
       "name": "StoreLogo.scale-400.png",
@@ -1394,7 +1647,9 @@
       "archive_size": 37667,
       "archive_sha256": "8b5a477b4504061cc94ec14e6fe7a765a98a863dd83f050f1303cc0e952ee5f0",
       "size": 37509,
-      "sha256": "96bee4e17ec6a2f41f0c2d7402935307c2fd8c4b1e951c457ef5e857dfd41486"
+      "sha256": "96bee4e17ec6a2f41f0c2d7402935307c2fd8c4b1e951c457ef5e857dfd41486",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "dfmiaM6ZFtxLkZ3clab1ag/TP3m5j0KbMiALPJHd+PtM2tkOWBjSFt+3xR29Uo49IA7lmdxaVzvvdtx8GBQLCZsA/mieE3CIfRa2H0gAWh0/iM8HenIoXJS0V9loQw86Ni6zMFPhfia/vgsQ4Ny+r7ouVS0Zqdzx1ZmI1GchVHc4UmhR/hE9ZRRdkhY9y+ZfV9sCDeUKAilmXy3L0ORRCxK/0odWPRQSlumzn6SWiDUw4Lo8BC/CBU41w0K048t37dcOELN5nNACICXzculeFhjfV037xcHj7zGS33bA14VVt5/dVA+tdpBXaqbnEkeCZbL2FF96APFZ3vFD66WuEYiglJS9m+PMuck5T3GW7a7A7K/lbUaKsrWxTxwsxoRGlpdZLhlbQPwlGMhdvo+5mPRaaXkp6amIOiD9PZ3thAGmSMGeVH0JaKMeu1grzhWDyEKfKxGEA4VrpdPGplZLMlv0BUcsNUqEe7K3pQl2+t6q31hwvbyvGG4WwNTiGxCz"
     },
     {
       "name": "WideTile.scale-100.png",
@@ -1405,7 +1660,9 @@
       "archive_size": 10293,
       "archive_sha256": "85051d8eadeaf9e1de7f3206f9597c565dfa00c67131c1201c0827fc059db259",
       "size": 10331,
-      "sha256": "6a9545cae62f45654521609557cbe0281c0f8f743e0b3e225480f6d4db790d91"
+      "sha256": "6a9545cae62f45654521609557cbe0281c0f8f743e0b3e225480f6d4db790d91",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "cy7qNALnm6tViSOx5MgufyYLA0AuJ7FOCoxYu/BsyWA2gn1EndhEM/u20VjVmDy5SQU6QBA58zcxfl+P9qSR4xFpb5H4hy3qlp27gd8f8QlYcKhHJ6/0f9tSbp0cOK6+biwtDj/uujbLAzh+5yRCeuoPYkMxsinDyJQt+T9Ld1cKGVhQqnmDXuCrtZHXA9E8K+t5U4kzVfEXpnUdjDkBvdlrPe7kxubszOpVxbZfcak+z26H6VNhiyj9EWlYu7Qo55+XwGSC2dRmFg9WkkkHLBSsdGf452MA2BlKKbCPrVpOSI+iCZJjJrrlgeiB0C0WGWyl00hAbjn8okklsX+5BwJ//gSMX82wyspCLGLKB38SwXG+g44DUHwS3hKvDYQCoQzqciWzybtEi019vo7UdrAoPdRQ9FPPgc1k/7Tw0m46RDm6+aIoXKlaNdaKbkKNpl2gLufRjn3pwxwqCAheOsirNPOtp/kViw4qJwUucpvlhIIk9f9tsJKduvUQuW62"
     },
     {
       "name": "WideTile.scale-125.png",
@@ -1416,7 +1673,9 @@
       "archive_size": 15179,
       "archive_sha256": "d6acdbbfb5149227fba8612d0027c0b05c783e86d5b72563d899a27be0051621",
       "size": 15391,
-      "sha256": "195be448f5cc0c8fc99b4fb75dee814fff53c21ec5e63630bf0034ecc79861b4"
+      "sha256": "195be448f5cc0c8fc99b4fb75dee814fff53c21ec5e63630bf0034ecc79861b4",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "O3N+JLUL05PDsdE/qYOmCY1W8N/yqFFcLBitvL0irivheHfrrgoib2lutN5QJFKCVxnvWXR7z2MbjXm4U9b1NKpTiTJZ0ydzZHwMAM8fiuG1G6as7bERSACYRHEc0Aj55z+At8wRNjWW2G1HJoezpx5SGmxQCtiAzbscaT5fm1ytJ/6sXNvpsXDt9UuachzcIaY1llbhrbAqoyc3mx8TqeQPHDnYerTtGMnUOIWOdJufDu7l0a+z84coNTUNc3sF61GyQLGzGJfz88CFJ/heyluhpdX8fEhSxInsNBbMZSYaEGCvJWE6ZTx2uJi44INDthi+NMCCcH1GKO7wuYQWbvq6Wzv8Q7LPyU3FsueDcrutgj8O024ovwuNEhxZRVyvCPX3QdbUN0aDEc/t9/K1VDhCnw56alufQ4A25WZLFpc4rdJESLfIafcIhOVxPv35BqLrBa4h3fIJv0Vi6TiYlv7xW3Gi5OTEM8mVhzA6H65YQ++H4cYBOGaKDVzBE3gm"
     },
     {
       "name": "WideTile.scale-150.png",
@@ -1427,7 +1686,9 @@
       "archive_size": 20680,
       "archive_sha256": "6ac15fd30b582c14f8ba906b108a7fbe30feb8ed59d81dd2afe355c06118b8c0",
       "size": 21102,
-      "sha256": "18dbf975621bb8236ed1199e962f5ddcca9e3808d353bd3855c806a820e98bfa"
+      "sha256": "18dbf975621bb8236ed1199e962f5ddcca9e3808d353bd3855c806a820e98bfa",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "vZRiNhwCCiVJ/NrpAxP/peWxCMEnD/b6UDBttooq9aAmAYedAq/1lvn+Lwvh7ZkzDgQzmGhOHqvNsr3S0cj8DjyFpEjTqwscxkmLp6Np0vSS1syq5OtVtTUmkHKoZJ7IsnbfU2Kdlaztc2T6a1AaEIxfF9SNf+TKJY+4x0sPeXTYE+1S0sw53CugVNFz3d7k8esTHfe8b1Jh1aFSYJ7W57/kDna5sJHckJb7jO2kXcNbRVNwVLiGPVA1Vnhtf4SPA9ZxNFR+TZkv5Vfhn/pL+gpFS6XmKv7duUMZr3mEccA+mDGWR/dbLqGUSU0IYbYOHlKEP5kN+0Ny9v3M5kN6Onmfht7ujR4Cwck0csdTIqA0bs8LD0zgjQVpnfXQ7ro6Wb0VOQOmTBjBqwO3t0wUObBtgTbRIgGZjZXnmNcNMJiR6GtTusyNoDFB7utbBlpdhdmAXxDxUIrZM8YbGPVlfY/TO4dShvw+suOnVVhKtMyLbbyU/EBSxXNM5v9mSiTN"
     },
     {
       "name": "WideTile.scale-200.png",
@@ -1438,7 +1699,9 @@
       "archive_size": 33999,
       "archive_sha256": "25171b5c041acb35612633039b8a7c400aa12aaa7856750d27bf01311d2cedc6",
       "size": 35004,
-      "sha256": "54dc51b7af1baf43d4363f3109ceba12f7774fcb5dc70c28eaabd7f8abfe4823"
+      "sha256": "54dc51b7af1baf43d4363f3109ceba12f7774fcb5dc70c28eaabd7f8abfe4823",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "k0jtMb0B3XWEfbfgxb2EVpq+Xd8/5M/SvENfRmVTiRZOAfbi0eQrE4xiOgVF3sBZINIseO10m2aa7tRH1rYqkFuIast9cSI1r5IKpxKhAL9pxKfGil9yiDngjTPtZOpbUR569Z/yAAv+wm+b2+9F9mfxZsdTMA7SO8P4alxmRROHLp26Em6VveASvFGSYAgV4zHDlSg79ULsspm2iNK//Wr4JRA7s9/XVUG9uL6JgSwyggaPbIdHycQOobmd2dlKnMgzVeAwRfZfOKxqYEdK/4Eh26w7XA2pI+pyLZAqEdZeyNXpwTynhDvx6MYZ8WjMIyZxNcRTbOyU4cRBydIwfdN4i7Bkk5Yu+pFwR3ExvVmBtdBOZTTbjli9B+ZBEMC4j0T8HmRcmKEA3lehD0pZJmPOOU02SOpTw6YOF/iEnd+wtp6AvmO2wWhxVhGYqCH1/hlfS0av7up8nWvOrb6+s2BPWvdekoi97D/AL8KR5ybJNOeHxTrQBU8uBLoOSlB9"
     },
     {
       "name": "WideTile.scale-400.png",
@@ -1449,7 +1712,9 @@
       "archive_size": 116749,
       "archive_sha256": "9927fbf663348170ceff6b182d9ab506c49efb84d96ebae53342e91930652c34",
       "size": 121308,
-      "sha256": "4fa8282e89f4764dad66f3096a3874892efdc038b072df659e6627b2fd1a72b6"
+      "sha256": "4fa8282e89f4764dad66f3096a3874892efdc038b072df659e6627b2fd1a72b6",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "o9UwaxOqplgz2bfXuMtAa9oruLo5JkdeFuBG0x+ubpMAUuuHMlvDu8i2c00tLOCe/DrjP013cpidYUt79SrGTKdl++5WygimwsS/BJqYEcSA2uSbkQUVutTkRqz87gXD5yrXdV6y/XsWemyrRqU0J7Aw0WeXZQK3zdx7t13nio+zVFtd+vpOu2eU8U3Z/eNq38oCJR7YT8T5uGfNKWxlIFawAZzRFeZ3PNnRMsQ4w7fWEPUb+SVwb/p0Dfo4JMjLzom7eXsGJlFUrqPOFgeb0MJ8wHqSPiDBfXFvG9yItHKfdZidr+QrkRF9P6k3eVNYPNz4WPlP5+pVpj7jGFTiEegjVFQp1IjZ3CjxRZuiburR3HJj+iLz4JPxmklLevSc1kS2d9ovDteMV0bk2d1BiOPfgWt+MwbEOpGT4FS9aPPq15MNijAU+6wITC7YMzD2jptbrGAYRVBQl2ALixBYR5QtE5sCyC2ZbbbgD0ZnVN13VdRCHKZzC0ouLBdcX0fR"
     },
     {
       "name": "licenseviewer.html",
@@ -1460,7 +1725,9 @@
       "archive_size": 825,
       "archive_sha256": "f843386223babede14fb8baf31c7d51972144fb50448c1f98d2167c729dbc824",
       "size": 1736,
-      "sha256": "55a2b4d3603763a1bd5216556b8d7a7ba95e65fc9b8a1b24e88da0ebbcbfa49f"
+      "sha256": "55a2b4d3603763a1bd5216556b8d7a7ba95e65fc9b8a1b24e88da0ebbcbfa49f",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "nbsofye2Nga1QS1oBL5epvXba2Ef7o/3vk7R28ADDfcbuBbgfCXkzrj3H8Io9hSmRCe2BYYF5yO7eggZDJrfNzskfBWy1OONXvyyeWNvaKv/jELk+GpKzJeiHIcQ73PcWc1iv4PuZcdmTJKgwd2LZP7yi8dnxxhI8QsWObqVe6+t9/0fA5DdG755/i43fe+wNunGgKDKU4BFX9Zo3PxCw75GmH2b9IuxHBzHkiLaiok56MgANGjF01nH+7fZjyC/PpkJtNCPZoUYDhzZE7wpA3DW0UtDmW0QtKo7LZwzAOkmpat8z5TyFzb7qLbqiqj274LLAyWiHxJCboJ8DvVkJMA7s7ykeRUIfhTpQCm8JLLvGCz7ohOtj7rBglw6zsQSEnYlGgVp2AVLujdn1pMXGkzXWY7Jp0U5hs7QmWYJ7DF85wDRTkQqA3L9SMNLjVcThQz8B4mtuPsl+UMcxXzZTnSXmOkBb9xJKllSI/q2hziH44oxkJthlEB8kOGHlGpA"
     },
     {
       "name": "LICENSE",
@@ -1471,7 +1738,9 @@
       "archive_size": 3566,
       "archive_sha256": "76544a6626b42db5f13f168ffa8c0bbe7ed47fadc34e64eb176985d59f86b209",
       "size": 9333,
-      "sha256": "751643fc43d5d0a9330822b195320823942161456c35c0724a756cede9981993"
+      "sha256": "751643fc43d5d0a9330822b195320823942161456c35c0724a756cede9981993",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "Ic6B2yz3cdU6CGAGkCrj1mr95VYJ+OCywa7NnSQ55MtR69vbCiPieKLIh73h0QcpDwGyuQTTJrUUhZOFFRestemIoDWXxOCgnLRzI1XPSPaXKJeGfWxwme/6ub2vCa7E8EsavT/SMQvhWOzpYy9yB+PDlOiq5evC+TLEqRw+bXAIOQ7JtULtcbrOO7l6e1cKzSuz7Y5H/V8Wq+jYtOl3bFF0yl7uwZ7QBZU7cZh8XB4TABW+uvDoZToR3fdZBCCrjwYHyYGz/pyldjZ1e956jHEk9mgdx1ZzAKZ/tPUQhZExw4yGic7XJp47LMvWWC1FszVVhB58PyXs9Xr+gZyII+eqkLhm75TukRuAqcV7KEn18IrjALRGakyMfEE226UMD0CQXUIo36KperRUZc8RfgwRL5SloT8MkSUej9jTiaMIQ30RG+tSKUCncN8kezikazria5MdURXKVGTUiEr5oTHRJIlkxZcD8tmPGP4BJI8XeyNRE2PtqJBAgbBZ7NPR"
     },
     {
       "name": "LICENSE",
@@ -1482,7 +1751,9 @@
       "archive_size": 1011,
       "archive_sha256": "4efa272fe4dce6bd258a14f2114f06450402d2f2894e73a3f4f27e5f7870ec13",
       "size": 1675,
-      "sha256": "54aff7276217df9f6b5181613999d208c9e40d2b1d51bf55217837e6871a4a63"
+      "sha256": "54aff7276217df9f6b5181613999d208c9e40d2b1d51bf55217837e6871a4a63",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "kI0AfpCrxKGG/PVoZG/MM70cs4MTtMs+Za8QoqYfRvKfm8oWz4G4NCYc8JoN+XJLVRJPyhnraD30Vhf1PfHhYINwmEWg5BP+5BIoQx7b6FlsWuX0Dl3nfQJ6nfZkOegIDjQ6aAUu3SyK/pNsRsV0340oclOse0mFq0DVMCKmiU3/KGzXgUa4VZsjMVgVSgfUVEjZNx1gMmR5uMIPeg7/9I2IHQKFNr/+Oy/wczhSJO2kAe0BoxdemMwOUzqNCccfJAQYbu1Isq67iB5fqIzOt8BIP9/6fdQ5/6qsFba6UWo7AJq8bwghgUra5ylkJXduedml8m/JUfuVZdtM1BfRibqnKW5YXo2QM5S4dbwV+uqxzCp8tFM3xQI3SKb4y7q5TMBTtix/XdroyYCw6BNfNp6uXecD1TnHJTEBaGrabohxxDBD7NW6ZRejzJ2n6yhuISA2CCWjIB6BSqzp6rUi6CqbunpGsyqCEqR9sEABxmGWjws11FkqnfRcjC9/P2R+"
     },
     {
       "name": "LICENSE",
@@ -1493,7 +1764,9 @@
       "archive_size": 3586,
       "archive_sha256": "85b59beb1fff34f372d7362276ec330c7a528a72c3a0fcb02ac7a8a17e0ade19",
       "size": 10032,
-      "sha256": "56841a37009a6dbc335266885fb282e34536182347d4870c68ca554a80d9250e"
+      "sha256": "56841a37009a6dbc335266885fb282e34536182347d4870c68ca554a80d9250e",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "C/rJAFa+lHQqLMZYKA1pSvG7tJLTWS9ydkIIw3f7ue7fgL8Vb7bo0dAyFsDM9rJgG3oJWhOZgnNSTpPM1KY6doLwoSJ4vXbO1uR4ZPLezKXqRYOEf3JV8E3XXpKrwK6g5xbm45e4WJ3aj7rIF7u/YH19X0OoqOinAzMNAmnyAjTuuYT/UxGa+n+p4stL2ckmYhx8MvhTGLj3bPOqHg2ogYKy3RACY2yz1edfk9Op9u7xvcfHZweJqB1YbTeRun/ZZ2RTrDvaNj5Tl2dxLpew5vMGv95cFhBCbT+Ywm2I/Vfz7fLNiBeHt6tJV43zThmdNieu48UBqfJvXyKfrNGQABvZ05q7nwl9u/FDb/chCVrfm6evqvpcYiWI63znlzr6eAofaRTCbe1KKbZbslINuQdRMWco8GFM3pdaWzII50iOVqYh8OgTsJOyOvAVkap7KqsQhH9jaTYusB4v3FglmlFgmENq9dGb0ivlTgI8gFjjyTYPDoaM/BUAq5JiIKVM"
     },
     {
       "name": "LICENSE",
@@ -1504,7 +1777,9 @@
       "archive_size": 3576,
       "archive_sha256": "17643cf63d134f5ec1bd4ed6af48cf4f5237e5cf886e8a3cf28fc6e74c441035",
       "size": 10003,
-      "sha256": "26eda52381544b06f88c25c374700ebf0b6c16eb58b84e2208e64543746e0a7f"
+      "sha256": "26eda52381544b06f88c25c374700ebf0b6c16eb58b84e2208e64543746e0a7f",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "CZ1MuHatLDV2V6JqvbBJwiP3HfYMez6O4yDs5GXKOPsootT17HUbRupP+YL6ZQv0+NXyph77vG8SL3wUdFs1EyvgjVcHiStTyPLOHNd0UBvwdK4iMqBiw5Bja5y95vGTsRUye0XGG3hvazqlxFkuGGvh4Rg2wHQJ8AoIoi89bECPDC9S8gbz1/X1KoUk52kjeu7FhbIzGTKYtYrU1wI5epax1QKzMOMxW3aC3xIh2fhSO9+UPkHC5WIsGqH/K1oIW6Mi/zF/f6QTnYixntI2n9NU0zNHjHBEByu7KvDHyOCbx9eh4npMz7pRV/+7lEp+vTusEUWK6tbsQNj+4WdARXLa2G37fh0xPUXqJJctSI/zz3/4IP0RBChqb0HqKxeDLjXBPhW6t5Og8X9CWYpjycyeYIpejJoeNuqCakUHMYlFShyfRT1xoaNVgHSXbhWcNdPLgXa/f9yIiVZhD1cdv31ClAuAPAsHL0xFwW1OzXrVQHwZXA2XWo/Pue+vVwk1"
     },
     {
       "name": "LICENSE",
@@ -1515,7 +1790,9 @@
       "archive_size": 1263,
       "archive_sha256": "292f60a7cfc84aae3c58d0df8964f37ad6e6a5d116f10497242e0bff2152520c",
       "size": 2387,
-      "sha256": "650b60df373292cf473db878ab33cf90abf4315e5ddb05f828bd10943cb895ab"
+      "sha256": "650b60df373292cf473db878ab33cf90abf4315e5ddb05f828bd10943cb895ab",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "J/26W3uY6WZ74GVDVVK5r/NATvT6isSckT4sYwFkyAEf6hG9IXWZ++SDfgqHJ03iPQ6U2pbfuzIQXXWFKtykjNpT3nh3Tqw6sfcQgFfWLrpAuw1cxdD9GaC4MZlIf7qsgpXRNFdat7OmkDGrwtYHFa3PW2/bHgWt3wU30TSiy+JWoa8XCC1latv12cQPn5Ew6lxzsd75jguWslyBCTqzP5SWJhKmfbxXvJCM3HthCsElv6JuciD6+dwuwN/EI2zaN/8dxhg4NvIkmXHScxO0JLXDWRCFwucV6HIaiQC+XJMdFjWHQSVA+KX0JqB0+Lz5lYSY5mG/eWmItZMkLqdtERyjHKt7yZEx305v7DUARe7Aa5qU4WqTl5x6QZbPlOpsWeUywND+86iBHK4oOlvKk4F4Qe9IJvvhuU1jOGDLKhJltI3H5i7HtMXPPHHpBE7CncLMbfCPhYcSt05IbwwTnRfCk30X3LdztUxU9SVsBtMuj9qSH00kJZOaMdx2xo+P"
     },
     {
       "name": "LICENSE",
@@ -1526,7 +1803,9 @@
       "archive_size": 1071,
       "archive_sha256": "ca12fe1a6941381a9cdb238a6d54f56ebfb8aa65659f79ed470185619dac12ba",
       "size": 1743,
-      "sha256": "11cb7ec57ba034380ff0770039572b7c0a4785b8296ea958fd09c17aca61130d"
+      "sha256": "11cb7ec57ba034380ff0770039572b7c0a4785b8296ea958fd09c17aca61130d",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "YBtHUA5g2AF5PdyXsFde8odtD0NHXf9A4nHcuX7KC+rZvp3qAsXmyEYOUzmR8OKC4VIGeTre0IL2Xn8ckyQEvQnmiJcabMj01TeCb+F2PZDRjiNT9YT4N3/SM9n+V5u3TSSX4Gga1z242Kp+/iTQ9ll6Rig6ekrMrdA19nJVVxjjuWqJXtiuDoO+qu0f8+5Q35Na+0dxIvPf1Qr1Q68chzn/rvE2mznTea9t+dDp9UQuMoCCs85KpzdyFnyparcuYd13R2IjMNQVHnpY7s/jNSuLxcHQqaiaLI1Dvc5vU8HLjZifV6YwqC1UwoR5wk6s/D+gAWPi1ErMWADxRhDF7a1nLRIb8nfIrXExvk5tjd3WuM7lIStIbf0ApNFU80rJxqYC+GdFIvApAiQKnmiZ+zB6INsiR+UNwBE+HijCxhFplX5Ct3ShddahDou8DklP8ag76e/KlKHGpSh4jkQoi6N/gMoTYxxSR3L7mIr4CSMRb+hcUx97EKPBV3TJrShV"
     },
     {
       "name": "LICENSE",
@@ -1537,7 +1816,9 @@
       "archive_size": 2047,
       "archive_sha256": "0fd8acfb0e0ff31c048986c1e4e6a2e1568704317f6ae74442eb74e59fcc58c3",
       "size": 5479,
-      "sha256": "dd877f3b9d7650e1dd5aa6272964a9437d0b4050ef3dd1987c1cf8853918eabb"
+      "sha256": "dd877f3b9d7650e1dd5aa6272964a9437d0b4050ef3dd1987c1cf8853918eabb",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "QRhCzjJdx++Y5OyvObSLEO5fxJkqCDcKuw9uYT9ctB/OUFeCohOk+wNMS8XqcYisfrpNNLIjqrMbGhGzgg/hVLBIsPzm7uC+hXBTQVM5HCDeLTb0mj1StIiMY6R277wzjQW87xdpOyGJJv19fvKbV79yQo/rBRVV3EQc1Ea8KmPEf3bfWk7SAus5AOgYJcwb6tyhocV/JNG0KSdrDQiq2vtvR7vMfG/OafhH/e3elvmaltd/wFuh8EfiSCf6jSBESKj4gkKAyZYsqQHooV/yYTgGKWL5IqjttNe+UG1/ow2cF6JnHc7tcsbFIs4y8Ljs16O4OymMxU6G7laUg6ufrBf8cMcsatKkIpQyUGseMiKsSWbAD3f7wyctR+fDJOvklLQFOZNOKwo+Gl6++bsJqrhLmSZQzPM3hdJ64GLaJO1VC6h993Dq9VS7sg9tljZ4CFwzWeNmz1dxbwUccw1uVSfzNsMdVFIdCMmJuLw2HyT7xOypqWIRzVgsjMclRsMT"
     },
     {
       "name": "LICENSE",
@@ -1548,7 +1829,9 @@
       "archive_size": 819,
       "archive_sha256": "b09bc3939ab4c11108f9543a91e35160bfbba7cd35232f3ba0f14b50241aaa6b",
       "size": 1278,
-      "sha256": "56eb34c3871908828c3361a691f6277622e7233933cd28a4a0e0a40e23d345bc"
+      "sha256": "56eb34c3871908828c3361a691f6277622e7233933cd28a4a0e0a40e23d345bc",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "b8a14v5+NmTjIH4Rg+zf23WPbnCeP0MKtru+bxwlmNzv0F7wUwcdCPFPxWyhmpZdVi8BlXmPNip0CkO7tp9Dg+6vI/obsT0r81V3mmp3j+DVOiSAN956RTuHJsHDA0SICohAWngCscJ3XWXhyeRMVeuCkUHlkfSLdeGcvJVpeQQbHwOAtBB5+mWXhLVxdYkXocn29+SILnj2niZtg6C+VelwADk2eqMUaFeMOzksam0f1h2YQaJU66iGnQFiWcW5HPuwBpKvmk+10Z5XOner6b28osTfeevaUNCG/Xwb1TJomOIqtee/LM6lor6eFYwotAWblum0uHoR7RuM2gJbFb3ilf0nToFwNnn7FKds9TvH0jAunblF07g16QoMakB0GAPzudwRG+qV3jzKK/FiM+uVNqvREzk7YuvXqNC90pFRQvtczOspsbfDNpP2Q7clrzY60Lwyv3jfIzs0Fbc1y4d62kAu9a12pWe/msLIPPbMsMy+7gKSfrZ5gQ8y7/Z7"
     },
     {
       "name": "LICENSE",
@@ -1559,7 +1842,9 @@
       "archive_size": 933,
       "archive_sha256": "9d5a23e8a515f794172789405f08ff49c0151d3cfbcda7d441d14209c6a5f26b",
       "size": 1550,
-      "sha256": "7c22a2d3d099a1167c281e437f48340dfad88634630c97afee927e5705626f7a"
+      "sha256": "7c22a2d3d099a1167c281e437f48340dfad88634630c97afee927e5705626f7a",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "JQIUYcOhTbWL2vEI+rKHx+XgV2NRtYOcY0df5Rt5l6DWiv5lwSSDHaWcaeUHrohw4qWG3+YjGUKAk7VOEl4SQLVRtgHesmYIcgwCeK7hyPYpTEOpQ4dyrs19Q+jcPKJ/HBJmJc+BDXN9yqe1petC0tJd8IOVUHkuf3J8xOnd4AKswNctl9o+/2QoVSNbu2DOg/gfiQ5l2yDhkW1ydrc6Oru3JRzTCE6I8cnj+Z47dgdCfZkPRoPiff/7CrkoJtp/PeN7sPbstxctc7dSWvzHvC/vv6M45GhC2Udbk9T2KoYKhQDtWf/cpbQDdwtE3X/nBvhXB51So4K3jYkPZmF5NJFQgu8C5GUBZgWi41QWAOW5z2vbPbydIoJCbfTHFGjXKvF64PgakCCzFhQXfIHvRW5Nn7fHne0zVVqTepZttsoiKsov6poZuKYXszyYVYcQeCRU5td09VPQqupRg4gKUoJxxl6GseF9ZBl0VoKDouXlEvQb2IPk4Lw9E8WhAaoF"
     },
     {
       "name": "LICENSE",
@@ -1570,7 +1855,9 @@
       "archive_size": 1097,
       "archive_sha256": "dfe3e77d8e5b59af5964f0d3a64c96bf1a67daf1ce16a77c7c56676688c649ec",
       "size": 1764,
-      "sha256": "f4df8b2457697851385d9ebb93267832c1dfa24e0e61881952f6b0c452663dc9"
+      "sha256": "f4df8b2457697851385d9ebb93267832c1dfa24e0e61881952f6b0c452663dc9",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "gsErj1brNBti/5ws2QlWq1rWtvWYAC4HcVBdaLnotJk+tsCWFFe+HupvqrfM9utUyqwAA4VEfvYMq8rP/0x1Mk46Tyf0e76yz6EG9q1kB9ZD0bFyq14Wubq5nrZ2etxoZN4SVWouuy7yhzDg7ET0GgD5Z3t0AR3Adf3MHBciGpQ+OliatKAEhXXx2TD50ZHs9osBPWAMVoWTnKr9WP4mxsGTsyfEIrguPRJN4xn4lEnXVJWsnh/Uv02pDamsaLOcgWTw3CNYho08L6ag/upUoinAJdvTm+3UtlVFlA7zS5rKHF/2axS6TdGDUxFXZ/l/8+42EDE2tq8izwaet/NLjROWuP6QEJhpfWXT2xdXOiSBydkUvFWQ8e+fm5UxaVDV0k4cw8OUqm7w58hj+3UDKPx7SZhyz0j1s4rxzSVnagurwKWciDFD9itCO7ar/8xTcUXp4lQSTbwxC0AMraxdnd4a5SLMU1yg91g3jrNgbfWt0A1qz49s15wKSBN1Y0Es"
     },
     {
       "name": "LICENSE",
@@ -1581,7 +1868,9 @@
       "archive_size": 1427,
       "archive_sha256": "eab7b7687d02562c7acb5537f4262be4704a3f18f47f7863f44da990450ebc17",
       "size": 3719,
-      "sha256": "5b2ad639bd2b4e0ced277b6e9983941108a4113dda56d114209a8dbee6502fa1"
+      "sha256": "5b2ad639bd2b4e0ced277b6e9983941108a4113dda56d114209a8dbee6502fa1",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "MUDtCZlS1e0cBy0tzrFTLIjqUQcSCB/iOn6oUGcV/rrgvhI5Lkww/UMFcGoozX7duCNPb+gvcRnx9GBtcjPbUcFJ0OfRDv19M65FOLECbgTgzh657wB7Sqqtskc6+nVYTZClmsckMMEFdll86E3rssbdGhalWv9KaB8uX8LkXH1dyS/InUOJf927/iM4QbhtZK7jSc8nIB3Ga+qryVqGIZYwKjT5lWak3jkqmLYsvirwlhKV+syne8ewVjBFbm74sVRwFxJ9YMwdSQipRAFbs3B1QPjE6671D3nQiK70QGIMaN5s3cgj5y6Hhvn+qbWQqcCSREOrYtFRWmqPOfSdBymn/+5b8pITZoYSXUGCknftNfDqmRXUfLQ5XMfuSIrpXgXmMc1azQJbzDT2mfUIWOllVRZpm1mlKpb8SxQFz3C3D6es/1F7tbKJGNy9bd8lLg7eIkNj70uwesLw5ZKRrOBy/eEZqsPF15FLl3WF7aY7QBeJppBxEqEKYLHFBjEY"
     },
     {
       "name": "LICENSE",
@@ -1592,7 +1881,9 @@
       "archive_size": 826,
       "archive_sha256": "40ddf1bb15e64a08512b6a002ff15985873d69f49f53cae88f124cda52e958b3",
       "size": 1108,
-      "sha256": "687241f3491b0196df2827a3b1609df18b5a897b2367979b8e3582ca688bfe5e"
+      "sha256": "687241f3491b0196df2827a3b1609df18b5a897b2367979b8e3582ca688bfe5e",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "e1kZcURPEC58mvE0aJMmxtXOyb25c1FemY1nU/CxXEPCf2uWJJjv+fxZWw6JopvVegNljXmt1Byb8JCROvFYiAnnzhp0Yos5D7VLH+a3wMJ4i6/jhW1sOGHllbujgfOiVvIQCfsM4UE+wYaG0kLv5KSbJa4OcGQqMF9jRQ+zsXXz4QJb4JknxGBm3+bO3jnnF/8q49DsYNzvnGr5a6Mls4DLUU3Ag3LpFJnMK8Dkmybdv7SaT9OXUevJBt61Cyp/zQuMY1DsFXTiz08I6U/obvelFuRyKoeK9r2+RAMHVLC1I0EhqHq5msPrZCKhVWIXH2iOCJLCCL6QKsO91Ffs5yOA2UNU7FfJfRp0Jfnqed6uy9HEPM4iXTogw3PcsJXe96CSN01aQwJEt3QnS07WeLhcT3HaCJ7fUZNH5ypt3xIpzBok2egp1qVCgtOJWOXoH1KulkkdptlyS6RqdpncGnZxCRj56o5i6sPp4Unh0r4UZjadNXNT7CO0Gn9zbYqt"
     },
     {
       "name": "LICENSE",
@@ -1603,7 +1894,9 @@
       "archive_size": 10458,
       "archive_sha256": "f701b1a32c2dbb894b6ff11c08c66321e29908cd60f648a49e97c55863cc4cec",
       "size": 872268,
-      "sha256": "66a2854e48781bc302d15f7a6513e9111fa6cec6a2ff9f3d746e00c6bd77e88c"
+      "sha256": "66a2854e48781bc302d15f7a6513e9111fa6cec6a2ff9f3d746e00c6bd77e88c",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "B8WxgJkpGiYXuE2+/lvxk5OkSx0ZPBlfGzpBPPcgLO8YStKqrhuEMfZJFG/WREjhNNRHtqEgu+VAxiIGA/UgbnXaQADo7rXk8c5f5rVBdk1OY8EHsApaR/ZT6UQ/otIFpEggkga+VofB+TXzaH+T4rwYYeCKj1SaUwBcR8XtbPBFYER3Gw8Kuuow1oq4gZIHec02Zua0HbmfloXmLObn5ESLCh2NFGV9vDVe19By0wdine0wBEeMTDgXuQVkPPufYkgSQf3Q8aNDn3q0dordbQn/gA+IbC1VMMt991PrCOp2SMvAluQXDJzKz/ugbZ8S7Cl+wcn5v2PkeR7ufwEKhK/lNasalbARgxclXqFBNPpv+tpd9tZ1Qvjm131ocAX9OLlCRmQX9hSR51ZWT/SRXRxUS2gLYPNytepJwhk/qTI8jjv70ZbKBR7a/otnApRzFgxym6QJufxU6h+ErVIfIzc3TvMWzf1nCBiXqygn+fQsG3CJU+NhSLNKKfF81LzM"
     },
     {
       "name": "LICENSE",
@@ -1614,7 +1907,9 @@
       "archive_size": 1188,
       "archive_sha256": "0dcbc5e46c79a87854d66143dcfa6a5ebafb4ae7a78f8f7cceca4f96bc6f2f01",
       "size": 2310,
-      "sha256": "416f62eba491931b0d3f194c9a810ad586572f09c723ece466b835a20248485c"
+      "sha256": "416f62eba491931b0d3f194c9a810ad586572f09c723ece466b835a20248485c",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "fikhf0+akJ+VHRLTxQ6TwPZHR2xDQUTWSQI3BSv2P1VrzwpQpCb4ZuBX+6vdKTKoLXZk1fg8KVIS3mOyjcD62/Pgok9w50FpdLV2Z+BHBgJPNI3yzgVZ8PwNzTnzQEOUUvkLo0BKtsCR3vtSnuHZNsDfawI1CooJahduijUIcwf87E/6xv9opsEk06XLnLNM/RUWr9ndQi70XptIFaOVeUWeDYXidZOHMVfQRa0/Qod1c91nAr5NXusdz5Ozjd8HnofVkmJk5ydKiXATEi0MhuV+bI51j31vkV+wubzTcx1ghHzpmvl3Mx9Tj77xpJI0Jacqa7g6RBSQnk4+Or20WPOeO/vn5QUjENM3jfx1k0tukbBSV3zmC9NUiVxJzyjfSJ9zHzpY9x0MsEVCV+GlGQf65GMFNdUD+5f88XF/IxU4pkISmVrwL1yFec+4S3Q20g23KtV6XYfwtOiY4cm2nen74yCAxLQaYRAcvtelYSsXsdhtoOYAbiVrpAsAO7FY"
     },
     {
       "name": "LICENSE",
@@ -1625,7 +1920,9 @@
       "archive_size": 4783,
       "archive_sha256": "d0125cc22ca56e8cd6eaed06f3037d844746316abe5db4ffd165455364787d4f",
       "size": 30702,
-      "sha256": "41a072125d816e45ad3430d16d0ed6c014b945f75c34d459e55788426d78ea7c"
+      "sha256": "41a072125d816e45ad3430d16d0ed6c014b945f75c34d459e55788426d78ea7c",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "WGpOpaJBNjJ+PFZI6kB0OwgSfPL3qF9uxCHGquz0fO4LbPRmi5taaj7pfCSLKEkSH16c+lsFllp/qRxEyQDnB0yXn8ynPO7EDRPhniRPgJY2ZWIbPUL1lr2Y7I2+D+/EWpRgtbjs+TVkzkPXCEWl1r9+i/4aJyGAd7Ou0T268Gd8ZUsG4DtGZYJXpECZe3m6u/ANy0UH1nUAhK4qpbT1ut/KqE4JMg+diXpGL1rLnJPp6epiMbtVZ84VdC1V2Nmr9prwWKi8Ecu30tlOc4O6+zl3EdA//BlDHvxzTHAHR3RTF478pQC8fdC/oQlIy0RcBRAa32Y1n2zWeCOWj8AOQfJux/esoZ9TDAQ84sKqjy0T7yKw9s2xZpnRChA6sRJvhsk0wKRi/iG2qxsUBnJbMnMS6XzJK2L8P9RUL2qb9F4rIZxiHXBr4SOvnFNBeu5gYO2J0d/s4HfiIHrjt24a5YK3lzs2MAH62MudXxf4DDGp3kfp/OfJPt+n+mwyVS+1"
     },
     {
       "name": "LICENSE",
@@ -1636,7 +1933,9 @@
       "archive_size": 685,
       "archive_sha256": "41915127f62831bb58b951a996ca365ae325038eb4aa4b596c16dc6d958f2c12",
       "size": 929,
-      "sha256": "a3df9c1238373154d9e776fee8b67b5bab5b590f817fff6799c26e7516e6ae9e"
+      "sha256": "a3df9c1238373154d9e776fee8b67b5bab5b590f817fff6799c26e7516e6ae9e",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "san+UkM9WpKROL3DHubyuVDTJ2cSWCRqU0K3zghOZhw/IbUYKDdYFfuw6ehEPvI9PaLKrZQFN4j6/aJcg9ZI1hcZj+8PsYxqjrTrGln/M0hW7IwczQaVlYbP/h9OeN1Foo+VKqk21NWEKaSq4aXyv2xVuLl7hqBnjz1Anl6dJ4LFV1SUJbFznqefSX46tWK+r1/015nsSgKYWlJMzTk9Qj6LGuR/Xm30o/E2Ff2g+Lfs6gylVF7oH4iye7MnNvtQCXPWOS6rsaUy3o8lA0hnH3poFzCDTVZxiQjY6votZe2ooGzw/qHv6Dl07WTn+awsGladh3jRRcGmwzakJ0ileiQNsFy4Ojk5zZUnDFMT8JRi/dweCmtstebKDEUR0a+d3WLxS9B2FSst6HCRyVQNZ8PfHCycSRRA4J4xg2boT6r+c9ghampt1KWYq0ref60QBI6Z+nteV2Z4b0cCdYiAtZX0CswHR3N5fYMpP8yf23a+1k2lLYKBtS5Li3yxmfpi"
     },
     {
       "name": "initrd.img",
@@ -1647,7 +1946,9 @@
       "archive_size": 646808,
       "archive_sha256": "664a61f8aafc77967c2e085d244b8a685ded855c670e15f1ca65b40ac792a60b",
       "size": 2042368,
-      "sha256": "d79a985c7dccece52afe2f99981c97439b288c39d02b84504db9f598d8cafd1d"
+      "sha256": "d79a985c7dccece52afe2f99981c97439b288c39d02b84504db9f598d8cafd1d",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "qIC6DGrlHmr4dhABH8y18TF31tT68Ti+ADicK5keNqSiZkfEh/XuzL62xilQTEx9nL6pmejU4guMe8v+TR/GOY23zmodXmOdm06CS2qZfGUQilAL3BbhRv2J2E2IOueP0HwSSaqe+zp1EPuNCTTtjnxyp0owK5hmVQ6yKSkRLyJyQWE1OfnPmIe2ajYAjn7oBq2C6hJhF1vreZYECn2ZmoEu8EfVAZ6hzwkSLjyiUl7gvgmLEUToaXy7bJuD0lDpLFynWgzwEGMkRVWSt5JCVwRJhVPFgIU1+7CXJWjez8blQhogKP/EXYh+PC5mo4Sj8mVukeIfKp6PZ2JcrFS7vH3Tx2z5uJXjAv5pZ2YEuSW2wbj8owrYuo/2xQ7JtSuIg56pN0GvmEtLCghce8jq6AYACOOKprRHcvg7MnrOqvmxftVVKTSOmHsnPQ8PZOSdx+DibNe9e71Iy8Uschj3wDJZqrYI8ofZW2jspsSchOK6JoLLm8xdop6epvABWwTD"
     },
     {
       "name": "kernel",
@@ -1658,7 +1959,9 @@
       "archive_size": 17529918,
       "archive_sha256": "73e90f93b751767ce143d6fc30e973849676c2d661f2f40e8098279a17e814a7",
       "size": 17859776,
-      "sha256": "986ea09f98b574a9a176acfff0140f806d30467a1def5765f045487ac2f30b79"
+      "sha256": "986ea09f98b574a9a176acfff0140f806d30467a1def5765f045487ac2f30b79",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "ki/MR8wz4mPOHPYWWj4KpaQJCMo+jWA96YBIAoRV0N3ruaCWSPvkt13gY/tZKdrGmPiwq1uTL5B5kOv+NOTto5q/9f0WvdxM3AdZgHCycUhpzQWKb5nHOWpeuq1k6LMrutUydsJDz+wUoBnGggIEus62R4grOinS+lgTXXTV5qYg50gzOmjvV2dKc3dAY5PoguMMuvQ+475QnyaO2PuYnVTESaqr0mgKE+z7lWxOnuFqSTHIsVB4bRyYf36X2ojFLWkBr2OaJFM8/EAPzqePyl6LgZKmlj/3GGdYoDsl3N26A/yK3ywqWVaPxS20nDcKge/HSxqbYSWxyQ2VFF724g3Z6ogc3TYF2oYJaDWx370f2j8O41p7UcD1w+v1gFoiBUHCW4t79imfffRbMJzXwVpy3rFIMUskKzYLayLe4Zqr+e45arAQHNbtZfBCND/QiKXBS6rVLM1nWGnMEJ8ZiS80HkDGoQdunNvww15EjWJp/XL0u8tJdD2+BEVbswVJ"
     },
     {
       "name": "WsaClient.exe",
@@ -1669,7 +1972,9 @@
       "archive_size": 1144738,
       "archive_sha256": "96daa42815328fc085122823b6572a65b07c6b9ecf3eead54c9b0c2b0eafcc91",
       "size": 5110784,
-      "sha256": "b6ba78401e16ece011d78e433c0532b97f00fec66e58b4f97b61f4cabadc1054"
+      "sha256": "b6ba78401e16ece011d78e433c0532b97f00fec66e58b4f97b61f4cabadc1054",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "aCRWbf/B9t1MmR3NbEnucaYqa/RupxGT4nWRf33hipVl8JMIWg03IOBvksXqCybEick885q6Ua6ghCCCjceRCtWg5gaoAsDt1HEzOYQRbgpYwnBATlNJSvyRSGpt+G1UQ895xokdCc8486p8JMDapa59Krw6a/vLnNFipgo5vWuWAviB9Iim/7vo4pbLpQOmFgnZxdD/WVyxAf/e+sPHxLgXORam6eAL0CfPWt6NLblYDgXiq2VO7LAJ7S5/fAE0t3WLA9IK3+Cdgz149L+Fbvr1nhWkdI+DAQ9T2kPm/qHihme6iGbhgVE32t30f0ok3Cxm6IABQReVU/iaRimjDtZhf1LV8iriKOGdIPbHHdLC1feMf5Tgc5oX4K3n+wiYQAD+6IiTziqQVAerOQqJUZgDYpC36Vtm2ODZmqIso03QwVx5qg00fEE9FDXH2sTQdnlYlfvmO3DxOCaU94JRj0SUEfcvjpclz31Yg6/+uDVI0A7LPRr1JOZ66fY9GujT"
     },
     {
       "name": "CommandLine.dll",
@@ -1680,7 +1985,9 @@
       "archive_size": 68375,
       "archive_sha256": "e2ab56fb852e3b79f2eeaadd19fa55689175e77c4aaa2baf3c2e6a1854136e58",
       "size": 217088,
-      "sha256": "26af31165dbf6af3864609df7834a06404e6cfbd8905ba202e0a0bb921326d57"
+      "sha256": "26af31165dbf6af3864609df7834a06404e6cfbd8905ba202e0a0bb921326d57",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "dpsFjfHKlGRhJ7FkyM0LXjeI1GCtCiTSlh5Ju4o4oDPEK4/x3naX1qgkT/o0xruZoYiR7ostO3jV3r+zWzwbz3EYJtgUSSr83vp0lWEpKpylVWBSEcJTTMrgE7+kaHGTcFX2QMCh73ihJC5uxnr4zPeIqb2icHV78tOmxzh1LODcTpQCrAgUPUzBZZ5QlTyy+v9U/Zj9wrZHfQYSgMwyXtqQaFDYlaUBmti3H7+oIm5n374eCWM5wLIJURc+dbsRgkSVqFkd+UnQBMfB+/bOmwMo13te0UdhYYeW1ukTttuqObzR+4vdFCbCSdC/MWnPZ7l1h89Pw5e+fRpPX2mxSa8EZ34SjwAlmsXrFI/US77E5SoCX9wFkRW1JSPjYBcZ2Em8XF1XLbfszY//bFo0ROr+TaPWcFIPrUYDRcF42YXSkzxBHX1fMNANQqu3nnRa4Tk1uyb5cXwMQQd3CZcKf0aN6xcjy5JvZgNpLX8ABPrwkV6rSGcCN1kD0GEkFM/w"
     },
     {
       "name": "DesktopBridge.Helpers.dll",
@@ -1691,7 +1998,9 @@
       "archive_size": 2175,
       "archive_sha256": "36a6e4c0d6fc757e43ad79d277951649817bda2f80651934ad6ece160541e116",
       "size": 5120,
-      "sha256": "c7b27fe7e48bbb183373ad018ba072fff3d2f81b2e1a00e63ccd7eada2161509"
+      "sha256": "c7b27fe7e48bbb183373ad018ba072fff3d2f81b2e1a00e63ccd7eada2161509",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "caAUW6muAu2GDpLNLUR+f/lXFGIiyg/BxXvErsxzQc1AjPZbfum1Xv0gpSeHSUcn/pT8RpaUGo8EqpfoWkFRqqAmSfrs60jexlszBO2hBoxq/hUFOcnSFA5PcuHnh13mvNNJjT+KCgoKnA67AVVJi6+6RM3F6cYAG+IffCWNkvWXnnF3ecWpuxgT1YPpjxXHJ+5PIBR5QKFdNNLNAaGAmwLZJ4O7zIOE+jin+Z3fz+1qw7VdN0n6W6ccOwKlheun1G3wB97TEY5hGAkUSmPMcgsKIWipXqdk8yT7UzFxDoCdjJqEBuXJ2FDPrEo0/3kX1at2xH9YyVRhy2+Z86N6qbMIXbK+cHjzTInNO0GKzRbJC1oArzI0SULKGalEkdfWQd0KNyFl2M3patkyqM9rjg019gCAr3qTVhWoslEdrZZXRc7qYdaQ6cn9xMQClwuJc7Lf0xmAK+4tMQb4x3/c09Ymxqr7E+kUHuZlRJx8v+c7ZPzNAmW+VQNSALwDz4rR"
     },
     {
       "name": "Dia2Lib.dll",
@@ -1702,7 +2011,9 @@
       "archive_size": 22234,
       "archive_sha256": "32cf50fe4fbf2637f89a642e148ae0a931e38b31df45a3418fad6dc8231e0590",
       "size": 59024,
-      "sha256": "6c4cac68010fe032218efe5e9fcf46eef9f77bfaa5f3bd33f03c5ff77d5a8fac"
+      "sha256": "6c4cac68010fe032218efe5e9fcf46eef9f77bfaa5f3bd33f03c5ff77d5a8fac",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "V6ghHnzvhQV4TCMuJQkgFf4fHDY2ouMn2e7up38tNMIv4xAfyu0tAbYyJUZG0gMJTjlGVdQVqBfVD3rRhs/cdfmywedtdF56TFrknth2OpChkSslv+QxMa+lC1PtwaA9tWRYFP6ZqTLBt3UgdBRSfNae+clj8RRE8t+JHUasTSBlbLOLNMZB8ZvbYhN0AaAbLc5nQAj5Z7Yy0ESuhYgjKWNAyMvj3Uv5jUeDIupIOT2/BB3iMAIiBh4Tcq2saYoHAe9Ck5DBGhbPzjGHLARMcDOWCNu5rV+zqLhjd6qSzs0/m3gXo0DML/Wo67Vn68bPCTTI5j2avY6OSSqmQd8ChsfwUras98hhx39JhzZsdCtx+Of//6s/K6xyMGQrRDGiy67twG3HRceq8tKGX3kpuDzQIv6eHrP984IP4+tRLNIbjSLx3lK2C7Bex+ceeR5lbzs2bmIV9F/H+BuRs+zt1nC7+F8u3hHOB8FVSv8y7Tfd0nNtpXQqshWlhmhFFuNB"
     },
     {
       "name": "Microsoft.Bcl.AsyncInterfaces.dll",
@@ -1713,7 +2024,9 @@
       "archive_size": 13013,
       "archive_sha256": "f53752702c635b75a334bff390a455f2261518035751fa915bc089330d20377a",
       "size": 24192,
-      "sha256": "852108a0359da82cccf9bb86f2f660c43c5c0ba210ebf580b20d8b7c4586d649"
+      "sha256": "852108a0359da82cccf9bb86f2f660c43c5c0ba210ebf580b20d8b7c4586d649",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "NLt2nN3S65Akg+LeHhLYfZPA6gvNbN1aFtv6lGIamQRp+GJEh6ePT+HuEv3TiZvTWw5l9gp879w/7oC+VGTXakwz8OGkGBuyEWwK5+eaeR9PqaNdrHRwsDQkeSapyByY/BoAvLBv9OPjm8y5Zqs5RguvjH4wjoEsy5MBYlvvTgInjkJ5wDZnZCDewSXQh8O0yH096z7WG2fHdJVYSrQi1D4TldW2gcIbkvj0+QMou5kJ5L5IqTMX5YjI2/ltvLQsRcu9y17O6j70G0gEf0qHKemozhOud4t/+28JDtxpxmc0ov0KFACl8w9zuKKrpKMmPXICt1PPFozXAoNmSP3wkQsbY0y5G+Sa5QQsWuGU1nTbIjMY5m1oP53ItkxEw87sON3VPDGtyrGuoGlZIgf5nANOeK9z3HvtbNO3p4lO9xG7cUKCvjSvmJaxLOIdXIiNbDfEwLdEF/2wnUs6v0nYb9WArRXcYXIYn5KalCakYtfaaxBrDDFC9+JUVLpQC2QF"
     },
     {
       "name": "Microsoft.Diagnostics.FastSerialization.dll",
@@ -1724,7 +2037,9 @@
       "archive_size": 24601,
       "archive_sha256": "016cbd1480292305bde24ec7cd288e6ef03ffe2bd8ce17225efa3640c2ce6fb1",
       "size": 65024,
-      "sha256": "d5a313e2b0450813ac16908a8817bd057e03b1036f39830ed412e56f0295bab8"
+      "sha256": "d5a313e2b0450813ac16908a8817bd057e03b1036f39830ed412e56f0295bab8",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "Mykw5RtNKYTFjWG4Sey1uRdbiOAKmlfydkn2L70j625fwvUJ4s0I/6vex7oz//PjeeS/JFVtxskAEpRuFEeB3LrXxbpiCAXMKvm+gAxcf9D5bURCdjh0smg0/WLgi/PQufvTg7Z2onB1Ff8yCVlJbgov+p2FYnkkjA2TOsIh6AggiHTQ7SE7CmUEJXfdZ7dBRrQoThq36VwElGsvllKC4YgBb8mwVpubFlCnlygMKCS1HK8hNUDKk1rZzNvnfBmMFMbeZPP6b2mmkcUpClRXgF9JllF/fa6VaAu6o7GWqG/J44z+jBXHV9La6Cb9xBneInIh6HG1I9/aHrP2q/IVnbYldT94mtp0RuYN41zfgI5fofECEL50WyN4WO4f0BDUsM7tBO5R2emM5qDd/ayn+4t1yXRofnunbjd071FLCzYbk/t05SKbD+J0mhZsP8M+OSuSM5N4TiJ5JYnFFs9LCNmfsgMjw3YwNtnlgC0mda28PuJQap16IrSczMLLhU6Y"
     },
     {
       "name": "Microsoft.Diagnostics.Tracing.TraceEvent.dll",
@@ -1735,7 +2050,9 @@
       "archive_size": 600343,
       "archive_sha256": "dad65d7e0bcbe9b0b128899f32d11254d6db68b0330434a59444a50b08cbe4df",
       "size": 3125760,
-      "sha256": "009623ffc36043c9181265dde179b3d7ccd6cff97a48f9ce75afa3043fd44269"
+      "sha256": "009623ffc36043c9181265dde179b3d7ccd6cff97a48f9ce75afa3043fd44269",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "uiC2EGhbF4p3ekrne/59AFAYitlcZqIRGMuzgUtaAejjyV7cEdf+uPNSpwAmQJ1MzGZZJwkaRJCIJzOtdSkbCrBq21Ewe1EvGkGLznuUOrKMp9ndCgYjNowx2AAVdN4kfeykGzCCE4x1xHWDVXw014jwIRULxSCR7I1w/DHh5ZU+ltqyU/VgZN39CM+C1m0nn7G/hJ0adqX8Y1hORCRoLgwmkdDNswMSxBi8pNCS7xG3QXYJgYkOY5eMvvRAO+ki/IIGSaXzb/MjfkO9wo/h4cfQQGE3AXTGqwgcFjmpBBYTtg0AQKyYm2XEVzIkavMsrpf24l7Ao3hFivwc6i3o0zSKWCJzyinUqS/QVS5+tT1ed305kxWpNTGYBkn7sGLT0/+4jc7eX+qxutzAONG3iLlB7re0z5VMiOJx/TpDjgDU1Xmd4D7+tz8heBP0+G/7TffFb65eg9zh+iPD1686P9b549cGFWtPlDr/sSbaSzN0FQLLXYb1dDe6ANqQ1nB0"
     },
     {
       "name": "Microsoft.Win32.Registry.dll",
@@ -1746,7 +2063,9 @@
       "archive_size": 11827,
       "archive_sha256": "0d770dcaebad4f0b28ad82c6f71682a5fd71bfcb515306bf5a10d4e0c128b48e",
       "size": 26496,
-      "sha256": "e9a9d281c1a708aaae366f82fd6a1742f65da2918cc4fa5eaaaada0be24277d9"
+      "sha256": "e9a9d281c1a708aaae366f82fd6a1742f65da2918cc4fa5eaaaada0be24277d9",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "o9NJ3u3KCVpC6EuADzD7f1eI5mGpPSirQ4w4FTg+G9s5kM4Q/FhahIEgw63n0R6Wk16UOgn4mldTgRV9UYRFS69wjZbRquXaEui2Wglr3UxVZqwbjjyKj9+C1O4rKwqDgA2xEqbwuRglUgKa1eJMoE3/aP7b454mQNrMDl8RwyMbDBve7w35bmz0kK0VAi8Zw7Q8bM4ngVe95z+uMCT1V6wlGTrVQfKNkEMml6JKSqn/ajVgGJTyGZ9DcfBgbSlj0z/qaGs+Bp9GAoIuC0jzNYsZwoEldZkXyMuBbG/FGv+o9EScjlt2qHNsd48IwUVM0Zz8rIUosRyvoNoHtHcHJgfRlLCC/EtzgX1NHnkUMnIiMvpZLxeSwxa4LOcxTLSGlCaqoLr8rhphaGbXuzeQN4/hnpC8mtAXZr7n3tgsKCuQLTf0CshrKKhY3Gz48J+fhgvLcLTLdtXTWYvwPJandZefqoDBrXj/63kHszbfQfZ/kh7m38wi4zIMDtQuC8ch"
     },
     {
       "name": "NativeMethods.txt",
@@ -1757,7 +2076,9 @@
       "archive_size": 195,
       "archive_sha256": "ad3d68877cd779035205763b4e4da0789c76705a800f6efad6d99edfc9dfb7ec",
       "size": 53,
-      "sha256": "58e801c1ad080cca6d5e5e3c13ff9d6de62b706e58b3f1d5fc667e38cbbec59e"
+      "sha256": "58e801c1ad080cca6d5e5e3c13ff9d6de62b706e58b3f1d5fc667e38cbbec59e",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "UbtgCxLb+DQBsAlsgAiSssv8733XIYwlAabbOblGh/4TcHrlOj+Ggd8iWObGQSZNajpq4B5GoswRufBTLT/ncEO8Vvjbc4kYM7zymr69zrzV5SuvUPFtAlEnYCEIfbGrVzvwom51/H85IZvEPWg7PcgdnwdkBYl1tAyA0XV3kdZccAuqwhPJEy2hjJZq4r9sZ0/AptsuOf5xUE/TOI87EK1exMlm23kFElyb2Ura7uFPYIEyryIzBtHwJtIBa72lB2Qa+rCHL0rVZieJBBYNyjhETnjnSjc7KYmfqBFMipte3uq9YwesYTftRZr3XdDzStWWZ65EhmpbTptkWZUziWreL+6Dmv9h6yWty9iBlsQ1JFEBy28zVToStAE5Q2DC1o8lZZ8XazR9JhAI/x5Bm5v6mNDGszYPzvTGOOZgnjxywG5dCtn/I6W0zw9nVv1E8t0/4WzQjc9QilJiSguUL0CsZ+KZCVGDqiPC4ccnuHIcjy+GRSyREjotcGgpVMfl"
     },
     {
       "name": "System.Buffers.dll",
@@ -1768,7 +2089,9 @@
       "archive_size": 10804,
       "archive_sha256": "dc8c9e29cf1f1ea1e02d085b493fad9135dc2eef1d38fdb6aba69f8c438368bb",
       "size": 20856,
-      "sha256": "accccfbe45d9f08ffeed9916e37b33e98c65be012cfff6e7fa7b67210ce1fefb"
+      "sha256": "accccfbe45d9f08ffeed9916e37b33e98c65be012cfff6e7fa7b67210ce1fefb",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "imDgaJ+NpC7Cs8ut4uzrl7OfYosy9priQw2pRkMkMK1iA4xU1jCbz5aRkbwQQ/bzOx5rd75Ofpi7LnBUnTaQxsZ0gZnawGqAE/b2ML8kN1fhrpiC5Q1koBjsi9YvYnRXLz370tZ/rVysHtQg8TE79DrIfpL6xXj+nonGcZm6IeR9hJdXHhIy1GREEeC52i11l+RXygQ8IGOD/wQflZgW7os0GV7cntI73jMlIkHmJ/Zn1sDqiFHEmDqD1AC/a2ROabPzd4pGJqjCPcR8/U1zAKYXFCLYsnjzZa0Cfh8Pc26VzlafAHyEq3GnUy3t4G5W4JH0IfdXp7iIqJxmtv6wS2wKv6Z5LYbiKhQWmvgTjtXb1LUkDO6Lh1nMxnVO+O9/+vYPI3eQO+DbO5TbL0TAtjR2rhAlpZRFEBBd9abN12KOUrLIeDF53rvaIFpWEfufPOPg7iVg2WsBxLMwg1q+yx49rV0k69oJVzKERnW28ubtKjN5xw5FONeLVeUHZ8dv"
     },
     {
       "name": "System.Memory.dll",
@@ -1779,7 +2102,9 @@
       "archive_size": 49205,
       "archive_sha256": "b6000cf82eb3c923567cee570915748416ffcc9970a1c385c63b537c5482d827",
       "size": 141184,
-      "sha256": "8e76318e8b06692abf7dab1169d27d15557f7f0a34d36af6463eff0fe21213c7"
+      "sha256": "8e76318e8b06692abf7dab1169d27d15557f7f0a34d36af6463eff0fe21213c7",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "ZdGJJNqbGReM7lJ3SDEtLi/bLgiTy1/TNeRZDnzQ+CYfBDqOxceFvdL64FVfopKdByUis5UOLq+6WrFRK7EMuGPEMmP0wF0aSLpuPxsSqHZw5jLRiUUORnrt8qL3+on378jMBwo0HG4HZf+aewBUWP9ioSm3lgiKF1XA0vbYycfbwm+uiNykciNo3NLEeHduaDsolJsv39m9pl1TV1oid9aCnGTGv/qMOYQpLh2a2bwcqGN0jXEzCmYy+EVoytNxOETupZzlCU4/2mbi0/GtPIRliWKLuwScr3tZpoGjfqD4zrb0njpFp07x+gYazH/Z7nXvE/UFvktjXx57jjbMMMIDhO20uJ5tlil8ce5qSyP6fARY4SPgyQxGW0BBZGsW1Lm1tHWe393UeSiXX1l4BjdpJfZHZ0W+z68H16j3eiQAByMWwWIxXZw5lFWQS8WAZ6hTQEMF9W2WO0ZUaTLQL+by0UQnp5MSPuXLaPj8LozGFXe0r5RdxD5D/2piKPfY"
     },
     {
       "name": "System.Numerics.Vectors.dll",
@@ -1790,7 +2115,9 @@
       "archive_size": 24691,
       "archive_sha256": "bd34e91a7debf7636d5799b325d51c1f1e4e6296aeb1d2b3adfcc90028673925",
       "size": 115856,
-      "sha256": "1d3ef8698281e7cf7371d1554afef5872b39f96c26da772210a33da041ba1183"
+      "sha256": "1d3ef8698281e7cf7371d1554afef5872b39f96c26da772210a33da041ba1183",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "bp0KS5UNhNL4HcfRRksH0pcKL3IIm+QST+EiK6V2wsRK/RvpwL4rmK/VX1gnYZjU7VDmdWG5tXw1sZkhKfavcy3eaX+Ilg//2P6xWjx+nRIYvUrcPBMa7mdMN4Q2gOzvEreDhMuXfVhwnYo8Rhizf+2hClWJhkTOcvTbyUeV3rsgXXTerlXLJJ86i9ftzuAMy5bVGN6IRAUDprwiemww8G+z++J7WVPpmTqWaYCh+fAcTkv4+46r58SLfC8zlrGAsmFlS75NYCmkwzBCPU+c520s6bjhAgdzsv8Z+6ghBRfICQd9jcWZ47NE9G5N32nDoF8dZXjyAThbF+LKW3VjXHDdL0kR31MgBgllce1FkxF1rfDt6c1a8eV0gBJ1fvR9ZvsJS0A35T7kixEYsi1fM95iSnYkA2IT+HNWwXW8Jr0j1xWDx9y17MWyVnmZzK+SudI5xZFxOvCv7fFm/w15F5/VO368SKPI/WqpZwOW3H9Kx9P5OjmX+flj8rgiINm3"
     },
     {
       "name": "System.Runtime.CompilerServices.Unsafe.dll",
@@ -1801,7 +2128,9 @@
       "archive_size": 10126,
       "archive_sha256": "5001cbccd43963375c8b0018597c7b5d0862eb70becbdea7b09061a6ad4bafdb",
       "size": 18560,
-      "sha256": "9329b78420a1ac20651d933e7c6135ff3de3d81320fa70b462402d6db3931c6c"
+      "sha256": "9329b78420a1ac20651d933e7c6135ff3de3d81320fa70b462402d6db3931c6c",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "O5NX5y19P9CV7K4OLK924Hd9Wx4bLnEckGp2VrKbsW1UDzycPpZ5Udchw8kanZLgXpSvWLT6hKzh960JLgLFAj2XrCguDFZh2MJFKHnxUIlKHoYhOOd4Y/45H0wIzq9MC8aVsX9fiqnA6utWv7UR6ovC8xooFwKJg3xWyp3BzFnJjTq0szl+bk+Po5D7HwHLVVVk8cVb40bVDBontqNe0jZ4zZRMbH52GU7vkQFc/VucSsIjgqNnGYcz/TNnajBdVTKzdFPkDprTVxMRjsiyd+awMbfw9+q2OpdHMakV27RbGS/24HwJjPY/8As0nXQueCJ0MDd46w17uvmiOnxl/Y4oKrOr93SS7yKhNVBJlAT4To1++EvnbmEbKzD3j9d/TFB8X7q4H42xWRFQ3Cw6K6PgDmrB9Pmb0ypqQdF1Gd9SlrsQsGIfg5wNmUOTcetluXnJdBbdCyzrPK60eDqilAlFbHtxmj0d3xvD3bcCcZYldL32Kue9VJ/vl52kRCLs"
     },
     {
       "name": "System.Security.AccessControl.dll",
@@ -1812,7 +2141,9 @@
       "archive_size": 13456,
       "archive_sha256": "786e9323317a6c336a7808e52ff466e62b49d85026dfbb9bc3404edf635012cf",
       "size": 33672,
-      "sha256": "1fda491eebdb19ea0a83cf6c16ab5dd004a1bfdfc845ede017ebe0945beb927f"
+      "sha256": "1fda491eebdb19ea0a83cf6c16ab5dd004a1bfdfc845ede017ebe0945beb927f",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "knIxflsPidLb2+ygLuParURQ3w5UqFwLdXbietEk+HQ749BytDoCCUi6/ydgxo3A80gdk1I9r+jfG7koYxJpfwK8a6S1UBAjg2QNi0O95aRx5/iWCiLF2yWXJh8Y9NrKtT8R2T6ymwmyXOEaRhrtKDAaLFhFKFVUhGAjBEKATpgijoWswKCqySSxpWXezmsskcP+nTogb91rxXulfyn1Dw15WakdJOXzKY6LFnuN8EemkpTBhhDD8PirkrcTLFOkuoWPt9+oCNYzOPjqyDuH3GK+n1g+iOAn8V9yhOeGbM17RnHmdbPRfy2oFZ0dkBpd/JcZkQfhPTjvm/NvSykQeAn0+x9nBQByx7XEjiNPa+vNdyph7vLAdiLWLcB7B9KB6nSsS/P/OSOITWf2Bv7eg35Fwyj6Kj7kgG4TTLiCtuPwh0U+/vZ5NJWrk2bOBgzLQ14l+p3PKQcEzfUx8MEP6Gpp3CeMpRqeBxUdRRX+GSWpwcYWe/VNSrkUNQKCIiYm"
     },
     {
       "name": "System.Security.Principal.Windows.dll",
@@ -1823,7 +2154,9 @@
       "archive_size": 9172,
       "archive_sha256": "0c74ec1ac2b593f948660f104e1e84d28646c2674ea41f4fc2adbc3b9bddff2d",
       "size": 18312,
-      "sha256": "b4d8e15adc235d0e858e39b5133e5d00a4baa8c94f4f39e3b5e791b0f9c0c806"
+      "sha256": "b4d8e15adc235d0e858e39b5133e5d00a4baa8c94f4f39e3b5e791b0f9c0c806",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "QAJlDKD2x88hPv1Bgj4FwrUQPfF1VMCClKr9T/AcZ8q57h2lzCs1oqaozonAx18o0rWWB9742otkoiAn/Vp5EztYX4h8+eqg3bnQGXekdAHsKGk3jOoVHTRn+4LU1CZb9YvHXbSo8OAaMDab3zxRH3RAZlxhXkhvMsV+esoe+os9d4whcRxs6EowdxibWQuUb1bytl+rY5zu3cDXJQDiNDYMhes5hem5CM+JSWSXl82dBqNSPjMQiXXUGDijTyJ2MdlOGPK33KlEX2CiGsNBvxXq9HHcrtuWRmSMSNVzU+yaiKrAgrUyrZ1MpI58NlFC6L7f6HP06g8E3ljN05IZcTp6ITxX0YLu1mirPZw8QyQr7xJNhF+Z2ohjqW5h200OoEXa4r5BY0TDboUDR+D1MdrYYjrhOnFI2feTGVxOelZlivnbEZk7Mq6tp/ipOMobD1vDOCP3Ckv/A0L60Rk3cIB38Tsz8IRKCyuvzBguE6EayIorJBD3203CnfOLV7JH"
     },
     {
       "name": "System.Text.Encodings.Web.dll",
@@ -1834,7 +2167,9 @@
       "archive_size": 29332,
       "archive_sha256": "5da37ecc3b335c7a133e3ed81dfc9ffc64fc38086879afc9102fb146ec736985",
       "size": 78976,
-      "sha256": "01f7089bc4b7119ad37eab5399273ea9d3eb0b9d730a44e84845701ab7d31914"
+      "sha256": "01f7089bc4b7119ad37eab5399273ea9d3eb0b9d730a44e84845701ab7d31914",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "t89IDg8CCq7N93eX89PJXyRkNYfPqcg9BdKDlbvym6PkkvxnB+Tc7XolnLNBBGMU9/28grOPL/BJN51GBiKd5YzumrjYXqi58/K0TlXQ12buDXfpvANoltEzAo8Tc8lqf6zbRYi9fqhHX+SkuZefGkR/oTgZIR+b4CFrpxbqy32c1hP6PuHWB97/WdKXx7AiZkuppT80er1kdAdZM/1XBmt9OXgU1agTEYipVKwtCp+LcgOP6KAsITFTQ0ARZo5MOETy9Ht6eqXPPVvpfFJQI5gXWzFDygcDP6pFzNOrVLlv43+I14CGRPqQYhuYh96LKWwN9Rbaj1+faQ+W4ZBDSga07WAstCvuB5QAvYOslV+l01pMuwH0eNCGk1wcEQgaz+lfjvLHk0VZCj6s6PUKqxMP+ImXF57dLhIMhymz4NVOs3gKpx8SDVnH5e+TcZ+KhOm73lOeviID9V9LKXGzfAuuRGpG9TvH+thiqvudSrMgcUsnByuph0T8ysWHNWyB"
     },
     {
       "name": "System.Text.Json.dll",
@@ -1845,7 +2180,9 @@
       "archive_size": 144099,
       "archive_sha256": "e9c20c510509c79e191e477a00df8c3911b37169e43142d9f8392593ed609592",
       "size": 517760,
-      "sha256": "d474c8dd0cfe7a47f62ef6d65f5aea285497ded5e55a0b162f16d1537daddae7"
+      "sha256": "d474c8dd0cfe7a47f62ef6d65f5aea285497ded5e55a0b162f16d1537daddae7",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "qrXuGddcGCP49I8J6B7WD6/mrdKHfPG1533aXEG6OrmrhEk1WQYlYJn6q9ldGs/hASU+MQ1vGo1FIae6BWFocW2GOCGbweVPJ4UeOppaQJDkl1JNvOaPOB8GpVl11LBqh5zPRpPF4lZX+kXn6vlyOBAuRXC/8XR6ZbBSl6nXoRZ0N0sJEhDGJ0j+kNaMj1vgIE8j0yR/ZlMHXijmkQ0I8jgYCbpqqMJv0ZT+XH+gfQ/kIg36Bx+X5yqnnUpltVN3bxTc42ETkGUQhsmF+IvQvedJdel8cXbzdROjZiOS8U//767FZrRtbcq6j0rAfaNCSLoN5lgmJQVrEswrFVI6WW0k4ctjVu9dXLgfdIh4vN9HoxOajZPT9zH6D+fYucs7UEBV3nPbOJJQO0WHMkc0XHZnxqN0QW4QgV5bfDNur7nkPU63nh5svXDcc7kcviBYBWqYHQ89TcIwfY10NP5cvpIBPhW3gBNs8YHMselmTr0VzYWUn4C0c16fIVlHG+QE"
     },
     {
       "name": "System.Threading.Tasks.Extensions.dll",
@@ -1856,7 +2193,9 @@
       "archive_size": 12359,
       "archive_sha256": "7a65c42bd16521632065b06069447c0d19ec7a1e389d38302510eecb5ae9f2a2",
       "size": 25984,
-      "sha256": "4f81ffd0dc7204db75afc35ea4291769b07c440592f28894260eea76626a23c6"
+      "sha256": "4f81ffd0dc7204db75afc35ea4291769b07c440592f28894260eea76626a23c6",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "EQtoOzQD3nIlWjEX60YIC4FHQWSnpGXqLlEVYaA9OXhsTU1g1Hblwo8wK057quKdXgTY3YZdl7QOqZxOmiuMpRxnJnXAs0PXQ9VLcofwf9xlxikQPoI9JUN4cUOtmxnmJt19lUekEBfcO1bGFBrdqTesFay/49mOyvlYz5HhENpFmYZFAdBTRHt2KsBXJ2Uag7Hf6OaLTB+2Ox4P5zGcdWmqci+VcmnI//NszJ6UQq9rTDCxIG1aUFruMHfGUCSXSU04rvSJx9g/4Yyjrt+dHggZhv+qOEZqQXC8v0kATyrF6t/4uWO5MhpOhGIW2o6sxjQbF7/5ZpgEQuf4ya9cH4A1lp9ibEdePYf8k+NbZnfOUAZSxOE0ujve3RY9TBiVcS6zfXNrDHqm1dpEGCMbmgEJT2h5MDheBUlAnMA+4OCJPbrvHXFG04W4gsxTMwGgR2uGA0PeGRX0dgobs0Gh4NHDIJEwgs/9JFt1j8c1MoIJpoW+mMOu3cvmveoYD8qS"
     },
     {
       "name": "System.ValueTuple.dll",
@@ -1867,7 +2206,9 @@
       "archive_size": 12976,
       "archive_sha256": "297db35f25aa0e1a7be60ff681cae7fd22588be8191b0d4e891f056d863cf803",
       "size": 25232,
-      "sha256": "e905d102585b22c6df04f219af5cbdbfa7bc165979e9788b62df6dcc165e10f4"
+      "sha256": "e905d102585b22c6df04f219af5cbdbfa7bc165979e9788b62df6dcc165e10f4",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "UkpefqvMm+ALBU83Ant62jmrlRkF5y0wSzzejwkJp4hRHQK26KC36IChg+nAb+pN3bAhUJB8q3NBGZ8iQ43i2WcWA0IA72CH5dyBbPNZH/QVPzHH9tTRBeZmWqga5eeXROb/3ezaukcch41fLNgm8/L7wVIa7CiREBJSC8BWhCZHlb6ybRz92bdgqIAXoEP++OgGqV95PFqYEJcuvtTHXZUdjonMmZF8P76KJ0WZ9UVfyVTTXO7yfZvA+LYvKL8ewznr4eQbF8/Psk6dZnSJoWgshUhyEpEvlUDMfVQ0UnMDgSQZZDos7haJT8HkXXPXuIak1eP7KWu9kUpMQJFIbAnCE062zd200OAvWlErJ15q75pJB1EFRcMgZw49XVVyPU6W/yYmLpJQDK2ebT0JNMOh5vcBawvSEgRrdZ651I6YIPm7LgqqTSLofZ+y4g1QCP8p4Y1Rr5plR2UjBXXP7G5q4u8ImHPxmRME4E5jMcxvmBnEZsYCGuauf7xegeKK"
     },
     {
       "name": "TraceReloggerLib.dll",
@@ -1878,7 +2219,9 @@
       "archive_size": 12578,
       "archive_sha256": "32f537e9feb30033a7f54685ea068dd461a8334ba27fba3cd6992522f85810f6",
       "size": 23216,
-      "sha256": "6830c0f1d3f3c17719181e73dd5cfa8ccbb3f3c575329d2120576545103467b5"
+      "sha256": "6830c0f1d3f3c17719181e73dd5cfa8ccbb3f3c575329d2120576545103467b5",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "IcRPI9sJ43VKiLttE0eL7rdczl8hMk1ODnaJzQPmdO5uAWj2HtCdaq5E6vtLvQ7VM8ZLGz1Q7zsbDvBUkavPYIu2pOo6cGCrtiE1hMfRSLkvfvjUU7HemzNhU+C3desSqW7R6/+298ZtvTBAviPyKwqPLs+PvrCjkAMJyKnsEEGS4c5y9hJFGIVIMggRE0qs/rxgj81g8INu5Cehzb6zKXjZ1LxsvLEqves0/yhw22KhI7FFrkGb91lWbu+/adGfPO6YI8UEXLNs9G05JGOmUkDRuHqCv1h5bLAWjxTQ2bVbaDKjAQ/g75AzfWRgGrJ9rD8KDz9ktxooe7Y1WrZ4QHPQnnlpvwdWnI4I9hBn0OJUdYj4mszTOsvSpnE3xul5jb32/hmva2XvDf+GdSQq7gbwfWs0kzlV9rOyFzulpWcG6wZmLSMcS8u4Hc9Cn7coJyX6g4HlZ4q9JNn+Oop3oY8QcFZbkPflSYe0KfbbzuCuWPhhAlFmxeECKhaE8+t6"
     },
     {
       "name": "WSACrashHelper.dll",
@@ -1889,7 +2232,9 @@
       "archive_size": 58358,
       "archive_sha256": "fa175acc18aa6a403e013cfc289e8ff996c5cbf0c40da56d94209019ce3e9b14",
       "size": 233984,
-      "sha256": "418127525874335697d9d6b47b5b944cacaef5098b5569f9070de25080325b99"
+      "sha256": "418127525874335697d9d6b47b5b944cacaef5098b5569f9070de25080325b99",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "i+/gFwqKLcePr/635i6vrcvTKaXGzBWZxebq9SJ+D2Wez2eFwDr4gkQPTtLkT7jLsTmjhac+S8Nkx+7Kgo3gW+DJhyKvlyOTCYGwn2ECXoeKFq5yhTENUyxUgla6dH0mLazkY+7qrrwxIkR5H1tuXEbN2gFotio2P7KZ2RDJnTzQTXIUVyGqL/eK50vOgNfftPanyzzoXjr+svbOktDu/ngRTK4mSYxaiLJTVdDDNiIMhfjKcowkxGtC1NLJJzFcgIWfh9PLe6MuVl7RLlXuDXDBkwErltfWY4aIw/cElpfEZM6YEkilsQfxhHyldgwomjnzQjEKiGIzndPPwGvROALr8yyyiiPGUnN8I6D5bu2w5Q0m+MMEUGpD/EpQ/EQOTg0vs3Sh7bIdoeczhQA9TefkbTzI9dMhp5iFHZ7mo/IMopEc+6ydCCD1MQoLrQIkCO0bVjDn7w4ybH05XDNuO79Ha7YmQxc/hfMd8c18R2CsEdHwG+ZMWpMvXBCovSlf"
     },
     {
       "name": "WSACrashHelper.dll.config",
@@ -1900,7 +2245,9 @@
       "archive_size": 294,
       "archive_sha256": "a207fe278a892db544d56bfcfd8ec6f8944846ddc1d47b708731a7ba69e0fafe",
       "size": 187,
-      "sha256": "f82338e8e9c746b5d95cd2ccc7bf94dd5de2b9b8982fffddf2118e475de50e15"
+      "sha256": "f82338e8e9c746b5d95cd2ccc7bf94dd5de2b9b8982fffddf2118e475de50e15",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "a5vlTylJOcVASmmz8osIyomhLroYSS0KKjCApPhzDF6KnM4IPtMHcQflgGnHzhANnwMjRR4zuoJqLUqfy7OcKoC0kOdxJrYip8x+o/liMeSHeaxkSq+O9TNbmtrjaKOSgRK2hmReuw3H12vLqamV65dhdTHmKrG6cjHX0/HFlJdJYFLbc8vZiRO4r8J99gKPhiWeT6D2RWtvLJsiATCPtZnOmSBPL0E8xkYukfL8FQSmgokvGsemNqL2njkBCaJJKwP8SFLWeMbDGOxiTsyTtMWcOflR4vXai9BZH6kOnwnT+p2Edyek5cYvL+DVChUqWaNoT6S4K7ptaiCh0Di0Wg9r5BLL7V/a63DFGtWAAeuCTWuW1UYAmCyncsF17gKrdlvi8AaSRn3FWFsQiC0zqB7eDKh06VXZebe9NWFLpnO5H37CgzpZt5Letwg+Du0xoIZ/zWoHHA74LL7DffXQW+jbzBMUM6+txzjv/UHY214/6ebGQ/QvVi+FyV6cD1t1"
     },
     {
       "name": "WSACrashUploader.exe",
@@ -1911,7 +2258,9 @@
       "archive_size": 6068,
       "archive_sha256": "0621577a7f433e284dae7f860707dd0b6d8ba6daefe5d54404f5216d79e23cd8",
       "size": 13824,
-      "sha256": "f8c1fdcaa960ebea87a9a41e0a732fe7ac5f58c3a0a380e58c02bb514c90bcfe"
+      "sha256": "f8c1fdcaa960ebea87a9a41e0a732fe7ac5f58c3a0a380e58c02bb514c90bcfe",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "ugiSVNUAjRlkUMgQSyMTlAXyabVYFXeRt8/kRNFnLAU1/jou3fM0LcWmnnLUr52OYCafpwZ5jdRwfd/6/c4ZuXrAj/MbpX3NfOLg/973SY6M1TvHqh7/nYq++1umSdBQSiJ9nx7YpgKc8AiWONvcDO1oK9tFqNqVZmIsbMiBm9sTL4ABWHbPxUSL0vlrIU2YID8pK4DVWmXMG1Xe/4zIOE7wAoohBDrIHojleZjjeMJZPGZ6NnUtzBlWwSa9BdSYym3BEfbqejq9spKog7DkXQEbUYEfq/iZCQnWvLNBg3JbxLelo8rxfj/2LemD3C9oPaaLqnNM3pZvlHKEXSQ4PQkrOxxWMyyIugi/G73470xd3BdhbsOuy0wHbg6XCNuuml5rwHB8A+deS+h8ySUhI/DpMLt3b3fPDgg37lmtBDmyn0NqgqdqHyl/kwut/o5MEUFkoTxJWh/M3PFmeWPZ+SuYVYpD6WzufdUKSsRRF7IZ1TBlA05tyxuIYN+aBEpZ"
     },
     {
       "name": "WSACrashUploader.exe.config",
@@ -1922,7 +2271,9 @@
       "archive_size": 550,
       "archive_sha256": "ab5c15e9a34a9e48afc87df50f9ba6ab948c0e05f8c705c1f758364d10a59fac",
       "size": 1222,
-      "sha256": "cfbeaa9d8d7c55d7263692c07c7161e7dc3531e57902cc7b64b50f40694b58b9"
+      "sha256": "cfbeaa9d8d7c55d7263692c07c7161e7dc3531e57902cc7b64b50f40694b58b9",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "iCq+Wx72ZTxvklJ8y2joLxk5drRBoXxRV+amETsjQ6Spv86wLL0xD3R28Jpi58zMznTpz4KEbbctkkGDXkmH2PlLCvbXIIrDFoHZk10LqcdIem/F5mgO6Vz/F//KfTSEbOT1qsNudmgYP4INZ7b1bw4KqUb+nGnKvAIfRhgq8DwHLffFordSRmuat1PXvmzLsxRS1iTKA+uWDvaXRpgdnO7oMQKxColTjVf0pbC3D5I4Gx4cBb4UMQRuqUozcvjQhtM3DQeAWENUGVWOlDzTd6lbi46fII5lyVgrHwOya4kCPa8IleY9W0zMLZrwV3Nv3+Nu3latbC5w9LdHQicnB2Nmox+mNHWEHh9dvPK0zjnGjjoUz0R36hMUJrr+8WE+1QKUzErn6VGNxT6cG2nthqA4w5JyG7Rkw1cufm7ixpw1AYbZ9OHn4omrRJzJsjuERMhQQwAzk541hWNwKZH1HzRH+t3h2iVIDwazTFRZuW+b3BG/DORlQuWIrDKUkaON"
     },
     {
       "name": "KernelTraceControl.dll",
@@ -1933,7 +2284,9 @@
       "archive_size": 92708,
       "archive_sha256": "1f284b59e0d28f06feb5988c9b06af3737f38ea1265aee4fa3ce2169067924be",
       "size": 266696,
-      "sha256": "98de2f1de4fb1711688c04e2cb0187bf8c47e627771e8f51329671f296bfc688"
+      "sha256": "98de2f1de4fb1711688c04e2cb0187bf8c47e627771e8f51329671f296bfc688",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "n7HqOySF/iP2XQEL2dlfMBBzNhRKoqxJcQFrFvMG7aqXqL5kBPlipUS1ipw7WlfkRCK48puuA1LeUnoaRu4oNjL0JX8DKjfDZZ7Mc5aGlIMbNZ1cs3NrXtS7mb9OOHXqqgG9ut3HBNtUk7yHQus9Sc08qetwnin25j4jnAjhyUIV2/SLxuM1nwJF2dP92uRIAwLxRF7ryAoNj2NppSunAeHQYtouhQz8/918Tt/2SJbzniAUZdz9iDL8GheuZinRCfF/xd88CkXGLOXqrIvDYnCFxdVIaPr0UGJR8a2O5AkQj3PQ5xdyPaYn1pJkpYX/7HpC0I439w4gPPETKFeq8/GwQLoGvkY25vjQwDlpwTwoZYp/AzDz/MHxDrAcucm6fZ9SO+42qbBWdUiOuhdy42rNempCQWRbTG/oL1Iu/l5fmM/8lejXSy95cQ87Ys4wmtSi9raByfAuhI+PnMlOUIyidf6MAgD5CwgvbaqQpIywbq0WK4yaBbRIRcTGg2Ur"
     },
     {
       "name": "msdia140.dll",
@@ -1944,7 +2297,9 @@
       "archive_size": 584489,
       "archive_sha256": "ed3157b63e746435a52709c66d5dfd5d8b84d3a790f6ffcb80c065181d3a77bc",
       "size": 1745296,
-      "sha256": "4ce86cf7f9f142ce94f11b8cb7d795b7b9eeaa64a24df0fa8c9a5fc3a8f26570"
+      "sha256": "4ce86cf7f9f142ce94f11b8cb7d795b7b9eeaa64a24df0fa8c9a5fc3a8f26570",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "q8skmrUOImkOt2Tlqz+Hwsr4tEu1z6FGvvq01sO1485cYF5ow0aiSOc3CdBBGKjM+dLka2VHdLqUhY/Xy33FU/hnN5bXtT2x7wN0XzI4bkRhr2m/P/SuE47SFoB6in3ifdnMuykWdWZxgmNT1ZawbLCSHVD6UNBW2+WZlTqUgTbpThOARo/urEqsAYwIryuIqheFVgLqvi2k6VDT1Q0O7+42+XUakObEmb83pGy0CdHRLbhhnoSqxuAhmQvzBx6S84YrSbbRb9bcmR3K4yKEKinhmZ44ZpXbf6CjjkqtkSuoXbcZsh89FDqKM6BCcsAS6iETx97BU8EqaUGPW/d33CKDEVZzLJimooMR11UADyusotgxfZXVi24do73Yo/pyTyI+GtzUpU3lSEOzT54AQ/Vi/to567VfY5uPAhUw8XghJmto2kQE5V6grrM86SEB3Sr1vyg4R2rq1HxbINCFZyGckrp5EwEk1T7IZ0zYHWGYJW0ULo65c4B+2yuNLkPk"
     },
     {
       "name": "msvcp140.dll",
@@ -1955,7 +2310,9 @@
       "archive_size": 128487,
       "archive_sha256": "40efe9184e54c6ad650c59d49accd150c6d29a012c8ac38e2a7ddc652bfdd967",
       "size": 567672,
-      "sha256": "92b315040c9cdb42492c8bf19339f95b758dabba6e492263cc00231a4c161f29"
+      "sha256": "92b315040c9cdb42492c8bf19339f95b758dabba6e492263cc00231a4c161f29",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "MYuc4xxVSjLC1EeQ1ZTCIPxxSgCe81j0G7jJa7DI1uOQLNBK+AOXJEhgDZHxrTbgN1sgXRzWuF8jVzvsMMVMumP8RaAntx9+Zx9gF3zAQUanaKZ0aEqRjaPrg//wp7q/HIbRufy8LjnXUE3Co76IZ1P8CUGPC2b7hVS8j5lmfgh9eXUXZY74NLzGbSNAg2TdxzJOvvLQNaL3jkzkdvMU9ZOtBpuzvEObPEvhzEppzZnVidudGepDT93WmSVOe22Cw4x/xtWe4bYdQ3qjg3bREmihA9RqkWSbm5mjlk0kc68IYfmXSBxyxbcVZn+pz9n/Zi1RBzxSovdyflhMsa3IzMSeXFLZdeufBdSMRgVwj0YKXLSWpEcQySN0pTePGY1gQFe871D9bjjVLJP/BkG6983WHtB+TOBfsLlfJx7opkPxiZxny0QPWNOBht1wAkR7nL64xnzIGS/h1/By00YNLShKJCa8Th8k04oGhEhZWtLZMrincoHoWkWWqilgwbmM"
     },
     {
       "name": "vcruntime140.dll",
@@ -1966,7 +2323,9 @@
       "archive_size": 43331,
       "archive_sha256": "ef0c0a9168e8efe738a392fddebe4ed64bb6529fda8cb233c6ecacce39e429fe",
       "size": 97168,
-      "sha256": "69ae8da07c71d09728260897375c7f0ddd317499969f32a4a2971967aa1dc9de"
+      "sha256": "69ae8da07c71d09728260897375c7f0ddd317499969f32a4a2971967aa1dc9de",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "WKgNCujstH24TA0X94I+jfGXvHddoteIRvap6xFrvb7arXeMoCFWd8rTqA0ZkKsFT2vezxt7X0rdovpmGHbrTnEZJDMevmH/9bD/W63I0v/MgccJkliWv2RKg79ilZKFgQmIk9ZK5FySsmkna1IocseCcsUtUy+i/eGtM1GJ6zEX5ZMKv+YKJRBlnyTfe9ZkCeGksNhoA/tkDh9huf/HYvZmNs4PKNoRzEG8KGX3tpRK/ovJeLj360TFaMKEg195Vzs1L50vLHOCyOLxKbsf26/EdIBznNUObgm9Cx+jfT0WpvWk+Jre6f01eP4LmbhvywwwvggbcaAzgLjcCEdw4Svs986HOT7OkNBY/dItgH0a+BfkhNPqWbQaQx6zkm+xsLIFzPWmBYDWD5QEvxk+bvMpV3SKnXk0mP058ClV6Vlu76STvRxaB/0qyrN7gHxlPtyROArtyBD6smtFPmHo9q9ywie/GCOuCyUVpnUQJafc8jBSib+hf+fhQ9MNqhOJ"
     },
     {
       "name": "vcruntime140_1.dll",
@@ -1977,7 +2336,9 @@
       "archive_size": 17936,
       "archive_sha256": "fb62f31e1d9ff23c99d8ca8142e05dd3855ae8176ec9072379842e293ba489dc",
       "size": 37256,
-      "sha256": "67a4a07ee9fa855c7a505d78569f403430d9dc4a06f04ad8dcf55afba4224009"
+      "sha256": "67a4a07ee9fa855c7a505d78569f403430d9dc4a06f04ad8dcf55afba4224009",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "ej0hufFB0UsgBAPo54s7aoOKQzE5LFgJDvJXU3bvNYMcMfsRU11ybrXmkO9ZYmpJhantcBSzAHeqQZuiXxeQzVq630bhDxajCfzgbZ5Z3JTPbKOA0Bnd3E9/5mP8bQ98UMKPLlKj6yErh6j5+p1y9EwLNyX5w/q+d7IKovMn5o6/xXPvHUnJAppvrQhnn2brgTC0zjFN6sYxVgSq0gzTnPWMXZjG5X2mTIlaKK7rD6KOO92LyDvuoqjkB1h4TN+xnCPIR8G5QELpIOT0U/Zn3rWXbhm2Srcv48cM3pXt2oDi44ehZY2azQMOPQgscb+LcMZKaf7zfSDHEV2t1jEo8BMKDoz5atc0WXQC3oivSlODfl+5k3h0oOtQrzb1Fc7UEpOGxtltWKWdtiOLb/cy2xPDRo3iZoWQH8DIqVzG8bqFqAac4Y1hjjHKANScecjiyOjFCBgS6xSR3qprtPQwtlk4CE4cMcvPLSWOzszvmXYLGSsmcY46YAMoCz36Vwlv"
     },
     {
       "name": "KernelTraceControl.dll",
@@ -1988,7 +2349,9 @@
       "archive_size": 81624,
       "archive_sha256": "802d48150dff0d71fd65b7e35b7ef91e52f0cd7b6727bd0cb4cf318ea75cccc0",
       "size": 258504,
-      "sha256": "45b6d97a6c64229976b71a0fe709617190267fd02147a5c7e1e4fb9b17fa2956"
+      "sha256": "45b6d97a6c64229976b71a0fe709617190267fd02147a5c7e1e4fb9b17fa2956",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "MLOhcg0IHMW5wwijbFV3FtqZgDd8A4BsHlFELiXMb8wwF0ZEZ6j1UPtewnWyLAZ34tzz1DUnzfSFuxNhV1zxLJqX603m1RHxYdducosyRJ3iGPJqC5bvRzXoFZmlS0l7BQTEzKQKRn/8QufhYI6WxrqosMoRB2e/EDH6c2CZbzgbXO4n0VkXLaz/SQt9cEZRPvRSinxG8yKRq56dCoUEBGnJvlAxycgft9S1txHQx1tRFCBea0DFPdmxIR5tnw06MAEvgs94LkdY4sUNufJ/7NBfWGLZHIhGcKqU2A64Tw1D2WeudONY9Z2Q60AIfok5uqnMlNvJ6dTY1UmFD58lHYFOWcdHFq1TqWEqUZvO7Voo6SgtLXJ6gVkLusFlt6mzI9r4MIp3ZuQ9Ms3yfa3ac9vJOLAJGTjkGqUsl4l3JrzBjHc4MHSPZINl3KRrFIAaEXN20Zo78iZToqHUBAOvHLQzZDFmMIrPo1jGT0/CKrsqyL2ak5L0UHRiQrjBSQmV"
     },
     {
       "name": "msdia140.dll",
@@ -1999,7 +2362,9 @@
       "archive_size": 719228,
       "archive_sha256": "121ace3b4394880544acfbb1150c4b36336d7f792a02053ae0c7722290e7ba1b",
       "size": 3414288,
-      "sha256": "7470f52ecdab3317897383092227b92a86c4d542691b61fe575a0ff658794ebe"
+      "sha256": "7470f52ecdab3317897383092227b92a86c4d542691b61fe575a0ff658794ebe",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "BmL+awAry4OIhRz/XHtdRI1+ff8xovpb5jzbguEfWZxfBRsB6irMJZtJVIrsvk7InGOOuCcAzfzkWSs/CcVQbJvUXpIz75hpAGg4veV/VXjKvLXRZdzhDVXAmSua6E5NmzSOwGf2spiyn8m+EBth4pF0VWjJWCO0qBTZt51ex5+x76cey4mhHWbHnTnM8JvuGK+KfwhS/tqMKD5W/NcCOCdatL66H2BJX6cMLLXsThstELVXaqna2BQihBaSofU2Otgfl92HelPZHNis8AXzOYeAn4OL8pjBq4mKE1YW7Hm49Z2f3KcqUL0JontAV0htZFKNUh11GUb1wfUuYIEAhCViv8K8iYKAxfsTnVlL8AYRZCx75ddmFaNrcV+kRkWj/UXNKhnQkA1Al7FcmfvIbi5rLRCWAW1i9FHuRxPWLhIs3zFiXpZLRGXSox8dCuwXGcTIRKuYaKJqJqp5Z/deIVBUR36l0pzGZFWOGGwWXlZ0/8aVKbK6jCRY6lYFytrN"
     },
     {
       "name": "msvcp140.dll",
@@ -2010,7 +2375,9 @@
       "archive_size": 190660,
       "archive_sha256": "080e057b606117e2acd4c517fef7eedb2ed8bb2e389dd4d42ffc2b1aad66fddb",
       "size": 1396616,
-      "sha256": "2f1439e53d0f562c3afcfbc52552a525284aab0267b7057258d4134bfa4f7f4e"
+      "sha256": "2f1439e53d0f562c3afcfbc52552a525284aab0267b7057258d4134bfa4f7f4e",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "YEnqbdQJIWz7FhgplfjVZuragBVh+u4F9n3/jd5KmeD+pR/AEnZjtD6rH5fMFHEDixWi/pv7CSmfD58kjhdxgxpYl9wRkd1MYwmOmVvRCHcdUcCafv1q+3J5wims+5817rtMmc+4EJnDMuyF613rAaoTuttIkJGHLsOG4Jm0XYV3EkdQjdd/B2f399YaFqg+uTdtz8TgfIgkrljX7af4haBZw0Y9WhA7eHFB/2+sNWTl1Lsbn8RdLvS4tNJAf2ymZrj8nhRhxh/oFciLX7jmHPVmIOTFr78ofyTfcGA018/uxEPhXMCHWIfB4tHzhd+AGpZc55l9BIUWsrNjI3eNy8ZUiY4PEChSIssFzC41XoUUK0S6OTMThcYeIdfeUK5BY13jxTwz0U5X2xcjM7Qh4BD4mF/7cWEqUCERJMbLAfQze34H76/f2e2nqTj/edmzcyKusRsqZMq+vkUOJ7Px4kVrWwiYc6JD2zuHosuQjppQbxvx9XbZyNewnMa8SUg9"
     },
     {
       "name": "vcruntime140.dll",
@@ -2021,7 +2388,9 @@
       "archive_size": 51805,
       "archive_sha256": "dc2fa9fc5ea50d7a474838922e53146f071b9394fb908f68944912e608e22de9",
       "size": 198024,
-      "sha256": "69fad276f63ef85a3eb93564f368a0fac833d3773654f35f6c736d2ce6fa8514"
+      "sha256": "69fad276f63ef85a3eb93564f368a0fac833d3773654f35f6c736d2ce6fa8514",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "UyagZuYOib2E45vNAru8s27zZGYwnwNPPLEott6w/9sVRUDInYsoyVschWU9+mYWvFADnDyd+zZKUF/Kt4dwb0Q9sPvzGDIjJJ+9tMeluc9fkb+V54B5j5YXNiwAyBrcTteDln7lFyMVn9CxJB/lBfrbkgQrDrcXVF7cLAMzSQzo3CaYIwxseI2t5bzjgNLoR1GsjY++R+tPgICsYZNTyfUv2jpSViWl8A1KcwloVehnK7QE/t2A5NH1+rRsdBI/gk7sl3umSUdO1/LeYWrq31BnpMuWasuRjKNna9HLDAkMvsOXGfdgnLh7oPO2CQHaCNFbEwtlRjkV//ARhisY/CkYmVg6A0kBCGws3BVU0zWHb4d+dioZESWtLriGhGLlkxBfx9h9s37qcea7asm/3x1kiDgNh3rccI8mV8kLHVqN4Lfw3jGoZBkXHUDADQpgYhz0Op8gy4aNxn5GDwkaFxytYWRsDmeOgCPn22ANw50+TbEofa4cCcFu60D6PEWd"
     },
     {
       "name": "vcruntime140_1.dll",
@@ -2032,7 +2401,9 @@
       "archive_size": 18586,
       "archive_sha256": "d5e3b22c979aba16e3eb2850d6781788017930aaaa2cc7ed2e80b95c6f9a9480",
       "size": 56200,
-      "sha256": "e93e7d270a5f3d017bf845e3ef845d032c500da87cb215e39bf800fda407f0d3"
+      "sha256": "e93e7d270a5f3d017bf845e3ef845d032c500da87cb215e39bf800fda407f0d3",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "OghIGeLLyLwUQ2QiBgqoqoO0tuVbChBfk5kiVOiG7yP2YDuRkVqhy8TbzaEzmlN8w/FB9OUnxAZdLU1dIdhGlsmGDlNrmKhkCbCvL6jwdDBpdtxe5ud8JLI1XIXdT1XzpsSBAbumaTNHVJrT9GjoVhbnwS4U+FAx+1izDKo6Yu/APWUVjfHNDRff07qiRa1oo7e51QcKn+HmRG4G+F7f2/zvDOls7R3vfoHfNhTHZhFvt4S6h41wTLoiEs7HP1Ce9S+VJrgO8/0e3LWmKIrUFWaQPZA+ss1mzOabXzo6V5xmk62wKENtmNFetky4G9dSSGBTaZ3YvNrbTOzJPEUNZS/N6MFJ4Ai8rFqPRNIYF34OKyWp+PN1UPmZQ+hBVrX/Qsm/ob7005bLrqh87l2psTlqxiN2P0cJ89lYVzz4FgFB9GOmCEqgRpOctNpxe+rv7TFt1r3JxcJWG9HH/BViM+sh2ZeS7eV7Vrq8369FmBEHMgIm/bkyHfGNyWT6A2Hl"
     },
     {
       "name": "KernelTraceControl.dll",
@@ -2043,7 +2414,9 @@
       "archive_size": 76612,
       "archive_sha256": "e983af9ee8595c14b06381e5252e65796e579ad19f22861a5f2193688c2e2e66",
       "size": 185800,
-      "sha256": "7a4b8319f36304a7686576ea130a351818f73fabf90c511e243b957fdfa8cbb0"
+      "sha256": "7a4b8319f36304a7686576ea130a351818f73fabf90c511e243b957fdfa8cbb0",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "okg5xJEPiPgfYpNk65k43FzRcfv05IouRnYyPlLoiwSlGrYedENrV9wwDlTkHcPFiCJZ2HwVGOdn9ZPnhMabStcw8vqknYaQ276OjNeEBbRx36Uu316PFzwlFnuDJNNFEy6AJtVNyObqJzGMaFVAHOvKvFhXScH3Ekj5ooFeYobuwXDWujiKjBuWD6C0kA5oP7jUexb2n9eKRAFGMPnV/orrCVrXH2c69Z/8OSf6NUVGFuGdN26SaMdefApLb1yKZf39jZO6micCkVWvm/H7hHtZzqLhk94DP69X3gpe1/N49Kv4LnR4/A86b8hG8JJxTG1P5cNBSu0DzPILBo+5HBBS3aqH1IoDDfKvBhk7St9JKhhjvEM4PY8NknO6goU+scEy7ZaPV7tYlGxrK+INgM/KflBgvGmmWUiU839SIDRp5hl3ZsA+hIqEX7H2o6lInwJ8jZryfWSAeAlwYcZskftxtWCmLWPDWmmSBzOl15xSMpbd3d1xeqFdG31tUhlV"
     },
     {
       "name": "KernelTraceControl.Win61.dll",
@@ -2054,7 +2427,9 @@
       "archive_size": 67835,
       "archive_sha256": "ac7a701e00a3af1a4f4baf1d0e714bdd38f00e140c6c0e5678159e698ae529c7",
       "size": 159952,
-      "sha256": "b7a83f51eae2824e9259ffe567f0fb42177d7b02674be760eb88df270459d8bf"
+      "sha256": "b7a83f51eae2824e9259ffe567f0fb42177d7b02674be760eb88df270459d8bf",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "REzIS8VOHjDp7778XYIXk9AbfWBbkibrUwPztRgA6teslqUFggE+1B3Drpspen7Cxpsiw+AgvQhfVyzRJuSFgrJ560S87/nxHVknO7ltWwwbVasmRbLtojM4cEMz2NFJhpsjT1T8HTD7qIa25LtEvJgSD6jIYTvOetwiwdhWDxPZlaUwTgFeE04YPmc6b6nkFmlpRQwVLZfINT78L/+vwZlFcU2iPTHZ7/0Djmh4HpIWQrDlM2TfhSSiaaiOQ09eFD0lmQlif6JGmjRdkp/ZCN1TZwMI/xE807gi7x3TcyQ/HC2OyetIDAwEhu+E5KlqC2ABKGVENvFOnqfMvFzyjXJJEHPdzwzfHZMDzLIWOnlcSCHPmnd08Wdc4sg9Yr+vGUR/RI2NL75XRFPuvtiLqr3b8MsZ0jRxq5bGjCKWpVkNsPlML6RahvthDt0N0D6idsV8mlUbFk4yt757usl0zPZ21EJN7h7NRdDt/GpH5+PieSgrm1A+VbX0DHbOfAGt"
     },
     {
       "name": "msdia140.dll",
@@ -2065,7 +2440,9 @@
       "archive_size": 489732,
       "archive_sha256": "1422524ac00d2da0f0446e8bb37339e59d4ae7241842a44c0d7ae84354f565c3",
       "size": 1455496,
-      "sha256": "d3d26d22ba1a93ecd32d5feba5a9119c8c07a342d34f9d1488493fc0c71b2214"
+      "sha256": "d3d26d22ba1a93ecd32d5feba5a9119c8c07a342d34f9d1488493fc0c71b2214",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "CpDDgY5t95GjgoVwV0VeV4mJe0bHL55zrIXUGar7dhl9OaSIERge4bSdohdjjC/z9xGkWsnejxtlul94lE0vgpZPpZgwOqomGjjjfwggZRFEPxobL4QtGnOaA7IW9LN1HP3SsmRDPCq0AR6toMp0zjLF4trR1GG1IEQq5MVoohrVw5vS6et4Ueu/ApoR96n/+go9dnNxN9dpOhNqg5/UgbR5qnh823g/6CF/vaJJm0OqMysj59dSsjOEU1BgbBe3Ql/QDLqSmTD1A5S7+UwgFoTTCDE96SU6PugxUcXAmPszBOLUPTZl5foRfrD0sEgb5b4iH7/23Ylr63LaBI2MiCXv8dPB+q/u0cXCGR/uTacOkC6hHIfn1k8KpCrvJJ3IqFrIiNOJ+hN7NIOEL7Qb4QuDstg3UEcF1R7Oa/Q3lmUt+Mgr9F3lTU/HZWah7DSCl9B/LewsOSQ6aa98lQgrp+718kJ89qXdGDKR368sVE4+pIDccG6GbiPBtaxdP5Fp"
     },
     {
       "name": "msvcp140.dll",
@@ -2076,7 +2453,9 @@
       "archive_size": 102529,
       "archive_sha256": "29922f14726b03bbd17f762579d51c41638d513c3753d1c11e74217b48c9cd8b",
       "size": 435600,
-      "sha256": "e4c71980dbb4a1e1a86816687afdaea043b639b531135fc4516fb2429fe623fc"
+      "sha256": "e4c71980dbb4a1e1a86816687afdaea043b639b531135fc4516fb2429fe623fc",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "sGamChISKtvYVAz59bokKphCYZq3GoLVC9udgYVoLJAH8O04JmxCVUoLsvFk8pTibRPdOmKit/PpJ3gIlkY6wSRsWZ84eF0xHeXPFgRl5W4F44JJU2xRBrihdCTj/iAfnK4WQeesmgsGSgRc2vKlXYd5K65IVGgfcQotNRjS1BTOzxiL0x1F7exbUkB4o9x0W9UODTvE5Wx3oHCGNA8Y6ar1Z9bkQEJoq3SlsA2tLXmXQGvYS4/i25wUfpN1BzY0ivJuKgPkeR50dTGylRBlaAgQRWc8vmdLynpX9fn31lU62c1ojlfYv1orDynj81VvMg//1q/gXlYsypC10KlAOJiTJKhYCrZb6mtYxVI0q49hMLQG0V0MSbRv/bSGiMhBA3tnSaWwWXVQC9GYdrV7nJIxrkEHSTmkOOGKmLg6osAJHRyKshm0+12dgJSOEkTTf1YtKh8L82KVxQLB7nFAJXx1MKormA9a1LPAV5yVYo1Kk7Q6fLw/a1E/84wj8Nox"
     },
     {
       "name": "vcruntime140.dll",
@@ -2087,7 +2466,9 @@
       "archive_size": 36965,
       "archive_sha256": "905ba12cdfc0238adef777d8ab50f61b44f54442e220aba25fc71817b8b3ea01",
       "size": 78224,
-      "sha256": "93b114b1790d4a9831ae635e6df995edf5ea1864619fd58a59e5075d0eab2b9f"
+      "sha256": "93b114b1790d4a9831ae635e6df995edf5ea1864619fd58a59e5075d0eab2b9f",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "vAebwBO626TCYS/tHd+AZ3BKQVe05V74IJGqgcMRnXFFwhWKI14fPHgjrdouPY8kqcHQNmZG/kIiesHrpHAS7hpdasAP792TKtw+yN/eMMa7T0V5JLL/VHo6/BjJM/j3+hmXLrQBFbH92NGa+8Fke8ltifw08sWkkU5GKs/7BkiGag6wnAe/K4q3k4cJWCCt2vD37dzperfLEyp9fjZ3bLAtM+UL/AvZdlCwcs5FJObGBcxAFkulyKiAws/CvFqlZ6D3GYREw1E1+gyeX0a6x9g2aTwGGmcy+jDZUetlgbQRk2+iVVfP7KiHfgwdVSrZxoyUtOfyF9XnPIIBbkWzkyDa5Ls8IsNbc/AKTvfqBKdGEY2q4z3hDABEdaXgn6r7VwS6+zckL9aLmxaDVun33BoWU8xm33yIJFByYzwW0q5hYHwUQ/zYCxmZc1gkS4yll4w+ztLmQ/r4+bXWYptAZv/rdXnsjKo7ylhz/T7JHUe14qpnk4flmM2XVuuKeOFi"
     },
     {
       "name": "WsaProxy.dll",
@@ -2098,7 +2479,9 @@
       "archive_size": 8412,
       "archive_sha256": "467100b44fab02d226507f19f1c12e262e564a8ebd276098eb7156a0d46abf0e",
       "size": 26112,
-      "sha256": "7729bb0238c6467dee571370d8c53a15d38819c07d2b11cac9ef54ad3f6a7b3a"
+      "sha256": "7729bb0238c6467dee571370d8c53a15d38819c07d2b11cac9ef54ad3f6a7b3a",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "h6ZYMuHvNrsYtBKP///gWVmWQgFpE0nQdqdSeymBI0rkJJp0bYL5TbPmW2cvapv0/QmPWQf9o3e9ablxFd90uWDF2d802n7ciX+jS/tSB6dV0QFj9SmSoBJWvyqqG70l9QaqIbivwtXQmnlQPbX01q3IpYHtCnC3ytt1cIv5mcyNG/OpUGh3zfN/X81s72ZVktJ9NrxdMGCPTfA31MQMEj08OnvxQTPjxN7mI+s+VzK0IH89Wt2cTvB4NlMlPB5RN+8PjtM72PnvM6S4noMFpAblFhClJ7AxpZ1fdWW6RnJ3gqkegYeUawlxgs98qkOLPr6w0LhGh/M7UIBqen0mM6vqhL1xVx+UkjfP2XE625GHm6vnZ6p/peJK7Bqdo09c/03NNw6eYHQkPeorFCWO5Y7TloDWJaNFRt8GJXXc3k8Liix8NMtM0hq0t3ty8xh0i/woJrQa2PGuzhi3LNmak0RgVrgqpiAhaWomGJJibDa9p4f85A7nCwTfLhoy9owG"
     },
     {
       "name": "WsaService.exe",
@@ -2109,7 +2492,9 @@
       "archive_size": 292069,
       "archive_sha256": "2b93bd0d01f62043ddd69c23e6fd2c30eb3b9eea1eb2211543fcfa63aa72a0b7",
       "size": 583680,
-      "sha256": "fc9cefee4e03e7f24af2cef954010429533aa642798a0274a094963d83dc78ea"
+      "sha256": "fc9cefee4e03e7f24af2cef954010429533aa642798a0274a094963d83dc78ea",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "jPTWPadhVXGvjgqASXcGPxrMWAwonQ7UaKRWJ7aN6ytAuzJkPdMaupua6jkukqfvBdOMgbpSpRxdFq0EjXIMf7ylscCibxvORLv5nfFrF0Dej2jG2QqdknIg9MAQw0YqL49o/UqFkXyv2sWlbN3V9oGXpkFhscxytw5FumJhEc0QOyEAA5vsjvzuksbn6IoeeD1sWx1ak+101Z3oYQB/xAGyrEuPLJJQArycf3HVjvdDLz12LFwTsNU96LCyCGJuEMidwwD+O9Id37l37Khn5eZ8S6h6e0I+kczQd6ykJEMxS9KfVjMuhJx+rl8GqalIIzp2KLpKjr41ZT2hz/igle6AaHvADwzjRF0sitlEBHAwGeO1dLZczIMNoY4woiHoM6cTBsIP2oYyEuMk9RwRzsp/1//3On8gP7MPVlreu+0WvU3OL1m+pUMk4TlCZoj1wUv19MoWt5N/2B+LsT/JBkhbcweo18o/6nWro9EHaBVZK06WBMdeRrPRGxkpRbNv"
     },
     {
       "name": "WsaSettingsBroker.exe",
@@ -2120,7 +2505,9 @@
       "archive_size": 67202,
       "archive_sha256": "f71b30fdda327ef49c36ad8f654c7b0effb2db0629e95f2f2ef954d965a08693",
       "size": 189440,
-      "sha256": "3c0c3502a182c7710f93f20501bfc7e465c079e0cd802c8bf674128a66a00d66"
+      "sha256": "3c0c3502a182c7710f93f20501bfc7e465c079e0cd802c8bf674128a66a00d66",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "oPQs93SeqQklrcGj79/fCZe37FiNHJ47DkN6UZIU5r2qjS+fSgdXLumuGcShgzWkLurn3IFtyZrseQ6MgG901eEJ/akRrjEKsm9zDVoNIWBi7KdoUvTaro06w8avm1ABW7mkeKO/U1EbxV+K3ph26YMH214+Uwou5v56y0kpoksWUSpUyNKobitdPKyis3gMq5rYE8x4txESy2jdcLwU3WZjQnak1AFg2PEK3JrfwsrwcM3R8GbfZlctXX3CuhZNKvLWHxODYwoZ/PEB+ihXHVBgpjytMWxNAYaSC7UEgiR5XIz2OAVNo381R0KDG6+mygeBovZWFalcMwc1YeuI7Z33Xh0jrA4vMfMiAydwVxglNs7+Imk7yPRmyKvlqmkR5ERDInMNawFvAqn2M6Kh9fEhh8ZDsgXlcyN5qIU1ZaU71GFxX9ONnlFwTBN2oJIOhvIEaoHvXRP9Gg52IGDqP0jX1+JyZPQnP4Rcax4ofDgmYmn+WS4wBnSMJF3FPkHr"
     }
   ]
 }
