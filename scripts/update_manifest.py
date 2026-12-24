@@ -412,7 +412,7 @@ class RsaSigner:
         if not self._openssl:
             raise RuntimeError("openssl executable not found")
         pfx_b64 = (os.environ.get("SIGNING_PFX_BASE64") or "").strip()
-        pfx_password = os.environ.get("SIGNING_PFX_PASSWORD") or ""
+        pfx_password = (os.environ.get("SIGNING_PFX_PASSWORD") or "").strip()
         key_pem = os.environ.get("SIGNING_KEY_PEM") or ""
         if pfx_b64:
             try:
