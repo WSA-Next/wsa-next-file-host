@@ -183,9 +183,13 @@ Illustrative field layout (exact values are in [`manifest.json`](manifest.json))
 
 ```json
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "name": "WSA Next File Host",
-  "version": "1.2",
+  "signing": {
+    "scheme": "wsa-next-file-v2",
+    "algorithm": "RSA-SHA256",
+    "certificate_sha256": "ada8ed0e09111719af946a8544352a015a3884fab83a169050007f7b17e0ec01"
+  },
   "channel": "stable",
   "release_name": "Stable Release with Google Support",
   "android_version": "17",
@@ -209,11 +213,14 @@ Illustrative field layout (exact values are in [`manifest.json`](manifest.json))
       "name": "product.vhdx",
       "path": "product.vhdx",
       "url": "https://media.githubusercontent.com/media/WSA-Next/wsa-next-file-host/main/product.vhdx",
+      "modified_at": 1798056898,
       "compression": "7z",
       "archive_size": 621530717,
       "archive_sha256": "<64 lowercase hex>",
       "size": 2071986176,
-      "sha256": "<64 lowercase hex>"
+      "sha256": "<64 lowercase hex>",
+      "signature_algorithm": "RSA-SHA256",
+      "signature": "<base64 RSA-SHA256 signature>"
     }
   ]
 }
@@ -226,12 +233,17 @@ Illustrative field layout (exact values are in [`manifest.json`](manifest.json))
 | `name` | Original file name. |
 | `path` | Path relative to the repository root, destination root, and WSA root. No version folder prefix is included. |
 | `url` | Full HTTPS download URL used by WSA Next. |
+| `modified_at` | Unix timestamp (seconds) of the signed payload archive modification date. WSA Next compares this with the installed metadata timestamp to decide whether a file update is available. |
 | `compression` | Compression format of the stored bytes. Currently `"7z"` for every file. |
 | `archive_size` | Size in bytes of the stored/downloaded 7z archive. |
 | `archive_sha256` | SHA-256 digest of the stored/downloaded 7z archive. Verify before extracting. |
 | `size` | Size in bytes of the original file after extraction. |
 | `sha256` | SHA-256 digest of the original file after extraction. Verify after extracting. |
+| `signature_algorithm` | Signature algorithm for the entry. Currently `"RSA-SHA256"`. |
+| `signature` | Base64 RSA-SHA256 signature over the canonical entry fields using the WSA Next code-signing certificate. |
 | `destination_path` | Top-level field. Destination folder for all extracted payload files, relative to the folder containing `wsanext.exe`. `/` writes beside the exe, `/runtime/wsa/` creates `runtime/wsa/`, and `/engine/` creates `engine/`. |
+
+Top-level `signing` identifies the signing scheme, algorithm, and SHA-256 fingerprint of the embedded public certificate (`WSA-Next-CodeSign.cer`). No private key or per-file `.meta.json` sidecar is stored in this repository. The canonical signature payload is the newline-separated sequence `scheme`, `destination_path`, `path`, `modified_at`, `compression`, `archive_size`, `archive_sha256`, `size`, and `sha256`; modifying any signed field (including the modification date) without re-signing invalidates the entry.
 
 Top-level `total_bytes` is the total size of all original files after extraction. Top-level `stored_bytes` is the total size of the compressed archives stored in the repository. Top-level `destination_path` controls the local output folder without changing any repository `path` or download `url`.
 

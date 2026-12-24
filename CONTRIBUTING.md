@@ -105,9 +105,13 @@ Manifest:  path = WSACrashUploader/x86/msvcp140.dll, compression = 7z
 
 ```json
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "name": "WSA Next File Host",
-  "version": "1.2",
+  "signing": {
+    "scheme": "wsa-next-file-v2",
+    "algorithm": "RSA-SHA256",
+    "certificate_sha256": "ada8ed0e09111719af946a8544352a015a3884fab83a169050007f7b17e0ec01"
+  },
   "channel": "stable",
   "release_name": "Stable Release with Google Support",
   "android_version": "17",
@@ -139,11 +143,29 @@ Each `files` item contains:
 - `name` - original file name
 - `path` - relative path from repository root (also the destination path inside WSA)
 - `url` - full HTTPS URL (raw for normal Git blobs, media URL for Git LFS files)
+- `modified_at` - Unix timestamp (seconds) from the signed payload archive's modification date
 - `compression` - `"7z"`
 - `archive_size` - stored/downloaded 7z archive size in bytes
 - `archive_sha256` - lowercase SHA-256 of the stored/downloaded 7z archive
 - `size` - original file size after extraction in bytes
 - `sha256` - lowercase SHA-256 of the original file after extraction
+- `signature_algorithm` - `"RSA-SHA256"`
+- `signature` - base64 RSA-SHA256 signature over the canonical entry fields
+
+### Signing Updated Payloads Locally
+
+The private code-signing key stays in the maintainer's Windows certificate store. It is never committed, embedded in source, or stored in GitHub Actions secrets. Only the public certificate is embedded in the app and verifier scripts.
+
+1. Recompress the updated file with 7-Zip and keep its original filename/extension.
+2. Put it at its repository path.
+3. Sign the archive locally (default certificate thumbprint is `4363C88D29B7E2B7015760885EF3AF97AAB455E6`):
+   ```powershell
+   .\scripts\sign-payload.ps1 -File .\system.vhdx -Path system.vhdx -ModifiedAt 1798056898
+   ```
+   The helper reads the archive and extracted inner file, computes both hashes, signs the canonical metadata with the `CurrentUser\My` certificate, and writes a temporary `<file>.sig` next to the payload.
+4. Commit and push the updated payload together with its `.sig` file (and `.gitattributes`-driven Git LFS pointers as usual).
+5. GitHub Actions (`scripts/update_manifest.py`) verifies the RSA-SHA256 signature with the embedded public key, verifies the archive hash and extracted inner hash, updates `manifest.json` with `modified_at` and the signed fields, deletes the temporary `.sig`, and commits the result.
+6. If a signature is missing/invalid or either hash mismatches, the Action restores the previous payload from the pre-push commit (or deletes the newly added invalid file), deletes the `.sig`, and leaves the manifest unchanged.
 
 ### Updating the Payload or Manifest
 
@@ -180,7 +202,8 @@ $manifest.files.Count -eq $manifest.total_files
 # Check unique paths and required fields
 ($manifest.files.path | Sort-Object -Unique).Count -eq $manifest.files.Count
 $manifest.files | Where-Object {
-    -not $_.path -or -not $_.url -or -not $_.sha256 -or -not $_.archive_sha256
+    -not $_.path -or -not $_.url -or -not $_.sha256 -or -not $_.archive_sha256 -or
+    -not $_.modified_at -or -not $_.signature
 }
 
 # Check stored files exist and match archive_size
@@ -222,9 +245,11 @@ Common types: `feat`, `fix`, `docs`, `chore`, `refactor`, `test`. Keep commits f
 ## Testing Checklist
 
 - [ ] `manifest.json` parses as valid UTF-8 JSON
-- [ ] Manifest version is `1.2`, architecture is `Universal`, and no `root` field is present
+- [ ] Manifest `schema_version` is `2`, architecture is `Universal`, and no `root` field is present
 - [ ] `destination_path` starts with `/` and resolves relative to the folder containing `wsanext.exe`
-- [ ] Every entry has `name`, `path`, `url`, `compression`, `archive_size`, `archive_sha256`, `size`, and `sha256`
+- [ ] Every entry has `name`, `path`, `url`, `modified_at`, `compression`, `archive_size`, `archive_sha256`, `size`, `sha256`, `signature_algorithm`, and `signature`
+- [ ] No `.meta.json` sidecars or private keys/signing secrets are committed
+- [ ] Every updated payload was signed locally with `scripts/sign-payload.ps1` and GitHub Actions verified it
 - [ ] Stored files are at repository root-relative paths with original extensions
 - [ ] Every stored file validates with `7z t`
 - [ ] Archive size and hash match the stored file

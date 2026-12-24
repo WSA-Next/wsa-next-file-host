@@ -1,27 +1,38 @@
 #!/usr/bin/env python3
-"""Automatically keep manifest.json in sync with uploaded payload archives.
+"""Automatically keep manifest.json in sync with signed payload archives.
 
-Run by .github/workflows/update-manifest.yml on every push to main. For each
-added/modified payload file (already a per-file 7z archive, stored under its
-original extension), this script:
+Run by .github/workflows/update-manifest.yml on pushes to main. The private
+signing key is NOT used here: only the public WSA Next code-signing certificate
+is embedded below. For each added/modified payload file (a per-file 7z archive
+stored under its original extension), the script expects a detached signature
+file `<path>.sig` containing JSON metadata signed with the WSA Next certificate:
 
-  * materializes Git LFS objects when the editable copy is only a pointer,
-  * verifies the 7z archive and extracts it to a temporary directory,
-  * reads the file version from its per-file sidecar metadata
-    (`<payload-path>.meta.json`, containing {"version": "1.2"}); a missing
-    sidecar is created from the manifest's top-level version,
-  * recalculates archive_size/archive_sha256 and size/sha256,
-  * signs each manifest entry with the WSA Next code-signing certificate
-    using RSA-SHA256 over the canonical entry payload,
-  * removes manifest entries and sidecars for deleted payload files,
-  * recalculates total_files, total_bytes and stored_bytes,
-  * writes manifest.json.
+  {
+    "scheme": "wsa-next-file-v2",
+    "algorithm": "RSA-SHA256",
+    "path": "system.vhdx",
+    "modified_at": 1790000000,
+    "compression": "7z",
+    "archive_size": 405087184,
+    "archive_sha256": "...",
+    "size": 1098907648,
+    "sha256": "...",
+    "signature": "<base64 RSA-SHA256 signature>"
+  }
 
-Only stdlib Python, the `7z` executable and `openssl` are required. The signing
-private key is supplied by the workflow through encrypted repository secrets:
-`SIGNING_PFX_BASE64` (base64-encoded password-protected PFX) and
-`SIGNING_PFX_PASSWORD`. For local use, `SIGNING_KEY_PEM` may hold the private
-key PEM directly.
+The signature covers the canonical metadata including the file modification
+date, both hashes and sizes. The script:
+
+  * verifies the RSA signature with the embedded public key,
+  * verifies the signed archive hash/size against the uploaded 7z file,
+  * extracts the 7z archive and verifies the signed inner file hash/size,
+  * updates manifest.json using those signed fields (no per-file `version`),
+  * deletes the temporary `.sig` file after accepting it,
+  * on any missing/invalid signature or hash mismatch, restores the previous
+    payload from the pre-push commit and deletes the invalid upload/signature,
+  * removes manifest entries for deleted payload files.
+
+Only stdlib Python, `7z` and `openssl` are required.
 
 Usage:
   python scripts/update_manifest.py --base <sha> --head <sha>
@@ -35,6 +46,7 @@ import base64
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -43,15 +55,27 @@ import urllib.parse
 from pathlib import Path
 
 MANIFEST_NAME = "manifest.json"
-META_SUFFIX = ".meta.json"
+SIG_SUFFIX = ".sig"
 SEVEN_ZIP_SIGNATURE = b"7z\xbc\xaf\x27\x1c"
 LFS_POINTER_PREFIX = b"version https://git-lfs.github.com/spec/v1"
 
-SIGNING_SCHEME = "wsa-next-file-v1"
+SIGNING_SCHEME = "wsa-next-file-v2"
 SIGNATURE_ALGORITHM = "RSA-SHA256"
 SIGNING_CERT_SHA256 = (
     "ada8ed0e09111719af946a8544352a015a3884fab83a169050007f7b17e0ec01"
 )
+SIGNING_PUBLIC_KEY_PEM = """-----BEGIN PUBLIC KEY-----
+MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAvpqkVHvh+A5ezAVTNvCU
+DhAbtDM4iEjVucORpSoaRNEZw1hLlmoLBs8VKqZrrhiw4ahA/HxqgJfQDDEtUNKt
+u3BAWALh8qRe1p+aFpK3/CgrPn83TDmE2cVb8ugffVo/7jagtJkUoVj7yi9iM4ON
+AZSsNyWYtvcUc9jRHK75L/WxmoljmF+bNN+j1tl1wE1mTOcq9eALNe8UGEF0xhNt
+UbswsHYQqBqb0pJxIjoeGYeGlivHu+QY2rCtFED8KLYwiigiW5lWnosGa3+yJMdS
+js9Z/VvEq6Sf8tcW5e7vDQwgIpQYkOfn1+yVAgncFDFVAfvLa4EzEr7Nhya5aZzJ
+h2kEvAUDF0GUxlT11flQpFYae8i1mE0jBZQo2p37h0IZXXhMnLFxMu0LhzM29yN0
+CRHQL0hpwRgShrnHbOYDC/S0Yb3moYgD0EAo0Jx8NI1vK29PoJDFx87j66a0cvfl
+wtwnBdKBNElGzWMdAZOdp1rlJsPNAmpASl/fo4VSqR1ZAgMBAAE=
+-----END PUBLIC KEY-----
+"""
 
 # Root-level repository/support files that are not payload entries.
 RESERVED_ROOT_FILES = {
@@ -101,23 +125,32 @@ def resolve_commit(repo: Path, ref: str) -> str:
     return out.decode("utf-8", errors="replace").strip()
 
 
-def is_meta_path(rel: str) -> bool:
-    return rel.endswith(META_SUFFIX)
+def git_has_path(repo: Path, commit: str, rel: str) -> bool:
+    proc = subprocess.run(
+        ["git", "-C", str(repo), "cat-file", "-e", f"{commit}:{rel}"],
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+    )
+    return proc.returncode == 0
 
 
-def meta_rel_for(rel: str) -> str:
-    return rel + META_SUFFIX
+def is_sig_path(rel: str) -> bool:
+    return rel.endswith(SIG_SUFFIX)
 
 
-def payload_for_meta(rel: str) -> str:
-    return rel[: -len(META_SUFFIX)]
+def sig_rel_for(rel: str) -> str:
+    return rel + SIG_SUFFIX
+
+
+def payload_for_sig(rel: str) -> str:
+    return rel[: -len(SIG_SUFFIX)]
 
 
 def is_payload_path(rel: str) -> bool:
-    """True for a payload path; sidecars, docs and support files are ignored."""
+    """True for a payload path; signatures, docs and support files ignored."""
     if not rel or rel.endswith("/"):
         return False
-    if is_meta_path(rel):
+    if is_sig_path(rel):
         return False
     if rel in RESERVED_ROOT_FILES:
         return False
@@ -190,46 +223,6 @@ def ensure_real_file(repo: Path, rel: str) -> Path:
                 f"{rel} is still a Git LFS pointer after git lfs pull"
             )
     return path
-
-
-def read_meta_version(repo: Path, rel: str) -> str | None:
-    path = repo / meta_rel_for(rel)
-    if not path.is_file():
-        return None
-    try:
-        data = json.loads(path.read_text(encoding="utf-8"))
-    except Exception as exc:
-        raise RuntimeError(f"Invalid metadata JSON for {rel}: {exc}") from exc
-    if not isinstance(data, dict):
-        raise RuntimeError(f"Metadata for {rel} must be a JSON object")
-    version = str(data.get("version") or "").strip()
-    if not version:
-        raise RuntimeError(f"Metadata for {rel} is missing a non-empty version")
-    return version
-
-
-def ensure_meta_version(repo: Path, rel: str, default_version: str) -> str:
-    """Return the sidecar version, creating a default sidecar if absent."""
-    existing = read_meta_version(repo, rel)
-    if existing is not None:
-        return existing
-    path = repo / meta_rel_for(rel)
-    path.parent.mkdir(parents=True, exist_ok=True)
-    content = json.dumps({"version": default_version}, indent=2, ensure_ascii=False) + "\n"
-    with path.open("w", encoding="utf-8", newline="\n") as handle:
-        handle.write(content)
-    log(f"[meta] created {meta_rel_for(rel)} (version {default_version})")
-    return default_version
-
-
-def remove_meta_sidecar(repo: Path, rel: str) -> bool:
-    path = repo / meta_rel_for(rel)
-    try:
-        path.unlink()
-        log(f"[meta] removed {meta_rel_for(rel)}")
-        return True
-    except FileNotFoundError:
-        return False
 
 
 def find_7zip(explicit: str | None) -> str:
@@ -331,192 +324,282 @@ def build_url(repo: Path, manifest: dict, rel: str, old_entry: dict | None) -> s
     return base + encoded_path
 
 
-def make_entry(
-    manifest: dict,
-    repo: Path,
-    rel: str,
-    metadata: dict[str, int | str],
-    version: str,
-    old_entry: dict | None,
-) -> dict:
-    entry = {
-        "name": Path(rel.replace("\\", "/")).name,
-        "path": rel,
-        "url": build_url(repo, manifest, rel, old_entry),
-        "version": version,
-        "compression": "7z",
-        "archive_size": int(metadata["archive_size"]),
-        "archive_sha256": str(metadata["archive_sha256"]),
-        "size": int(metadata["size"]),
-        "sha256": str(metadata["sha256"]),
-    }
-    return entry
-
-
-def signing_payload(entry: dict, destination_path: str) -> bytes:
-    """Canonical bytes signed for one manifest entry.
+def signing_payload(destination_path: str, metadata: dict) -> bytes:
+    """Canonical bytes signed by the local signing helper.
 
     Must match `filesync::signing_payload` in src/wsanext.rs exactly.
     """
     lines = [
         SIGNING_SCHEME,
         str(destination_path),
-        str(entry["path"]),
-        str(entry["url"]),
-        str(entry["version"]),
-        str(entry["compression"]),
-        str(int(entry["archive_size"])),
-        str(entry["archive_sha256"]),
-        str(int(entry["size"])),
-        str(entry["sha256"]),
+        str(metadata["path"]),
+        str(int(metadata["modified_at"])),
+        str(metadata["compression"]),
+        str(int(metadata["archive_size"])),
+        str(metadata["archive_sha256"]).lower(),
+        str(int(metadata["size"])),
+        str(metadata["sha256"]).lower(),
     ]
     return "\n".join(lines).encode("utf-8")
 
 
-def reusable_signature(
-    old_entry: dict | None,
-    entry: dict,
-    old_destination: str,
-    destination: str,
-) -> str | None:
-    if old_destination != destination or not isinstance(old_entry, dict):
-        return None
-    if old_entry.get("signature_algorithm") != SIGNATURE_ALGORITHM:
-        return None
-    signature = old_entry.get("signature")
-    if not isinstance(signature, str) or not signature:
-        return None
-    keys = (
-        "name",
-        "path",
-        "url",
-        "version",
-        "compression",
-        "archive_size",
-        "archive_sha256",
-        "size",
-        "sha256",
-    )
-    if all(old_entry.get(key) == entry.get(key) for key in keys):
-        return signature
-    return None
+def require_int(data: dict, key: str, positive: bool) -> int:
+    value = data.get(key)
+    if isinstance(value, bool) or not isinstance(value, int):
+        raise RuntimeError(f"Signature metadata field '{key}' must be an integer")
+    if positive and value <= 0:
+        raise RuntimeError(f"Signature metadata field '{key}' must be positive")
+    if not positive and value < 0:
+        raise RuntimeError(f"Signature metadata field '{key}' must be non-negative")
+    return value
 
 
-class RsaSigner:
-    """Sign canonical payload bytes with RSA PKCS#1 v1.5 SHA-256 via openssl."""
+def require_sha256(data: dict, key: str) -> str:
+    value = str(data.get(key) or "").strip().lower()
+    if not re.fullmatch(r"[0-9a-f]{64}", value):
+        raise RuntimeError(f"Signature metadata field '{key}' is not a valid SHA-256")
+    return value
+
+
+def load_signature_metadata(repo: Path, rel: str) -> dict:
+    path = repo / sig_rel_for(rel)
+    if not path.is_file():
+        raise RuntimeError(
+            "missing .sig file (sign the compressed archive locally before uploading)"
+        )
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception as exc:
+        raise RuntimeError(f"invalid signature JSON: {exc}") from exc
+    if not isinstance(data, dict):
+        raise RuntimeError("signature file must contain a JSON object")
+    if data.get("scheme") != SIGNING_SCHEME:
+        raise RuntimeError(f"signature scheme must be {SIGNING_SCHEME}")
+    if data.get("algorithm") != SIGNATURE_ALGORITHM:
+        raise RuntimeError(f"signature algorithm must be {SIGNATURE_ALGORITHM}")
+    sig_path = str(data.get("path") or "").replace("\\", "/")
+    if sig_path != rel:
+        raise RuntimeError(
+            f"signature path '{sig_path}' does not match payload path '{rel}'"
+        )
+    compression = str(data.get("compression") or "")
+    if compression != "7z":
+        raise RuntimeError("signature compression must be 7z")
+    signature = str(data.get("signature") or "")
+    if not signature:
+        raise RuntimeError("signature value is missing")
+    try:
+        raw_sig = base64.b64decode("".join(signature.split()), validate=True)
+    except Exception as exc:
+        raise RuntimeError(f"signature is not valid base64: {exc}") from exc
+    if not raw_sig:
+        raise RuntimeError("signature value is empty")
+    return {
+        "scheme": SIGNING_SCHEME,
+        "algorithm": SIGNATURE_ALGORITHM,
+        "path": rel,
+        "modified_at": require_int(data, "modified_at", positive=True),
+        "compression": compression,
+        "archive_size": require_int(data, "archive_size", positive=True),
+        "archive_sha256": require_sha256(data, "archive_sha256"),
+        "size": require_int(data, "size", positive=False),
+        "sha256": require_sha256(data, "sha256"),
+        "signature": signature,
+    }
+
+
+class SignatureVerifier:
+    """Verify RSA-SHA256 signatures using openssl and the embedded public key."""
 
     def __init__(self) -> None:
-        self._tmp: tempfile.TemporaryDirectory[str] | None = None
-        self._key: Path | None = None
         self._openssl = os.environ.get("OPENSSL") or shutil.which("openssl")
         if not self._openssl:
             raise RuntimeError("openssl executable not found")
-        pfx_b64 = (os.environ.get("SIGNING_PFX_BASE64") or "").strip()
-        pfx_password = (os.environ.get("SIGNING_PFX_PASSWORD") or "").strip()
-        key_pem = os.environ.get("SIGNING_KEY_PEM") or ""
-        if pfx_b64:
-            try:
-                raw = base64.b64decode("".join(pfx_b64.split()), validate=True)
-            except Exception as exc:
-                raise RuntimeError(
-                    f"SIGNING_PFX_BASE64 is not valid base64: {exc}"
-                ) from exc
-            self._tmp = tempfile.TemporaryDirectory(prefix="wsa-sign-")
-            tmpdir = Path(self._tmp.name)
-            pfx_path = tmpdir / "signing.pfx"
-            pfx_path.write_bytes(raw)
-            raw_key = tmpdir / "key_raw.pem"
-            key_path = tmpdir / "key.pem"
-            env = dict(os.environ)
-            env["WSA_PFX_PASSWORD"] = pfx_password
-            base_cmd = [
-                self._openssl,
-                "pkcs12",
-                "-in",
-                str(pfx_path),
-                "-nocerts",
-                "-nodes",
-                "-passin",
-                "env:WSA_PFX_PASSWORD",
-                "-out",
-                str(raw_key),
-            ]
-            proc = subprocess.run(
-                base_cmd,
-                stdout=subprocess.PIPE,
-                stderr=subprocess.STDOUT,
-                env=env,
-                text=True,
-                errors="replace",
-            )
-            if proc.returncode != 0:
-                legacy_cmd = base_cmd[:2] + ["-legacy"] + base_cmd[2:]
-                proc2 = subprocess.run(
-                    legacy_cmd,
-                    stdout=subprocess.PIPE,
-                    stderr=subprocess.STDOUT,
-                    env=env,
-                    text=True,
-                    errors="replace",
-                )
-                if proc2.returncode != 0:
-                    raise RuntimeError(
-                        "openssl pkcs12 failed:\n"
-                        + proc.stdout.strip()
-                        + "\n"
-                        + proc2.stdout.strip()
-                    )
-            proc = subprocess.run(
-                [
-                    self._openssl,
-                    "pkey",
-                    "-in",
-                    str(raw_key),
-                    "-out",
-                    str(key_path),
-                ],
-                stdout=subprocess.PIPE,
-                stderr=subprocess.STDOUT,
-                text=True,
-                errors="replace",
-            )
-            if proc.returncode != 0 or not key_path.is_file():
-                raise RuntimeError(
-                    "openssl pkey failed:\n" + proc.stdout.strip()
-                )
-            self._key = key_path
-        elif key_pem.strip():
-            self._tmp = tempfile.TemporaryDirectory(prefix="wsa-sign-")
-            key_path = Path(self._tmp.name) / "key.pem"
-            key_path.write_text(key_pem, encoding="utf-8", newline="\n")
-            self._key = key_path
-        else:
-            raise RuntimeError(
-                "Signing key unavailable: set SIGNING_PFX_BASE64 and "
-                "SIGNING_PFX_PASSWORD (or SIGNING_KEY_PEM)."
-            )
+        self._tmp = tempfile.TemporaryDirectory(prefix="wsa-verify-")
+        self._dir = Path(self._tmp.name)
+        self._pub = self._dir / "public.pem"
+        self._msg = self._dir / "payload.bin"
+        self._sig = self._dir / "signature.bin"
+        self._pub.write_text(SIGNING_PUBLIC_KEY_PEM, encoding="utf-8", newline="\n")
 
-    def sign(self, data: bytes) -> str:
-        if self._key is None:
-            raise RuntimeError("Signing key was not initialized")
+    def verify(self, data: bytes, signature_b64: str) -> bool:
+        try:
+            raw = base64.b64decode("".join(signature_b64.split()), validate=True)
+        except Exception:
+            return False
+        if not raw:
+            return False
+        self._msg.write_bytes(data)
+        self._sig.write_bytes(raw)
         proc = subprocess.run(
-            [self._openssl, "dgst", "-sha256", "-sign", str(self._key)],
-            input=data,
+            [
+                self._openssl,
+                "dgst",
+                "-sha256",
+                "-verify",
+                str(self._pub),
+                "-signature",
+                str(self._sig),
+                str(self._msg),
+            ],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT,
+            text=True,
+            errors="replace",
+        )
+        return proc.returncode == 0
+
+    def close(self) -> None:
+        self._tmp.cleanup()
+
+
+def make_entry(
+    manifest: dict,
+    repo: Path,
+    rel: str,
+    signed: dict,
+    old_entry: dict | None,
+) -> dict:
+    return {
+        "name": Path(rel.replace("\\", "/")).name,
+        "path": rel,
+        "url": build_url(repo, manifest, rel, old_entry),
+        "modified_at": int(signed["modified_at"]),
+        "compression": "7z",
+        "archive_size": int(signed["archive_size"]),
+        "archive_sha256": str(signed["archive_sha256"]).lower(),
+        "size": int(signed["size"]),
+        "sha256": str(signed["sha256"]).lower(),
+        "signature_algorithm": SIGNATURE_ALGORITHM,
+        "signature": str(signed["signature"]),
+    }
+
+
+def entry_metadata(entry: dict) -> dict:
+    return {
+        "path": str(entry["path"]),
+        "modified_at": int(entry["modified_at"]),
+        "compression": str(entry.get("compression") or "7z"),
+        "archive_size": int(entry["archive_size"]),
+        "archive_sha256": str(entry["archive_sha256"]).lower(),
+        "size": int(entry["size"]),
+        "sha256": str(entry["sha256"]).lower(),
+        "signature": str(entry["signature"]),
+    }
+
+
+def remove_sig_file(repo: Path, rel: str) -> bool:
+    path = repo / sig_rel_for(rel)
+    try:
+        path.unlink()
+        log(f"[sig] removed temporary {sig_rel_for(rel)}")
+        return True
+    except FileNotFoundError:
+        return False
+
+
+def lfs_smudge(repo: Path, rel: str, pointer: bytes, base_sha: str) -> bytes:
+    """Convert an LFS pointer blob into its real file content."""
+    fetch = subprocess.run(
+        ["git", "-C", str(repo), "lfs", "fetch", "origin", base_sha, f"--include={rel}"],
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+        text=True,
+        errors="replace",
+    )
+    if fetch.returncode != 0:
+        log(f"[reject] git lfs fetch for {rel}: {fetch.stdout.strip()}")
+    proc = subprocess.run(
+        ["git", "-C", str(repo), "lfs", "smudge", rel],
+        input=pointer,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+    )
+    if proc.returncode != 0:
+        stderr = proc.stderr.decode("utf-8", errors="replace").strip()
+        raise RuntimeError(f"git lfs smudge failed for {rel}: {stderr}")
+    if proc.stdout.startswith(LFS_POINTER_PREFIX):
+        raise RuntimeError(f"git lfs smudge did not resolve LFS pointer for {rel}")
+    return proc.stdout
+
+
+def restore_from_base(repo: Path, rel: str, base_sha: str) -> None:
+    """Restore the pre-push payload, or delete a newly added invalid file."""
+    if git_has_path(repo, base_sha, rel):
+        proc = subprocess.run(
+            ["git", "-C", str(repo), "show", f"{base_sha}:{rel}"],
             stdout=subprocess.PIPE,
             stderr=subprocess.PIPE,
         )
         if proc.returncode != 0:
-            raise RuntimeError(
-                "openssl signing failed: "
-                + proc.stderr.decode("utf-8", errors="replace").strip()
-            )
-        return base64.b64encode(proc.stdout).decode("ascii")
+            stderr = proc.stderr.decode("utf-8", errors="replace").strip()
+            raise RuntimeError(f"git show {base_sha[:12]}:{rel} failed: {stderr}")
+        content = proc.stdout
+        if content.startswith(LFS_POINTER_PREFIX):
+            content = lfs_smudge(repo, rel, content, base_sha)
+        path = repo / rel
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(content)
+        log(f"[reject] restored previous payload for {rel}")
+    else:
+        path = repo / rel
+        try:
+            path.unlink()
+        except FileNotFoundError:
+            pass
+        log(f"[reject] deleted invalid new upload {rel}")
 
-    def close(self) -> None:
-        if self._tmp is not None:
-            self._tmp.cleanup()
-            self._tmp = None
-        self._key = None
+
+def verify_sig_and_archive(
+    repo: Path,
+    rel: str,
+    destination: str,
+    verifier: SignatureVerifier,
+    sevenzip: str,
+) -> tuple[dict, dict]:
+    signed = load_signature_metadata(repo, rel)
+    canonical = signing_payload(destination, signed)
+    if not verifier.verify(canonical, signed["signature"]):
+        raise RuntimeError("RSA-SHA256 signature verification failed")
+    archive = ensure_real_file(repo, rel)
+    actual = inspect_archive(sevenzip, archive)
+    if int(signed["archive_size"]) != int(actual["archive_size"]):
+        raise RuntimeError(
+            f"Signed archive_size {signed['archive_size']} != actual {actual['archive_size']}"
+        )
+    if signed["archive_sha256"] != str(actual["archive_sha256"]).lower():
+        raise RuntimeError("Signed archive_sha256 does not match uploaded 7z file")
+    if int(signed["size"]) != int(actual["size"]):
+        raise RuntimeError(
+            f"Signed extracted size {signed['size']} != actual {actual['size']}"
+        )
+    if signed["sha256"] != str(actual["sha256"]).lower():
+        raise RuntimeError("Signed extracted sha256 does not match archive contents")
+    return signed, actual
+
+
+def verify_existing_entry(
+    repo: Path,
+    rel: str,
+    entry: dict,
+    destination: str,
+    verifier: SignatureVerifier,
+    sevenzip: str,
+) -> None:
+    signed = entry_metadata(entry)
+    canonical = signing_payload(destination, signed)
+    if not verifier.verify(canonical, signed["signature"]):
+        raise RuntimeError("existing manifest signature verification failed")
+    archive = ensure_real_file(repo, rel)
+    actual = inspect_archive(sevenzip, archive)
+    if int(signed["archive_size"]) != int(actual["archive_size"]):
+        raise RuntimeError("existing manifest archive_size mismatch")
+    if signed["archive_sha256"] != str(actual["archive_sha256"]).lower():
+        raise RuntimeError("existing manifest archive_sha256 mismatch")
+    if int(signed["size"]) != int(actual["size"]):
+        raise RuntimeError("existing manifest size mismatch")
+    if signed["sha256"] != str(actual["sha256"]).lower():
+        raise RuntimeError("existing manifest sha256 mismatch")
 
 
 def serialize_manifest(manifest: dict) -> str:
@@ -530,14 +613,14 @@ def write_manifest(path: Path, content: str) -> None:
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Update manifest.json metadata for uploaded 7z payload files."
+        description="Verify signed payload uploads and update manifest.json."
     )
     parser.add_argument("--base", help="Base commit/ref to compare against")
     parser.add_argument("--head", default="HEAD", help="Head commit/ref (default: HEAD)")
     parser.add_argument(
         "--all",
         action="store_true",
-        help="Rebuild metadata for every tracked payload archive",
+        help="Rebuild/verify metadata for every tracked payload archive",
     )
     parser.add_argument(
         "--repo",
@@ -548,7 +631,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--dry-run",
         action="store_true",
-        help="Compute changes but do not write manifest.json or sidecars",
+        help="Verify but do not write manifest.json or restore/delete files",
     )
     return parser.parse_args(argv)
 
@@ -570,9 +653,7 @@ def main(argv: list[str] | None = None) -> int:
     if not isinstance(manifest, dict) or not isinstance(manifest.get("files"), list):
         raise RuntimeError("manifest.json must be an object with a 'files' array")
 
-    base_version = str(manifest.get("version") or "1.0.0")
-    old_destination = str(manifest.get("destination_path") or "/")
-    destination = old_destination
+    destination = str(manifest.get("destination_path") or "/")
     files: list[dict] = list(manifest["files"])
     order: list[str] = []
     entries: dict[str, dict] = {}
@@ -586,48 +667,40 @@ def main(argv: list[str] | None = None) -> int:
         order.append(rel)
 
     removed: list[str] = []
-    changed: list[tuple[str, str, str]] = []
-    signer: RsaSigner | None = None
-    signed_count = 0
-    created_sidecars: list[str] = []
+    changed: list[tuple[str, str]] = []
+    new_paths: list[str] = []
+    rejected: list[tuple[str, str]] = []
+    verifier: SignatureVerifier | None = None
+    sevenzip: str | None = None
 
-    def get_signer() -> RsaSigner:
-        nonlocal signer
-        if signer is None:
-            signer = RsaSigner()
-        return signer
+    def get_verifier() -> SignatureVerifier:
+        nonlocal verifier
+        if verifier is None:
+            verifier = SignatureVerifier()
+        return verifier
 
-    def ensure_signature(entry: dict, old_entry: dict | None) -> None:
-        nonlocal signed_count
-        existing = reusable_signature(old_entry, entry, old_destination, destination)
-        if existing is not None:
-            entry["signature_algorithm"] = SIGNATURE_ALGORITHM
-            entry["signature"] = existing
-            return
-        entry["signature_algorithm"] = SIGNATURE_ALGORITHM
-        entry["signature"] = get_signer().sign(signing_payload(entry, destination))
-        signed_count += 1
-
-    def delete_payload_entry(rel: str, remove_sidecar_file: bool) -> None:
-        if rel in entries:
-            entries.pop(rel, None)
-            if rel in order:
-                order.remove(rel)
-            removed.append(rel)
-        if remove_sidecar_file:
-            remove_meta_sidecar(repo, rel)
+    def get_7zip() -> str:
+        nonlocal sevenzip
+        if sevenzip is None:
+            sevenzip = find_7zip(args.sevenzip)
+        return sevenzip
 
     try:
-        sevenzip: str | None = None
         if args.all:
             tracked = list_tracked_paths(repo)
             payload_tracked = [rel for rel in tracked if is_payload_path(rel)]
             payload_set = set(payload_tracked)
             for rel in list(order):
                 if rel not in payload_set:
-                    delete_payload_entry(rel, True)
+                    entries.pop(rel, None)
+                    if rel in order:
+                        order.remove(rel)
+                    removed.append(rel)
+                    if not args.dry_run:
+                        remove_sig_file(repo, rel)
             process_paths = sorted(payload_tracked)
             mode = "all"
+            base_sha = None
         else:
             if not args.base:
                 raise RuntimeError("--base is required unless --all is used")
@@ -637,20 +710,31 @@ def main(argv: list[str] | None = None) -> int:
             mode = f"{base_sha[:12]}..{head_sha[:12]}"
             process_paths = []
             for status, rel in changes:
-                if is_meta_path(rel):
-                    payload = payload_for_meta(rel)
-                    if is_payload_path(payload) and (repo / payload).is_file():
-                        process_paths.append(payload)
+                if is_sig_path(rel):
+                    payload = payload_for_sig(rel)
+                    if is_payload_path(payload):
+                        if (repo / payload).is_file():
+                            process_paths.append(payload)
+                        else:
+                            if not args.dry_run:
+                                try:
+                                    (repo / rel).unlink()
+                                except FileNotFoundError:
+                                    pass
                     continue
                 if status == "D":
-                    delete_payload_entry(rel, True)
+                    if rel in entries:
+                        entries.pop(rel, None)
+                        if rel in order:
+                            order.remove(rel)
+                        removed.append(rel)
+                    if not args.dry_run:
+                        remove_sig_file(repo, rel)
                     continue
                 if not is_payload_path(rel):
                     continue
                 if status in ("A", "M", "T", "C"):
                     process_paths.append(rel)
-            # Preserve diff order but collapse duplicates (e.g. payload and
-            # its metadata sidecar changed in the same push).
             seen: set[str] = set()
             deduped: list[str] = []
             for rel in process_paths:
@@ -659,40 +743,52 @@ def main(argv: list[str] | None = None) -> int:
                     deduped.append(rel)
             process_paths = deduped
 
-        new_paths: list[str] = []
-        if process_paths:
-            if sevenzip is None:
-                sevenzip = find_7zip(args.sevenzip)
-            seen_paths: set[str] = set()
-            for rel in process_paths:
-                rel = rel.replace("\\", "/")
-                if rel in seen_paths:
+        for rel in process_paths:
+            rel = rel.replace("\\", "/")
+            old_entry = entries.get(rel)
+            try:
+                if args.all and not (repo / sig_rel_for(rel)).is_file():
+                    if old_entry is None:
+                        raise RuntimeError(
+                            "no .sig file and no existing signed manifest entry"
+                        )
+                    verify_existing_entry(
+                        repo,
+                        rel,
+                        old_entry,
+                        destination,
+                        get_verifier(),
+                        get_7zip(),
+                    )
                     continue
-                seen_paths.add(rel)
-                archive = ensure_real_file(repo, rel)
-                metadata = inspect_archive(sevenzip, archive)
-                old_entry = entries.get(rel)
-                if not (repo / meta_rel_for(rel)).is_file():
-                    created_sidecars.append(meta_rel_for(rel))
-                version = ensure_meta_version(repo, rel, base_version)
-                old_version = (
-                    str(old_entry.get("version") or "")
-                    if isinstance(old_entry, dict)
-                    else ""
+                signed, _actual = verify_sig_and_archive(
+                    repo,
+                    rel,
+                    destination,
+                    get_verifier(),
+                    get_7zip(),
                 )
-                entry = make_entry(manifest, repo, rel, metadata, version, old_entry)
-                ensure_signature(entry, old_entry)
+                entry = make_entry(manifest, repo, rel, signed, old_entry)
                 if old_entry is None:
                     new_paths.append(rel)
                 entries[rel] = entry
-                changed.append((rel, old_version or "(new)", version))
+                changed.append((rel, f"modified_at={entry['modified_at']}"))
+                if not args.dry_run:
+                    remove_sig_file(repo, rel)
+            except Exception as exc:
+                reason = str(exc)
+                rejected.append((rel, reason))
+                log(f"[reject] {rel}: {reason}")
+                if not args.dry_run:
+                    remove_sig_file(repo, rel)
+                    if base_sha is not None:
+                        restore_from_base(repo, rel, base_sha)
+                    elif old_entry is None:
+                        try:
+                            (repo / rel).unlink()
+                        except FileNotFoundError:
+                            pass
 
-        if args.dry_run:
-            # Sidecar files are only created when not dry-running.
-            pass
-
-        # Rebuild ordered list, preserving existing order and appending new
-        # entries sorted by path.
         old_order = [
             str(entry["path"])
             for entry in files
@@ -702,86 +798,83 @@ def main(argv: list[str] | None = None) -> int:
             [rel for rel in new_paths if rel in entries], key=lambda p: p.lower()
         )
 
-        # Ensure every remaining entry has a valid signature (covers legacy
-        # manifests when only support files changed).
-        for rel in order:
-            entry = entries[rel]
-            if (
-                entry.get("signature_algorithm") != SIGNATURE_ALGORITHM
-                or not entry.get("signature")
-            ):
-                ensure_signature(entry, None)
-
-        # Add/refresh top-level signing metadata.
         signing_info = {
             "scheme": SIGNING_SCHEME,
             "algorithm": SIGNATURE_ALGORITHM,
             "certificate_sha256": SIGNING_CERT_SHA256,
         }
-        if manifest.get("signing") != signing_info:
-            rebuilt: dict = {}
-            for key, value in manifest.items():
-                if key == "signing":
-                    continue
-                rebuilt[key] = value
-                if key == "version":
-                    rebuilt["signing"] = signing_info
-            if "signing" not in rebuilt:
-                rebuilt["signing"] = signing_info
-            manifest = rebuilt
-
-        manifest["files"] = [entries[rel] for rel in order if rel in entries]
-        manifest["total_files"] = len(manifest["files"])
-        manifest["total_bytes"] = sum(
-            int(entry.get("size", 0)) for entry in manifest["files"]
+        manifest_files = [entries[rel] for rel in order if rel in entries]
+        top_keys = [
+            "schema_version",
+            "name",
+            "channel",
+            "release_name",
+            "android_version",
+            "architecture",
+            "wsa_build",
+            "base_url",
+            "destination_path",
+            "total_files",
+            "total_bytes",
+            "stored_bytes",
+            "compression",
+        ]
+        ordered_top: dict = {}
+        for key in top_keys:
+            if key == "schema_version":
+                ordered_top[key] = 2
+            elif key == "name":
+                if key in manifest:
+                    ordered_top[key] = manifest[key]
+                ordered_top["signing"] = signing_info
+            elif key in manifest:
+                ordered_top[key] = manifest[key]
+        if "signing" not in ordered_top:
+            ordered_top["signing"] = signing_info
+        for key, value in manifest.items():
+            if key in ("version", "files", "signing") or key in ordered_top:
+                continue
+            ordered_top[key] = value
+        ordered_top["files"] = manifest_files
+        ordered_top["total_files"] = len(manifest_files)
+        ordered_top["total_bytes"] = sum(
+            int(entry.get("size", 0)) for entry in manifest_files
         )
-        manifest["stored_bytes"] = sum(
-            int(entry.get("archive_size", 0)) for entry in manifest["files"]
+        ordered_top["stored_bytes"] = sum(
+            int(entry.get("archive_size", 0)) for entry in manifest_files
         )
+        manifest = ordered_top
 
         new_text = serialize_manifest(manifest)
         manifest_changed = new_text != original_text
-        if not args.dry_run:
-            # Write newly created sidecars now; they were already recorded in
-            # memory and written by ensure_meta_version above.
-            if manifest_changed:
-                write_manifest(manifest_path, new_text)
-        else:
-            # Dry-run must not leave newly created sidecars behind.
-            for rel in created_sidecars:
-                try:
-                    (repo / rel).unlink()
-                except FileNotFoundError:
-                    pass
+        if manifest_changed and not args.dry_run:
+            write_manifest(manifest_path, new_text)
 
         for rel in removed:
             log(f"Removed: {rel}")
-        for rel, old_version, new_version in changed:
-            archive = entries[rel]
+        for rel, detail in changed:
+            entry = entries[rel]
             log(
-                f"Updated: {rel} | version {old_version} -> {new_version} | "
-                f"archive {archive['archive_size']} bytes | file {archive['size']} bytes | "
-                f"sha256 {archive['sha256']}"
+                f"Updated: {rel} | {detail} | archive {entry['archive_size']} bytes | "
+                f"file {entry['size']} bytes | sha256 {entry['sha256']}"
             )
-        if signed_count:
-            log(f"Signed {signed_count} manifest entr{'y' if signed_count == 1 else 'ies'}.")
-        if created_sidecars:
-            log(f"Created {len(created_sidecars)} metadata sidecar file(s).")
+        if rejected:
+            log(f"Rejected {len(rejected)} invalid upload(s); previous state restored.")
         log(
             f"Manifest: {manifest['total_files']} files, "
             f"total_bytes={manifest['total_bytes']}, "
             f"stored_bytes={manifest['stored_bytes']} ({mode})"
         )
         if args.dry_run:
-            log("Dry run: manifest.json and metadata sidecars were not modified.")
-        elif manifest_changed or created_sidecars:
-            log("manifest.json updated.")
+            log("Dry run: manifest.json and files were not modified.")
+        elif manifest_changed or changed or rejected or removed:
+            log("manifest.json/repository state updated.")
         else:
             log("manifest.json is already up to date.")
         return 0
     finally:
-        if signer is not None:
-            signer.close()
+        if verifier is not None:
+            verifier.close()
 
 
 if __name__ == "__main__":
