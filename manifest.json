@@ -30,14 +30,14 @@
       "name": "appcompatdb.json",
       "path": "appcompatdb.json",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/appcompatdb.json",
-      "version": "1.2",
+      "version": "1.2.1",
       "compression": "7z",
       "archive_size": 188,
       "archive_sha256": "5654ff6cbf7e0dcfb24387962d0e054e971f652915ce46a2cabb579848d6dcf1",
       "size": 46,
       "sha256": "9a58d7d719c65aef29999ebfcfbc3e571591a2cd243a3073e7bd6894885e5e31",
       "signature_algorithm": "RSA-SHA256",
-      "signature": "jzAKlke4GUOAAIBmCAt4H2fobNi1qhNWHH9tnA59pD/cZGSwCWfYOfPD+VeUyLhMLaRxj6dtLI9h8vxDTjce7eBx5kE2LVH3Bs1yEQm5H4BRTpj0Yivor2XIJHj+8/uOXOJkmP/hm4bIdaB9lcqKQhLSosre98chl6VV4fKmJ4Lf9yNgL8uEUFpeHIsHTLyTpTEXS/D0xaRt7fsy1k1ANv4UXdhpc6LiSO4mRRvuaQDRJpwpbHjQQlDqgFm/vHMQfhaSadEr4dbZGllpAGlPmq20X4UoxUCW/rY0r1I3k9j50QeK4bziSjUyXtXeV1qrgQUWrfFYsnMDBcuFBJdX96TLEC27Zwx2qParHLFoqmXz+UzMHG3fMtxriXXu3NYuEMgwsVvQURVMUQ8MsbldZGIFFvrnzjF/FjQVxIx9rYmIkyeDPiCpKLxo2XC5VRj8Ha63yi+P+X7Z4gweCfYGzxH6UztwKYnY2KEnH5lIiZvlwBrYtLrj/GWVfttCh7YC"
+      "signature": "DdekHpHaBbDlXTcnICppadTdKCA8smIx49yzTlhKC/IylpjFMxST5uUoDGm0pQTQq46bZQ3LoCQUOCVjO3fem5LY440MLkom+IrafMpWct1O1DQhp5XS50r+MQt7CSzGaF7VwlNLCtGwmjcbHdhMIFKp3vbtxyc2CMTdghAebAbY1aD5PWbfx8SFJiqBKMusrLRgz4PsmAvCjh5prPVGk9qtc0JnOhNcZDRYOjISMGgadc78AzvZjbpuefqtor9qwzsE38NcUEc+baNS3tiFO//cpDbi/DlsRVfpIxY0aT8ss+DwTicKzxPPELtYhCPOfcV4M5/cPiD/UNcAuLGw7glF+A/IGug5Ekv0hVVZCPA0vbbHaWkaeeWmrVBJ9QNIqUoE9u14BQ3O23A9s+QhnUR3UigbKYjd4gsPB/qjhvzuFvLDconMWW+0TUV5xduCnS02bECkMQ3YoF15I3LERk2DQ+VJoWLii27OrouFEgEXcIVFVAoBS9MgRKf92noG"
     },
     {
       "name": "appcompatdb_schema.json",
