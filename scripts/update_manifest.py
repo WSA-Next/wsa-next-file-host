@@ -602,6 +602,44 @@ def verify_existing_entry(
         raise RuntimeError("existing manifest sha256 mismatch")
 
 
+def verify_manifest_signatures(
+    entries: dict[str, dict],
+    destination: str,
+    verifier: SignatureVerifier,
+) -> list[tuple[str, str]]:
+    """Verify the RSA signature of every existing manifest entry."""
+    bad: list[tuple[str, str]] = []
+    for rel, entry in entries.items():
+        try:
+            if str(entry.get("signature_algorithm") or "") != SIGNATURE_ALGORITHM:
+                raise RuntimeError("unexpected signature_algorithm")
+            signed = entry_metadata(entry)
+            canonical = signing_payload(destination, signed)
+            if not verifier.verify(canonical, signed["signature"]):
+                raise RuntimeError("RSA-SHA256 signature verification failed")
+        except Exception as exc:
+            bad.append((rel, str(exc)))
+    return bad
+
+
+def load_manifest_from_commit(repo: Path, commit: str) -> dict:
+    proc = subprocess.run(
+        ["git", "-C", str(repo), "show", f"{commit}:{MANIFEST_NAME}"],
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+    )
+    if proc.returncode != 0:
+        stderr = proc.stderr.decode("utf-8", errors="replace").strip()
+        raise RuntimeError(f"git show {commit[:12]}:{MANIFEST_NAME} failed: {stderr}")
+    try:
+        data = json.loads(proc.stdout.decode("utf-8"))
+    except Exception as exc:
+        raise RuntimeError(f"invalid base manifest JSON: {exc}") from exc
+    if not isinstance(data, dict) or not isinstance(data.get("files"), list):
+        raise RuntimeError("base manifest.json must be an object with a 'files' array")
+    return data
+
+
 def serialize_manifest(manifest: dict) -> str:
     return json.dumps(manifest, indent=2, ensure_ascii=False) + "\n"
 
@@ -706,8 +744,37 @@ def main(argv: list[str] | None = None) -> int:
                 raise RuntimeError("--base is required unless --all is used")
             base_sha = resolve_commit(repo, args.base)
             head_sha = resolve_commit(repo, args.head)
-            changes = list_changed_paths(repo, base_sha, head_sha)
+            bad_entries = verify_manifest_signatures(entries, destination, get_verifier())
+            if bad_entries:
+                for rel, reason in bad_entries:
+                    log(f"[reject] manifest entry {rel}: {reason}")
+                base_manifest = load_manifest_from_commit(repo, base_sha)
+                base_dest = str(base_manifest.get("destination_path") or "/")
+                base_files = list(base_manifest["files"])
+                base_entries: dict[str, dict] = {}
+                base_order: list[str] = []
+                for entry in base_files:
+                    if not isinstance(entry, dict) or "path" not in entry:
+                        raise RuntimeError("base manifest.json contains an invalid entry")
+                    rel = str(entry["path"])
+                    if rel in base_entries:
+                        raise RuntimeError(f"Duplicate base manifest path: {rel}")
+                    base_entries[rel] = entry
+                    base_order.append(rel)
+                base_bad = verify_manifest_signatures(
+                    base_entries, base_dest, get_verifier()
+                )
+                if base_bad:
+                    details = "; ".join(f"{rel}: {reason}" for rel, reason in base_bad[:5])
+                    raise RuntimeError(f"base manifest signatures are invalid: {details}")
+                manifest = base_manifest
+                destination = base_dest
+                files = base_files
+                entries = base_entries
+                order = base_order
+                log("[reject] restored manifest.json entries from base commit")
             mode = f"{base_sha[:12]}..{head_sha[:12]}"
+            changes = list_changed_paths(repo, base_sha, head_sha)
             process_paths = []
             for status, rel in changes:
                 if is_sig_path(rel):
