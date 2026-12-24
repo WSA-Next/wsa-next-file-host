@@ -9,9 +9,9 @@
   "wsa_build": "2407.40000.4.0",
   "base_url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/",
   "destination_path": "/",
-  "total_files": 192,
-  "total_bytes": 3938132100,
-  "stored_bytes": 1215582274,
+  "total_files": 191,
+  "total_bytes": 3922784784,
+  "stored_bytes": 1211936486,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -350,17 +350,6 @@
       "archive_sha256": "b675d6134479365885a0706d203eb07aa5f570d4b013d86e118f26467437ed21",
       "size": 5900800,
       "sha256": "3cdd613042e762ee15f38e9cf6745b00f6c9de6d9ab9aada4af8bc9cd24f83be"
-    },
-    {
-      "name": "wsa-next-reverse-engineering.json",
-      "path": "wsa-next-reverse-engineering.json",
-      "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/wsa-next-reverse-engineering.json",
-      "version": "1.2",
-      "compression": "7z",
-      "archive_size": 3645788,
-      "archive_sha256": "334568aba088c66314584dd91310295540a8f5abce9e0e3b0566875bd5be311f",
-      "size": 15347316,
-      "sha256": "c6fcbeaca12ee6f2c918ee7b3870a5779c7ef1f8c550b86ad77f9294bf475239"
     },
     {
       "name": "WSACodecs.dll",
