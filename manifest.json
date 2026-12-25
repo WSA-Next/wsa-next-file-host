@@ -9,7 +9,7 @@
   "destination_path": "/",
   "total_files": 191,
   "total_bytes": 3922784784,
-  "stored_bytes": 1212005085,
+  "stored_bytes": 1212006202,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -604,15 +604,13 @@
     {
       "name": "AppList.scale-125.png",
       "path": "Images/AppList.scale-125.png",
+      "destination_path": "/",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.scale-125.png",
-      "modified_at": 1798056898,
+      "version": "1.2",
+      "product_version": "2407.40000.4.0",
       "compression": "7z",
-      "archive_size": 4509,
-      "archive_sha256": "0f98e486d18fb4d05fc55da3ec1f38256d028e6098db7003574d28e5abc0c7cb",
       "size": 4359,
-      "sha256": "111b2abcf912535dcb0cf18a488c9b97107595820141cb318cdd7204adff3a6e",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "KTr/evrcNZIjRx4OwsimTo0cNyo8UZnOmzqvSZQCRcIz8JIfuRJ7bmNAm4D9CUq2//NDGABLP/46Tj7ALXlBFhoHzrJiEHVP4JsRx2lWd79R35wgZ37dV5FWns5lSCX9Zl7LYQb+iY1p4qTn8fGxMkyEuPvM1YMkKpefw6F9E8Eznj4fbKjwfXNKrh1OAhSRolyTuZgnE0zl9t7kuE8b7X3urhCPIR7gaHdttVMJK8i+DzXTUXYAPab9+QBC79HiCbuiyXSxHP0O6Fr6Hpnt/mHCbLIgCNg4nmThUla3mV7NUs9pKGHC7/4QK8If1qlQIDzBm1cyw08rfZm+Uurbe145c7h7GphcbGzgzM/xxH1kIrqOTuka1QuOmGfICBVqRzEqGvO0uFP0OWWrv2kXUkEQvW6ryu91FJzuh+rBb0teAVQe6l4SclluAoqON/NJRWylcEEbsrqucxIperw8ywtvnfP7Jhm36cxPQ3y8NuIlj84TPw4rqxntzfTdj7GG"
+      "archive_size": 5626
     },
     {
       "name": "AppList.scale-150.png",
