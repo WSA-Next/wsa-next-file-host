@@ -9,7 +9,7 @@
   "destination_path": "/",
   "total_files": 191,
   "total_bytes": 3922784784,
-  "stored_bytes": 1211959191,
+  "stored_bytes": 1211960240,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -44,15 +44,13 @@
     {
       "name": "AppxManifest.xml",
       "path": "AppxManifest.xml",
+      "destination_path": "/",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/AppxManifest.xml",
-      "modified_at": 1798056898,
+      "version": "1.2",
+      "product_version": "2407.40000.4.0",
       "compression": "7z",
-      "archive_size": 3778,
-      "archive_sha256": "6c118768c1b5a7ee4236ae01b044bdbfa4df0a6ff04b5a8178c9e9240e26eae1",
       "size": 16280,
-      "sha256": "bfb8303d7a554c44e50ec3665ff2bc1c3c635374cd2d28dd17f6400fc2ed0709",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "n/AOqv1P3z0NLrlt8hAS6h7+6D/4GRCekr4MqMVF/pQkyEwVJHPI30U5mJeJUeQZ09KJ91Eu6T+h9k1V3owxRWtgB4cB7jEahUJgMg2tKqcLcdeiyd3sq3W95JyKLshwFu9ec5ZUSdHYmgBrd8Gc1dDzpHQiFDg2jD1yXJkqMj1p8jGgco2Zj5d9KYxj9BxR6etfE8ju0QFT1Yjx4eMWqVxnLosWbNMlsWTvk32vJveuQQ/BXqARvS27DJ1xoV0utCTdoU+A0TWXjgO0wdSlfOI7zY//6MSy9oYjqaaVoBLK+QiYv8DElYcUQtkIB8jOUrJ6ykiPLhmMz1AHhvHdPhzSjj5BLoIsP6tKRuqHzF++Di+ScELo7ar/vnnLzMs22pMBzP6036b8OJKh1z8u4+YpDnFqqmnXPkgAVYi1SBeqd0qI7omuCWHXS+129PraJCdf/MooSmPqopVDRH++TGltjIENpaTt4UyzmsicW/PhOpQrgE/WUKl76FrPE+57"
+      "archive_size": 4827
     },
     {
       "name": "classicAppInstaller_WSA.sccd",
