@@ -178,7 +178,7 @@
     {
       "name": "metadata.vhdx",
       "path": "metadata.vhdx",
-      "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/metadata.vhdx",
+      "url": "https://media.githubusercontent.com/media/WSA-Next/wsa-next-file-host/main/metadata.vhdx",
       "modified_at": 1798056898,
       "compression": "7z",
       "archive_size": 12987,
