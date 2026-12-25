@@ -9,7 +9,7 @@
   "destination_path": "/",
   "total_files": 191,
   "total_bytes": 3922784784,
-  "stored_bytes": 1211962390,
+  "stored_bytes": 1211963509,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -561,15 +561,13 @@
     {
       "name": "ExitFullScreenButton_18X18_PNG.png",
       "path": "Assets/ExitFullScreenButton_18X18_PNG.png",
+      "destination_path": "/",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Assets/ExitFullScreenButton_18X18_PNG.png",
-      "modified_at": 1798056898,
+      "version": "1.2",
+      "product_version": "2407.40000.4.0",
       "compression": "7z",
-      "archive_size": 393,
-      "archive_sha256": "13b7eb897b21c855e54d4ec0d938277f0ca36caa5785b11eba35365035e2546c",
       "size": 211,
-      "sha256": "c4e48e5d9d60ee26f1c2d35f63919eb7e926e26e6e67861924d75b149a4a5c4d",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "Y0rKsJ28U0EMmgWGnqJscPP0ti7pHUTtbsofT0db6PhvK39REZvpb+DN8dCljXppiZaUDi1CVHnlFQqrHkaY0pFqJdxaEmhepnuYuiEk4bcGjsbSPiKbrvtEOHqtFOaf83gm7oftlxgPu8afZMVCnZ93gMhX1sSZALPoet0xF0aoS9BhNjYHC64Xl7r5AQ+srBWi6o68bnYGrhOM50RfVyrprqlA9SPZeshuIVL3WqM/cFZ2J/FmYqjG1IBN5FlklaeFplln3KTeY0IDrN23F416tHaeKv/s/9+g1ro/QwZs+8B9Y94qvQxpAScxRFzgsv0qW8Q3bGpC7+GyHNXvKXVWjffUApS/X0SS16IaNuOQQYSGjhpLAIJZST/GDlaxwZoZpeK4TZGBZr6Ziik73WO0nv2VazFGZZZLaK7Yld3Dw01wkstyYO9b57rWV4r5dwpd+3esr0s4R+3d1Jgx9j1N3OpcSCdjS9DKScEe5yr0Ya0vEsbBPtFEoTj3nvqD"
+      "archive_size": 1512
     },
     {
       "name": "LatteLogo.png",
