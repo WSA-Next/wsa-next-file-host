@@ -523,7 +523,7 @@ def make_entry(
         "archive_size": int(verified["file_size"]),
     }
     for key in entry:
-        if key in FORBIDDEN_ENTRY_FIELDS:
+        if key not in ENTRY_ALLOWED_FIELDS or key in FORBIDDEN_ENTRY_FIELDS:
             raise RuntimeError(f"internal error: forbidden entry field generated: {key}")
     return entry
 
@@ -595,6 +595,38 @@ def parse_manifest_entries(manifest: dict) -> tuple[dict[str, dict], list[str]]:
         entries[rel] = entry
         order.append(rel)
     return entries, order
+
+
+def clean_manifest_entries(entries: dict[str, dict], order: list[str]) -> int:
+    """Strip legacy signature/hash/certificate fields from every entry.
+
+    Only the minimal allowed schema is kept so manifest.json never carries a
+    signature schema; file signatures live only in the payload footers and are
+    verified locally with the certificate embedded in WSA Next.
+    """
+    cleaned_count = 0
+    for rel in order:
+        entry = entries.get(rel)
+        if not isinstance(entry, dict):
+            continue
+        removed_keys = sorted(
+            key
+            for key in entry
+            if key not in ENTRY_ALLOWED_FIELDS or key in FORBIDDEN_ENTRY_FIELDS
+        )
+        if not removed_keys:
+            continue
+        entries[rel] = {
+            key: entry[key]
+            for key in ENTRY_ALLOWED_FIELDS
+            if key in entry and key not in FORBIDDEN_ENTRY_FIELDS
+        }
+        cleaned_count += len(removed_keys)
+        log(
+            f"[clean] {rel}: removed legacy manifest field(s): "
+            + ", ".join(removed_keys)
+        )
+    return cleaned_count
 
 
 def serialize_manifest(manifest: dict) -> str:
@@ -727,21 +759,28 @@ def main(argv: list[str] | None = None) -> int:
 
     destination = str(manifest.get("destination_path") or "/")
     entries, order = parse_manifest_entries(manifest)
+    cleaned_fields = clean_manifest_entries(entries, order)
 
     removed: list[str] = []
     changed: list[tuple[str, str]] = []
     new_paths: list[str] = []
     rejected: list[tuple[str, str]] = []
 
-    if args.all:
-        tracked = list_tracked_paths(repo)
-        payload_tracked = sorted(rel for rel in tracked if is_payload_path(rel))
-        payload_set = set(payload_tracked)
-        for rel in list(order):
-            if rel not in payload_set:
-                entries.pop(rel, None)
+    # Reconcile manifest entries against the files actually tracked at HEAD.
+    # Deleting any payload file through GitHub (even outside the current diff)
+    # removes its manifest entry on the next workflow run.
+    tracked = list_tracked_paths(repo)
+    payload_tracked = sorted(rel for rel in tracked if is_payload_path(rel))
+    payload_set = set(payload_tracked)
+    for rel in list(order):
+        if rel not in payload_set:
+            entries.pop(rel, None)
+            if rel in order:
                 order.remove(rel)
-                removed.append(rel)
+            removed.append(rel)
+            log(f"[removed] {rel}: file is no longer present in repository HEAD")
+
+    if args.all:
         mode = "all"
         for rel in payload_tracked:
             old_entry = entries.get(rel)
@@ -834,9 +873,11 @@ def main(argv: list[str] | None = None) -> int:
             log(f"Updated: {rel} | {detail}")
         for rel in removed:
             log(f"Removed: {rel}")
+        if cleaned_fields:
+            log(f"Cleaned {cleaned_fields} legacy schema field(s) from manifest.json entries.")
         if rejected:
             log(f"Rejected {len(rejected)} invalid upload(s); previous state restored.")
-        if manifest_changed or changed or rejected or removed:
+        if manifest_changed or cleaned_fields or changed or rejected or removed:
             log("manifest.json/repository state updated.")
         else:
             log("manifest.json is already up to date.")
