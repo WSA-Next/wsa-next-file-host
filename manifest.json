@@ -1,11 +1,5 @@
 {
-  "schema_version": 2,
   "name": "WSA Next File Host",
-  "signing": {
-    "scheme": "wsa-next-file-v2",
-    "algorithm": "RSA-SHA256",
-    "certificate_sha256": "ada8ed0e09111719af946a8544352a015a3884fab83a169050007f7b17e0ec01"
-  },
   "channel": "stable",
   "release_name": "Stable Release with Google Support",
   "android_version": "17",
@@ -19,8 +13,8 @@
   "compression": {
     "format": "7z",
     "method": "LZMA2",
-    "level": "ultra",
-    "options": "-mx=9",
+    "level": "7",
+    "options": "-mx=7 -mmt=4 -md=32m",
     "layout": "per-file",
     "rename": "archive-uses-original-filename-and-extension"
   },
