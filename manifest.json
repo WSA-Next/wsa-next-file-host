@@ -9,7 +9,7 @@
   "destination_path": "/",
   "total_files": 191,
   "total_bytes": 3922784784,
-  "stored_bytes": 1211936486,
+  "stored_bytes": 1211938857,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -490,15 +490,13 @@
     {
       "name": "KernelTraceControl.dll",
       "path": "amd64/KernelTraceControl.dll",
+      "destination_path": "/",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/amd64/KernelTraceControl.dll",
-      "modified_at": 1798056898,
+      "version": "1.2",
+      "product_version": "2407.40000.4.0",
       "compression": "7z",
-      "archive_size": 92708,
-      "archive_sha256": "1fecd851d6c07a124e2f4adebaf97bc4b07fcc533bda3501613e396f9c08e6ea",
       "size": 266696,
-      "sha256": "98de2f1de4fb1711688c04e2cb0187bf8c47e627771e8f51329671f296bfc688",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "R0hr41EABFXR6l8UNEIlHksgy7AD3l8foppn3H8oz6kDhocPO8XRk9OFBpbMl49fco0zrV+7VeBNWB877vut0xgBZIN9ZsaLGsAedbh1l/sl4xpqusoKSM6YTbH24yPgpWuKnYvXXOHLZwOJVlY8GJlZZO9ZrRjG3wLXpA1JNXK9HekVepyOzNJSMWWjJqpINbpB+4VOqD5pJfBB7Ej8GKhSEbbo0r4hETr4bNB2ti7dK0yy2/Zkru1styH6065TQ3I/rsU7sxV5cf9VifjhF+mp7p9KqpC6iRj8+7qVkDe8CPmi5KEOpKQMlmijAaonvhDOsgSeQb9yiIiVPF2qHsQ5FfGHr71QYc9AWXl6lwqy7FwIvv0d+kTPpFsC2Cr5IkihgIf5bHPJ3snclm1/LBbDMRjeJjuWexRmL6ThU/m3ONNgK0SwaLjFkA3K4valuA8EzeT+hvtgSHhAQ/sdBvFqRVt4t/rTzbwksC0Yly9KC5eqMmr3XA+JkigN1gao"
+      "archive_size": 95079
     },
     {
       "name": "msdia140.dll",
