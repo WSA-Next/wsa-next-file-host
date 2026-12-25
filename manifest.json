@@ -9,7 +9,7 @@
   "destination_path": "/",
   "total_files": 191,
   "total_bytes": 3922784784,
-  "stored_bytes": 1211952634,
+  "stored_bytes": 1211954614,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -512,15 +512,13 @@
     {
       "name": "msvcp140.dll",
       "path": "amd64/msvcp140.dll",
+      "destination_path": "/",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/amd64/msvcp140.dll",
-      "modified_at": 1798056898,
+      "version": "1.2",
+      "product_version": "2407.40000.4.0",
       "compression": "7z",
-      "archive_size": 128487,
-      "archive_sha256": "8f8a954b1f2c705936d9720cc3ffa231482bb9af8c0b07e44aa31146a1e8f2bd",
       "size": 567672,
-      "sha256": "92b315040c9cdb42492c8bf19339f95b758dabba6e492263cc00231a4c161f29",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "vQk9+cbbniw2TtczYuHCpPzTXJPRVt7KGInOtmOGV269jm6aKHq4CYVbmmLZaS2X87x6xoDlLFOsvL/9aiovm49zeGrIPmQ6y/TW3CACsMPoX4mpcvb6rVqcv/4Ebvzu+5j+ux7tjUB8Mwfck6O+6xf5TJ4/3gvJ/rVcXO1mZlm3A4TT8w7+qO24Kfj3MlMxHxrZux1obQdZpSRAUJm6H1MeY9FTRBHC/ExuNFgvqYWUWH8mPaESXyWPCTz5C99oVwivb2ePqV4EUEF6PW5f/KTwqfzRHf22DlmYaS5YoK5+YrySmfmqjzZl/fU3nKD8Uxg4gyYYnt7nvH9vW3w7eGcTkFhlfKiKiWWRIxB2WwzoxqY5BIG3EUL36fiYjdZAy+YW+XvEz+HQZF2SegCMpK3VSmFyYaEJxNMlOnmr5Jt9PmBF2eMFeXrhEx5Fa6fu1pWdoBBgs5JH1Tfd7d9R73ESliRu+nqWpf36asuQ3UuA+Z5xYJIzAW2ZIKYU3Otk"
+      "archive_size": 130467
     },
     {
       "name": "vcruntime140.dll",
