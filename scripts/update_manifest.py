@@ -499,7 +499,7 @@ def build_url(repo: Path, manifest: dict, rel: str, old_entry: dict | None) -> s
             media_base = base
         else:
             media_base = base
-        return media_base + encoded_path
+        return media_base + encoded_path + "?download=1"
     return base + encoded_path
 
 
