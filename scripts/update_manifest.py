@@ -1,38 +1,52 @@
 #!/usr/bin/env python3
-"""Automatically keep manifest.json in sync with signed payload archives.
+"""Keep manifest.json in sync with file-signed payload containers.
 
 Run by .github/workflows/update-manifest.yml on pushes to main. The private
 signing key is NOT used here: only the public WSA Next code-signing certificate
-is embedded below. For each added/modified payload file (a per-file 7z archive
-stored under its original extension), the script expects a detached signature
-file `<path>.sig` containing JSON metadata signed with the WSA Next certificate:
+(RSA modulus) is embedded below.
+
+Every payload file stored in the repository is a 7z archive with a custom
+signed outer footer appended:
+
+  [7z archive core bytes]
+  [outer metadata JSON (UTF-8)]
+  [file signature (RSA-SHA256, 384 bytes)]
+  [u32 LE metadata length]
+  [u32 LE signature length]
+  [ASCII magic "WSANXTF2"]
+
+Outer metadata JSON contains ONLY basic info + version (no certificate, no
+public key, no thumbprint, no hashes, no signature fields, no algorithm field):
 
   {
-    "scheme": "wsa-next-file-v2",
-    "algorithm": "RSA-SHA256",
+    "name": "system.vhdx",
+    "destination_path": "/",
     "path": "system.vhdx",
-    "modified_at": 1790000000,
+    "version": "1.2",
+    "product_version": "2407.40000.4.0",
     "compression": "7z",
-    "archive_size": 405087184,
-    "archive_sha256": "...",
-    "size": 1098907648,
-    "sha256": "...",
-    "signature": "<base64 RSA-SHA256 signature>"
+    "size": 1098907648
   }
 
-The signature covers the canonical metadata including the file modification
-date, both hashes and sizes. The script:
+One file-level signature is stored in the footer (not in JSON):
 
-  * verifies the RSA signature with the embedded public key,
-  * verifies the signed archive hash/size against the uploaded 7z file,
-  * extracts the 7z archive and verifies the signed inner file hash/size,
-  * updates manifest.json using those signed fields (no per-file `version`),
-  * deletes the temporary `.sig` file after accepting it,
-  * on any missing/invalid signature or hash mismatch, restores the previous
-    payload from the pre-push commit and deletes the invalid upload/signature,
-  * removes manifest entries for deleted payload files.
+  * file signature = RSA-SHA256(canonical outer metadata || 7z core bytes)
+    implemented as SHA256(7z core bytes || canonical outer metadata)
 
-Only stdlib Python, `7z` and `openssl` are required.
+The GitHub Action never decompresses archives and never stores file hashes,
+signatures or certificate data in manifest.json. It reads the outer footer
+directly from the end of the uploaded file, verifies the RSA file signature
+against the embedded public key, verifies that the signed path/destination
+match the repository location, and updates manifest.json using only the
+signed basic metadata plus container size.
+
+On any invalid/missing footer, bad signature, or path mismatch the upload is
+rejected: the previous payload is restored from the base commit (including
+Git LFS), a newly added invalid file is deleted, and manifest.json is left
+unchanged for that file.
+
+Only the Python standard library is required (plus git / git-lfs for LFS
+checkout).
 
 Usage:
   python scripts/update_manifest.py --base <sha> --head <sha>
@@ -42,40 +56,109 @@ Usage:
 from __future__ import annotations
 
 import argparse
-import base64
 import hashlib
+import hmac
 import json
-import os
-import re
-import shutil
+import struct
 import subprocess
 import sys
-import tempfile
 import urllib.parse
 from pathlib import Path
 
 MANIFEST_NAME = "manifest.json"
-SIG_SUFFIX = ".sig"
 SEVEN_ZIP_SIGNATURE = b"7z\xbc\xaf\x27\x1c"
 LFS_POINTER_PREFIX = b"version https://git-lfs.github.com/spec/v1"
 
-SIGNING_SCHEME = "wsa-next-file-v2"
-SIGNATURE_ALGORITHM = "RSA-SHA256"
-SIGNING_CERT_SHA256 = (
-    "ada8ed0e09111719af946a8544352a015a3884fab83a169050007f7b17e0ec01"
+# File-level signed footer magic (new format, verifies with embedded public key).
+WSANXTF2_MAGIC = b"WSANXTF2"
+OUTER_SCHEME = "wsa-next-outer-v1"
+SIGNING_MODULUS_HEX = (
+    "be9aa4547be1f80e5ecc055336f0940e101bb433388848d5b9c391a52a1a44d1"
+    "19c3584b966a0b06cf152aa66bae18b0e1a840fc7c6a8097d00c312d50d2adbb"
+    "70405802e1f2a45ed69f9a1692b7fc282b3e7f374c3984d9c55bf2e81f7d5a3f"
+    "ee36a0b49914a158fbca2f6233838d0194ac372598b6f71473d8d11caef92ff5"
+    "b19a8963985f9b34dfa3d6d975c04d664ce72af5e00b35ef14184174c6136d51"
+    "bb30b07610a81a9bd29271223a1e198786962bc7bbe418dab0ad1440fc28b630"
+    "8a28225b99569e8b066b7fb224c7528ecf59fd5bc4aba49ff2d716e5eeef0d0c"
+    "2022941890e7e7d7ec950209dc14315501fbcb6b813312becd8726b9699cc987"
+    "6904bc0503174194c654f5d5f950a4561a7bc8b5984d23059428da9dfb874219"
+    "5d784c9cb17132ed0b873336f723740911d02f4869c1181286b9c76ce6030bf4"
+    "b461bde6a18803d04028d09c7c348d6f2b6f4fa090c5c7cee3eba6b472f7e5c2"
+    "dc2705d281344946cd631d01939da75ae526c3cd026a404a5fdfa38552a91d59"
 )
-SIGNING_PUBLIC_KEY_PEM = """-----BEGIN PUBLIC KEY-----
-MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAvpqkVHvh+A5ezAVTNvCU
-DhAbtDM4iEjVucORpSoaRNEZw1hLlmoLBs8VKqZrrhiw4ahA/HxqgJfQDDEtUNKt
-u3BAWALh8qRe1p+aFpK3/CgrPn83TDmE2cVb8ugffVo/7jagtJkUoVj7yi9iM4ON
-AZSsNyWYtvcUc9jRHK75L/WxmoljmF+bNN+j1tl1wE1mTOcq9eALNe8UGEF0xhNt
-UbswsHYQqBqb0pJxIjoeGYeGlivHu+QY2rCtFED8KLYwiigiW5lWnosGa3+yJMdS
-js9Z/VvEq6Sf8tcW5e7vDQwgIpQYkOfn1+yVAgncFDFVAfvLa4EzEr7Nhya5aZzJ
-h2kEvAUDF0GUxlT11flQpFYae8i1mE0jBZQo2p37h0IZXXhMnLFxMu0LhzM29yN0
-CRHQL0hpwRgShrnHbOYDC/S0Yb3moYgD0EAo0Jx8NI1vK29PoJDFx87j66a0cvfl
-wtwnBdKBNElGzWMdAZOdp1rlJsPNAmpASl/fo4VSqR1ZAgMBAAE=
------END PUBLIC KEY-----
-"""
+SIGNING_EXPONENT = 65537
+RSA_SIGNATURE_SIZE = 384
+SHA256_DIGEST_INFO_PREFIX = bytes.fromhex(
+    "3031300d060960864801650304020105000420"
+)
+FOOTER_TRAILER_SIZE = 16  # u32 meta_len + u32 sig_len + 8-byte magic
+MIN_METADATA_SIZE = 2
+MAX_METADATA_SIZE = 1024 * 1024
+STREAM_CHUNK = 1024 * 1024
+
+# Outer metadata JSON must contain exactly these fields (no hashes, no
+# signatures, no certificate/public key/thumbprint, no algorithm/scheme).
+OUTER_REQUIRED_FIELDS = {
+    "name",
+    "destination_path",
+    "path",
+    "version",
+    "product_version",
+    "compression",
+    "size",
+}
+FORBIDDEN_METADATA_FIELDS = {
+    "metadata_version",
+    "scheme",
+    "signature_algorithm",
+    "certificate",
+    "public_key",
+    "thumbprint",
+    "certificate_sha256",
+    "sha256",
+    "archive_sha256",
+    "modified_at",
+    "signature",
+    "metadata_signature",
+    "content_signature",
+}
+# New manifest file entries must contain only basic details + version.
+ENTRY_ALLOWED_FIELDS = [
+    "name",
+    "path",
+    "destination_path",
+    "url",
+    "version",
+    "product_version",
+    "compression",
+    "size",
+    "archive_size",
+]
+FORBIDDEN_ENTRY_FIELDS = {
+    "sha256",
+    "archive_sha256",
+    "modified_at",
+    "signature",
+    "signature_algorithm",
+    "metadata_signature",
+    "content_signature",
+    "certificate",
+    "certificate_sha256",
+    "certificate_thumbprint",
+    "public_key",
+    "metadata_version",
+    "scheme",
+}
+FORBIDDEN_TOP_FIELDS = {"schema_version", "signing", "version"}
+
+COMPRESSION_INFO = {
+    "format": "7z",
+    "method": "LZMA2",
+    "level": "7",
+    "options": "-mx=7 -mmt=4 -md=32m",
+    "layout": "per-file",
+    "rename": "archive-uses-original-filename-and-extension",
+}
 
 # Root-level repository/support files that are not payload entries.
 RESERVED_ROOT_FILES = {
@@ -90,22 +173,9 @@ RESERVED_ROOT_FILES = {
 }
 RESERVED_PREFIXES = (".github/", "scripts/")
 
-HASH_CHUNK = 1024 * 1024
-
 
 def log(message: str) -> None:
     print(message, flush=True)
-
-
-def sha256_file(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as handle:
-        while True:
-            chunk = handle.read(HASH_CHUNK)
-            if not chunk:
-                break
-            digest.update(chunk)
-    return digest.hexdigest()
 
 
 def run_git(repo: Path, args: list[str]) -> bytes:
@@ -134,23 +204,9 @@ def git_has_path(repo: Path, commit: str, rel: str) -> bool:
     return proc.returncode == 0
 
 
-def is_sig_path(rel: str) -> bool:
-    return rel.endswith(SIG_SUFFIX)
-
-
-def sig_rel_for(rel: str) -> str:
-    return rel + SIG_SUFFIX
-
-
-def payload_for_sig(rel: str) -> str:
-    return rel[: -len(SIG_SUFFIX)]
-
-
 def is_payload_path(rel: str) -> bool:
-    """True for a payload path; signatures, docs and support files ignored."""
+    """True for a payload path; docs and support files are ignored."""
     if not rel or rel.endswith("/"):
-        return False
-    if is_sig_path(rel):
         return False
     if rel in RESERVED_ROOT_FILES:
         return False
@@ -186,11 +242,7 @@ def list_changed_paths(repo: Path, base: str, head: str) -> list[tuple[str, str]
 
 def list_tracked_paths(repo: Path) -> list[str]:
     out = run_git(repo, ["ls-files", "-z"])
-    return [
-        part.decode("utf-8", errors="replace")
-        for part in out.split(b"\0")
-        if part
-    ]
+    return [part.decode("utf-8", errors="replace") for part in out.split(b"\0") if part]
 
 
 def is_lfs_pointer(path: Path) -> bool:
@@ -215,90 +267,208 @@ def ensure_real_file(repo: Path, rel: str) -> Path:
             errors="replace",
         )
         if proc.returncode != 0:
-            raise RuntimeError(
-                f"git lfs pull failed for {rel}:\n{proc.stdout.strip()}"
-            )
+            raise RuntimeError(f"git lfs pull failed for {rel}:\n{proc.stdout.strip()}")
         if is_lfs_pointer(path):
-            raise RuntimeError(
-                f"{rel} is still a Git LFS pointer after git lfs pull"
-            )
+            raise RuntimeError(f"{rel} is still a Git LFS pointer after git lfs pull")
     return path
 
 
-def find_7zip(explicit: str | None) -> str:
-    candidates: list[str] = []
-    if explicit:
-        candidates.append(explicit)
-    env_7z = os.environ.get("SEVENZIP")
-    if env_7z:
-        candidates.append(env_7z)
-    for name in ("7z", "7zz", "7za"):
-        found = shutil.which(name)
-        if found:
-            candidates.append(found)
-    for candidate in candidates:
-        if Path(candidate).is_file() or shutil.which(candidate):
-            return candidate
-    raise RuntimeError(
-        "7-Zip executable not found. Install p7zip-full or pass --sevenzip / set SEVENZIP."
-    )
+# ---------------------------------------------------------------------------
+# RSA-SHA256 verification using the embedded public certificate modulus.
+# ---------------------------------------------------------------------------
+_MODULUS = int(SIGNING_MODULUS_HEX, 16)
 
 
-def inspect_archive(sevenzip: str, archive: Path) -> dict[str, int | str]:
-    """Read archive metadata and extract once to hash the original file."""
-    with archive.open("rb") as handle:
-        signature = handle.read(len(SEVEN_ZIP_SIGNATURE))
-    if signature != SEVEN_ZIP_SIGNATURE:
-        raise RuntimeError(
-            f"{archive.name} is not a valid per-file 7z archive. "
-            "Compress it with 7z (LZMA2) and keep the original filename/extension "
-            "before uploading."
-        )
+def rsa_verify_digest(digest: bytes, signature: bytes) -> bool:
+    if len(digest) != 32 or len(signature) != RSA_SIGNATURE_SIZE:
+        return False
+    s = int.from_bytes(signature, "big")
+    if s <= 0 or s >= _MODULUS:
+        return False
+    em = pow(s, SIGNING_EXPONENT, _MODULUS).to_bytes(RSA_SIGNATURE_SIZE, "big")
+    digest_info = SHA256_DIGEST_INFO_PREFIX + digest
+    pad_len = RSA_SIGNATURE_SIZE - 3 - len(digest_info)
+    if pad_len < 8:
+        return False
+    expected = b"\x00\x01" + (b"\xff" * pad_len) + b"\x00" + digest_info
+    return hmac.compare_digest(em, expected)
 
-    archive_size = archive.stat().st_size
-    archive_sha256 = sha256_file(archive)
 
-    with tempfile.TemporaryDirectory(prefix="wsa-manifest-7z-") as tmp:
-        proc = subprocess.run(
-            [sevenzip, "x", "-y", "-bd", f"-o{tmp}", str(archive)],
-            stdout=subprocess.PIPE,
-            stderr=subprocess.STDOUT,
-            text=True,
-            errors="replace",
-        )
-        if proc.returncode != 0:
-            raise RuntimeError(
-                f"7z extraction failed for {archive}:\n{proc.stdout.strip()}"
-            )
+# ---------------------------------------------------------------------------
+# Footer parsing / verification (no extraction or decompression).
+# ---------------------------------------------------------------------------
+def read_exact_at(handle, offset: int, length: int) -> bytes:
+    handle.seek(offset)
+    data = handle.read(length)
+    if len(data) != length:
+        raise RuntimeError("unexpected end of file while reading footer")
+    return data
 
-        extracted: list[Path] = []
-        for root, _dirs, files in os.walk(tmp):
-            for name in files:
-                candidate = Path(root) / name
-                if candidate.is_symlink():
-                    raise RuntimeError(
-                        f"Archive {archive} contains a symlink; refusing to process."
-                    )
-                extracted.append(candidate)
 
-        if len(extracted) != 1:
-            raise RuntimeError(
-                f"Expected exactly one file inside {archive}, found {len(extracted)}. "
-                "Per-file payload archives must contain only the original file."
-            )
+def parse_u32(data: bytes, offset: int) -> int:
+    return struct.unpack_from("<I", data, offset)[0]
 
-        original = extracted[0]
-        size = original.stat().st_size
-        sha256 = sha256_file(original)
 
+def outer_canonical(
+    destination_path: str,
+    path: str,
+    version: str,
+    product_version: str,
+    compression: str,
+    size: int,
+) -> bytes:
+    lines = [
+        OUTER_SCHEME,
+        destination_path,
+        path,
+        version,
+        product_version,
+        compression,
+        str(size),
+    ]
+    return "\n".join(lines).encode("utf-8")
+
+
+def parse_outer_footer(path: Path) -> dict:
+    """Read the file-level signed outer footer (WSANXTF2)."""
+    size = path.stat().st_size
+    if size < len(SEVEN_ZIP_SIGNATURE) + FOOTER_TRAILER_SIZE:
+        raise RuntimeError("file is too small to contain a signed outer footer")
+    with path.open("rb") as handle:
+        head = handle.read(len(SEVEN_ZIP_SIGNATURE))
+        if head != SEVEN_ZIP_SIGNATURE:
+            raise RuntimeError("file is not a 7z container (missing 7z signature)")
+        trailer = read_exact_at(handle, size - FOOTER_TRAILER_SIZE, FOOTER_TRAILER_SIZE)
+        if trailer[8:] != WSANXTF2_MAGIC:
+            raise RuntimeError("file-level signed outer footer magic (WSANXTF2) is missing")
+        meta_len = parse_u32(trailer, 0)
+        sig_len = parse_u32(trailer, 4)
+        if not (MIN_METADATA_SIZE <= meta_len <= MAX_METADATA_SIZE):
+            raise RuntimeError(f"invalid outer metadata length {meta_len}")
+        if sig_len != RSA_SIGNATURE_SIZE:
+            raise RuntimeError(f"invalid outer file signature length {sig_len}")
+        footer_size = meta_len + sig_len + FOOTER_TRAILER_SIZE
+        if footer_size > size:
+            raise RuntimeError("outer footer length exceeds file size")
+        footer = read_exact_at(handle, size - footer_size, footer_size)
+        core_size = size - footer_size
+        if core_size < len(SEVEN_ZIP_SIGNATURE):
+            raise RuntimeError("7z archive core is empty")
+        meta_bytes = footer[:meta_len]
+        file_sig = footer[meta_len : meta_len + sig_len]
+    try:
+        metadata = json.loads(meta_bytes.decode("utf-8"))
+    except Exception as exc:
+        raise RuntimeError(f"outer metadata is not valid JSON: {exc}") from exc
+    if not isinstance(metadata, dict):
+        raise RuntimeError("outer metadata must be a JSON object")
     return {
-        "archive_size": archive_size,
-        "archive_sha256": archive_sha256,
-        "size": size,
-        "sha256": sha256,
+        "file_size": size,
+        "core_size": core_size,
+        "metadata": metadata,
+        "metadata_bytes": meta_bytes,
+        "file_signature": file_sig,
     }
 
 
+def require_meta_str(metadata: dict, key: str) -> str:
+    value = metadata.get(key)
+    if not isinstance(value, str) or not value:
+        raise RuntimeError(f"outer metadata field '{key}' must be a non-empty string")
+    return value
+
+
+def require_meta_int(metadata: dict, key: str) -> int:
+    value = metadata.get(key)
+    if isinstance(value, bool) or not isinstance(value, int) or value < 0:
+        raise RuntimeError(f"outer metadata field '{key}' must be a non-negative integer")
+    return value
+
+
+def validate_outer_metadata(metadata: dict, rel: str, destination: str) -> dict:
+    keys = set(metadata.keys())
+    forbidden = keys & FORBIDDEN_METADATA_FIELDS
+    if forbidden:
+        raise RuntimeError(
+            "outer metadata contains forbidden field(s): "
+            + ", ".join(sorted(forbidden))
+        )
+    missing = OUTER_REQUIRED_FIELDS - keys
+    if missing:
+        raise RuntimeError(
+            "outer metadata is missing field(s): " + ", ".join(sorted(missing))
+        )
+    extra = keys - OUTER_REQUIRED_FIELDS
+    if extra:
+        raise RuntimeError(
+            "outer metadata contains unexpected field(s): " + ", ".join(sorted(extra))
+        )
+    name = require_meta_str(metadata, "name")
+    if name != Path(rel).name:
+        raise RuntimeError(
+            f"outer metadata name '{name}' does not match repository file name '{Path(rel).name}'"
+        )
+    if require_meta_str(metadata, "compression") != "7z":
+        raise RuntimeError("outer metadata compression must be 7z")
+    path = require_meta_str(metadata, "path").replace("\\", "/").lstrip("/")
+    if path != rel:
+        raise RuntimeError(
+            f"outer metadata path '{path}' does not match repository path '{rel}'"
+        )
+    dest = require_meta_str(metadata, "destination_path")
+    if dest != destination:
+        raise RuntimeError(
+            f"outer metadata destination_path '{dest}' does not match manifest '{destination}'"
+        )
+    version = require_meta_str(metadata, "version")
+    product_version = require_meta_str(metadata, "product_version")
+    size = require_meta_int(metadata, "size")
+    return {
+        "name": name,
+        "path": path,
+        "destination_path": dest,
+        "version": version,
+        "product_version": product_version,
+        "compression": "7z",
+        "size": size,
+    }
+
+
+def verify_outer_container(path: Path, rel: str, destination: str) -> dict:
+    """Verify the uploaded container's file-level signature and metadata."""
+    parsed = parse_outer_footer(path)
+    fields = validate_outer_metadata(parsed["metadata"], rel, destination)
+    canonical = outer_canonical(
+        fields["destination_path"],
+        fields["path"],
+        fields["version"],
+        fields["product_version"],
+        fields["compression"],
+        fields["size"],
+    )
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        remaining = parsed["core_size"]
+        while remaining > 0:
+            chunk = handle.read(min(STREAM_CHUNK, remaining))
+            if not chunk:
+                raise RuntimeError("unexpected end of file while reading 7z core")
+            digest.update(chunk)
+            remaining -= len(chunk)
+    digest.update(canonical)
+    if not rsa_verify_digest(digest.digest(), parsed["file_signature"]):
+        raise RuntimeError("outer file RSA signature verification failed")
+    return {
+        "file_size": parsed["file_size"],
+        "core_size": parsed["core_size"],
+        "metadata": parsed["metadata"],
+        "fields": fields,
+    }
+
+
+# ---------------------------------------------------------------------------
+# Manifest helpers.
+# ---------------------------------------------------------------------------
 def uses_lfs_url(repo: Path, rel: str, old_entry: dict | None) -> bool:
     old_url = old_entry.get("url", "") if isinstance(old_entry, dict) else ""
     if "media.githubusercontent.com" in old_url:
@@ -324,203 +494,29 @@ def build_url(repo: Path, manifest: dict, rel: str, old_entry: dict | None) -> s
     return base + encoded_path
 
 
-def signing_payload(destination_path: str, metadata: dict) -> bytes:
-    """Canonical bytes signed by the local signing helper.
-
-    Must match `filesync::signing_payload` in src/wsanext.rs exactly.
-    """
-    lines = [
-        SIGNING_SCHEME,
-        str(destination_path),
-        str(metadata["path"]),
-        str(int(metadata["modified_at"])),
-        str(metadata["compression"]),
-        str(int(metadata["archive_size"])),
-        str(metadata["archive_sha256"]).lower(),
-        str(int(metadata["size"])),
-        str(metadata["sha256"]).lower(),
-    ]
-    return "\n".join(lines).encode("utf-8")
-
-
-def require_int(data: dict, key: str, positive: bool) -> int:
-    value = data.get(key)
-    if isinstance(value, bool) or not isinstance(value, int):
-        raise RuntimeError(f"Signature metadata field '{key}' must be an integer")
-    if positive and value <= 0:
-        raise RuntimeError(f"Signature metadata field '{key}' must be positive")
-    if not positive and value < 0:
-        raise RuntimeError(f"Signature metadata field '{key}' must be non-negative")
-    return value
-
-
-def require_sha256(data: dict, key: str) -> str:
-    value = str(data.get(key) or "").strip().lower()
-    if not re.fullmatch(r"[0-9a-f]{64}", value):
-        raise RuntimeError(f"Signature metadata field '{key}' is not a valid SHA-256")
-    return value
-
-
-def load_signature_metadata(repo: Path, rel: str) -> dict:
-    path = repo / sig_rel_for(rel)
-    if not path.is_file():
-        raise RuntimeError(
-            "missing .sig file (sign the compressed archive locally before uploading)"
-        )
-    try:
-        data = json.loads(path.read_text(encoding="utf-8"))
-    except Exception as exc:
-        raise RuntimeError(f"invalid signature JSON: {exc}") from exc
-    if not isinstance(data, dict):
-        raise RuntimeError("signature file must contain a JSON object")
-    if data.get("scheme") != SIGNING_SCHEME:
-        raise RuntimeError(f"signature scheme must be {SIGNING_SCHEME}")
-    if data.get("algorithm") != SIGNATURE_ALGORITHM:
-        raise RuntimeError(f"signature algorithm must be {SIGNATURE_ALGORITHM}")
-    sig_path = str(data.get("path") or "").replace("\\", "/")
-    if sig_path != rel:
-        raise RuntimeError(
-            f"signature path '{sig_path}' does not match payload path '{rel}'"
-        )
-    compression = str(data.get("compression") or "")
-    if compression != "7z":
-        raise RuntimeError("signature compression must be 7z")
-    signature = str(data.get("signature") or "")
-    if not signature:
-        raise RuntimeError("signature value is missing")
-    try:
-        raw_sig = base64.b64decode("".join(signature.split()), validate=True)
-    except Exception as exc:
-        raise RuntimeError(f"signature is not valid base64: {exc}") from exc
-    if not raw_sig:
-        raise RuntimeError("signature value is empty")
-    return {
-        "scheme": SIGNING_SCHEME,
-        "algorithm": SIGNATURE_ALGORITHM,
-        "path": rel,
-        "modified_at": require_int(data, "modified_at", positive=True),
-        "compression": compression,
-        "archive_size": require_int(data, "archive_size", positive=True),
-        "archive_sha256": require_sha256(data, "archive_sha256"),
-        "size": require_int(data, "size", positive=False),
-        "sha256": require_sha256(data, "sha256"),
-        "signature": signature,
-    }
-
-
-class SignatureVerifier:
-    """Verify RSA-SHA256 signatures using openssl and the embedded public key."""
-
-    def __init__(self) -> None:
-        self._openssl = os.environ.get("OPENSSL") or shutil.which("openssl")
-        if not self._openssl:
-            raise RuntimeError("openssl executable not found")
-        self._tmp = tempfile.TemporaryDirectory(prefix="wsa-verify-")
-        self._dir = Path(self._tmp.name)
-        self._pub = self._dir / "public.pem"
-        self._msg = self._dir / "payload.bin"
-        self._sig = self._dir / "signature.bin"
-        self._pub.write_text(SIGNING_PUBLIC_KEY_PEM, encoding="utf-8", newline="\n")
-
-    def verify(self, data: bytes, signature_b64: str) -> bool:
-        try:
-            raw = base64.b64decode("".join(signature_b64.split()), validate=True)
-        except Exception:
-            return False
-        if not raw:
-            return False
-        self._msg.write_bytes(data)
-        self._sig.write_bytes(raw)
-        proc = subprocess.run(
-            [
-                self._openssl,
-                "dgst",
-                "-sha256",
-                "-verify",
-                str(self._pub),
-                "-signature",
-                str(self._sig),
-                str(self._msg),
-            ],
-            stdout=subprocess.PIPE,
-            stderr=subprocess.STDOUT,
-            text=True,
-            errors="replace",
-        )
-        return proc.returncode == 0
-
-    def close(self) -> None:
-        self._tmp.cleanup()
-
-
 def make_entry(
     manifest: dict,
     repo: Path,
     rel: str,
-    signed: dict,
+    verified: dict,
     old_entry: dict | None,
 ) -> dict:
-    return {
-        "name": Path(rel.replace("\\", "/")).name,
+    fields = verified["fields"]
+    entry = {
+        "name": Path(rel).name,
         "path": rel,
+        "destination_path": fields["destination_path"],
         "url": build_url(repo, manifest, rel, old_entry),
-        "modified_at": int(signed["modified_at"]),
-        "compression": "7z",
-        "archive_size": int(signed["archive_size"]),
-        "archive_sha256": str(signed["archive_sha256"]).lower(),
-        "size": int(signed["size"]),
-        "sha256": str(signed["sha256"]).lower(),
-        "signature_algorithm": SIGNATURE_ALGORITHM,
-        "signature": str(signed["signature"]),
+        "version": fields["version"],
+        "product_version": fields["product_version"],
+        "compression": fields["compression"],
+        "size": int(fields["size"]),
+        "archive_size": int(verified["file_size"]),
     }
-
-
-def entry_metadata(entry: dict) -> dict:
-    return {
-        "path": str(entry["path"]),
-        "modified_at": int(entry["modified_at"]),
-        "compression": str(entry.get("compression") or "7z"),
-        "archive_size": int(entry["archive_size"]),
-        "archive_sha256": str(entry["archive_sha256"]).lower(),
-        "size": int(entry["size"]),
-        "sha256": str(entry["sha256"]).lower(),
-        "signature": str(entry["signature"]),
-    }
-
-
-def remove_sig_file(repo: Path, rel: str) -> bool:
-    path = repo / sig_rel_for(rel)
-    try:
-        path.unlink()
-        log(f"[sig] removed temporary {sig_rel_for(rel)}")
-        return True
-    except FileNotFoundError:
-        return False
-
-
-def lfs_smudge(repo: Path, rel: str, pointer: bytes, base_sha: str) -> bytes:
-    """Convert an LFS pointer blob into its real file content."""
-    fetch = subprocess.run(
-        ["git", "-C", str(repo), "lfs", "fetch", "origin", base_sha, f"--include={rel}"],
-        stdout=subprocess.PIPE,
-        stderr=subprocess.STDOUT,
-        text=True,
-        errors="replace",
-    )
-    if fetch.returncode != 0:
-        log(f"[reject] git lfs fetch for {rel}: {fetch.stdout.strip()}")
-    proc = subprocess.run(
-        ["git", "-C", str(repo), "lfs", "smudge", rel],
-        input=pointer,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-    )
-    if proc.returncode != 0:
-        stderr = proc.stderr.decode("utf-8", errors="replace").strip()
-        raise RuntimeError(f"git lfs smudge failed for {rel}: {stderr}")
-    if proc.stdout.startswith(LFS_POINTER_PREFIX):
-        raise RuntimeError(f"git lfs smudge did not resolve LFS pointer for {rel}")
-    return proc.stdout
+    for key in entry:
+        if key in FORBIDDEN_ENTRY_FIELDS:
+            raise RuntimeError(f"internal error: forbidden entry field generated: {key}")
+    return entry
 
 
 def restore_from_base(repo: Path, rel: str, base_sha: str) -> None:
@@ -550,94 +546,46 @@ def restore_from_base(repo: Path, rel: str, base_sha: str) -> None:
         log(f"[reject] deleted invalid new upload {rel}")
 
 
-def verify_sig_and_archive(
-    repo: Path,
-    rel: str,
-    destination: str,
-    verifier: SignatureVerifier,
-    sevenzip: str,
-) -> tuple[dict, dict]:
-    signed = load_signature_metadata(repo, rel)
-    canonical = signing_payload(destination, signed)
-    if not verifier.verify(canonical, signed["signature"]):
-        raise RuntimeError("RSA-SHA256 signature verification failed")
-    archive = ensure_real_file(repo, rel)
-    actual = inspect_archive(sevenzip, archive)
-    if int(signed["archive_size"]) != int(actual["archive_size"]):
-        raise RuntimeError(
-            f"Signed archive_size {signed['archive_size']} != actual {actual['archive_size']}"
-        )
-    if signed["archive_sha256"] != str(actual["archive_sha256"]).lower():
-        raise RuntimeError("Signed archive_sha256 does not match uploaded 7z file")
-    if int(signed["size"]) != int(actual["size"]):
-        raise RuntimeError(
-            f"Signed extracted size {signed['size']} != actual {actual['size']}"
-        )
-    if signed["sha256"] != str(actual["sha256"]).lower():
-        raise RuntimeError("Signed extracted sha256 does not match archive contents")
-    return signed, actual
-
-
-def verify_existing_entry(
-    repo: Path,
-    rel: str,
-    entry: dict,
-    destination: str,
-    verifier: SignatureVerifier,
-    sevenzip: str,
-) -> None:
-    signed = entry_metadata(entry)
-    canonical = signing_payload(destination, signed)
-    if not verifier.verify(canonical, signed["signature"]):
-        raise RuntimeError("existing manifest signature verification failed")
-    archive = ensure_real_file(repo, rel)
-    actual = inspect_archive(sevenzip, archive)
-    if int(signed["archive_size"]) != int(actual["archive_size"]):
-        raise RuntimeError("existing manifest archive_size mismatch")
-    if signed["archive_sha256"] != str(actual["archive_sha256"]).lower():
-        raise RuntimeError("existing manifest archive_sha256 mismatch")
-    if int(signed["size"]) != int(actual["size"]):
-        raise RuntimeError("existing manifest size mismatch")
-    if signed["sha256"] != str(actual["sha256"]).lower():
-        raise RuntimeError("existing manifest sha256 mismatch")
-
-
-def verify_manifest_signatures(
-    entries: dict[str, dict],
-    destination: str,
-    verifier: SignatureVerifier,
-) -> list[tuple[str, str]]:
-    """Verify the RSA signature of every existing manifest entry."""
-    bad: list[tuple[str, str]] = []
-    for rel, entry in entries.items():
-        try:
-            if str(entry.get("signature_algorithm") or "") != SIGNATURE_ALGORITHM:
-                raise RuntimeError("unexpected signature_algorithm")
-            signed = entry_metadata(entry)
-            canonical = signing_payload(destination, signed)
-            if not verifier.verify(canonical, signed["signature"]):
-                raise RuntimeError("RSA-SHA256 signature verification failed")
-        except Exception as exc:
-            bad.append((rel, str(exc)))
-    return bad
-
-
-def load_manifest_from_commit(repo: Path, commit: str) -> dict:
+def lfs_smudge(repo: Path, rel: str, pointer: bytes, base_sha: str) -> bytes:
+    """Convert an LFS pointer blob into its real file content."""
+    fetch = subprocess.run(
+        ["git", "-C", str(repo), "lfs", "fetch", "origin", base_sha, f"--include={rel}"],
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+        text=True,
+        errors="replace",
+    )
+    if fetch.returncode != 0:
+        log(f"[reject] git lfs fetch for {rel}: {fetch.stdout.strip()}")
     proc = subprocess.run(
-        ["git", "-C", str(repo), "show", f"{commit}:{MANIFEST_NAME}"],
+        ["git", "-C", str(repo), "lfs", "smudge", rel],
+        input=pointer,
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
     )
     if proc.returncode != 0:
         stderr = proc.stderr.decode("utf-8", errors="replace").strip()
-        raise RuntimeError(f"git show {commit[:12]}:{MANIFEST_NAME} failed: {stderr}")
-    try:
-        data = json.loads(proc.stdout.decode("utf-8"))
-    except Exception as exc:
-        raise RuntimeError(f"invalid base manifest JSON: {exc}") from exc
-    if not isinstance(data, dict) or not isinstance(data.get("files"), list):
-        raise RuntimeError("base manifest.json must be an object with a 'files' array")
-    return data
+        raise RuntimeError(f"git lfs smudge failed for {rel}: {stderr}")
+    if proc.stdout.startswith(LFS_POINTER_PREFIX):
+        raise RuntimeError(f"git lfs smudge did not resolve LFS pointer for {rel}")
+    return proc.stdout
+
+
+def parse_manifest_entries(manifest: dict) -> tuple[dict[str, dict], list[str]]:
+    files = manifest.get("files")
+    if not isinstance(files, list):
+        raise RuntimeError("manifest.json must contain a 'files' array")
+    entries: dict[str, dict] = {}
+    order: list[str] = []
+    for entry in files:
+        if not isinstance(entry, dict) or not isinstance(entry.get("path"), str):
+            raise RuntimeError("manifest.json contains an invalid file entry")
+        rel = entry["path"]
+        if rel in entries:
+            raise RuntimeError(f"Duplicate manifest path: {rel}")
+        entries[rel] = entry
+        order.append(rel)
+    return entries, order
 
 
 def serialize_manifest(manifest: dict) -> str:
@@ -649,29 +597,89 @@ def write_manifest(path: Path, content: str) -> None:
         handle.write(content)
 
 
+def build_manifest(
+    manifest: dict,
+    entries: dict[str, dict],
+    order: list[str],
+    new_paths: list[str],
+) -> dict:
+    old_order = [
+        rel
+        for rel in order
+        if rel in entries and rel not in set(new_paths)
+    ]
+    final_order = old_order + sorted(
+        [rel for rel in new_paths if rel in entries], key=lambda p: p.lower()
+    )
+    manifest_files = [entries[rel] for rel in final_order if rel in entries]
+    total_files = len(manifest_files)
+    total_bytes = sum(int(entry.get("size") or 0) for entry in manifest_files)
+    stored_bytes = sum(int(entry.get("archive_size") or 0) for entry in manifest_files)
+    top_keys = [
+        "name",
+        "channel",
+        "release_name",
+        "android_version",
+        "architecture",
+        "wsa_build",
+        "base_url",
+        "destination_path",
+        "total_files",
+        "total_bytes",
+        "stored_bytes",
+        "compression",
+    ]
+    ordered_top: dict = {}
+    for key in top_keys:
+        if key == "total_files":
+            ordered_top[key] = total_files
+        elif key == "total_bytes":
+            ordered_top[key] = total_bytes
+        elif key == "stored_bytes":
+            ordered_top[key] = stored_bytes
+        elif key == "compression":
+            ordered_top[key] = dict(COMPRESSION_INFO)
+        elif key in manifest:
+            ordered_top[key] = manifest[key]
+    for key, value in manifest.items():
+        if key in ("files",) or key in ordered_top or key in FORBIDDEN_TOP_FIELDS:
+            continue
+        ordered_top[key] = value
+    ordered_top["files"] = manifest_files
+    return ordered_top
+
+
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Verify signed payload uploads and update manifest.json."
+        description="Verify file-signed payload containers and update manifest.json."
     )
     parser.add_argument("--base", help="Base commit/ref to compare against")
     parser.add_argument("--head", default="HEAD", help="Head commit/ref (default: HEAD)")
     parser.add_argument(
         "--all",
         action="store_true",
-        help="Rebuild/verify metadata for every tracked payload archive",
+        help="Verify every tracked payload container and rebuild manifest.json",
     )
     parser.add_argument(
         "--repo",
         default=str(Path(__file__).resolve().parents[1]),
         help="Repository root (default: repository containing this script)",
     )
-    parser.add_argument("--sevenzip", help="Explicit path to 7z/7zz/7za")
     parser.add_argument(
         "--dry-run",
         action="store_true",
         help="Verify but do not write manifest.json or restore/delete files",
     )
     return parser.parse_args(argv)
+
+
+def log_verified(rel: str, entry: dict, verified: dict) -> None:
+    log(
+        f"[verify] {rel}: outer file signature OK | "
+        f"version={entry['version']} product={entry['product_version']} "
+        f"size={entry['size']} container={entry['archive_size']} "
+        f"core={verified['core_size']}"
+    )
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -686,262 +694,127 @@ def main(argv: list[str] | None = None) -> int:
     if not manifest_path.is_file():
         raise RuntimeError(f"manifest.json not found in {repo}")
 
-    original_text = manifest_path.read_text(encoding="utf-8")
+    original_text = manifest_path.read_text(encoding="utf-8-sig")
     manifest = json.loads(original_text)
-    if not isinstance(manifest, dict) or not isinstance(manifest.get("files"), list):
-        raise RuntimeError("manifest.json must be an object with a 'files' array")
+    if not isinstance(manifest, dict):
+        raise RuntimeError("manifest.json must contain a JSON object")
 
     destination = str(manifest.get("destination_path") or "/")
-    files: list[dict] = list(manifest["files"])
-    order: list[str] = []
-    entries: dict[str, dict] = {}
-    for entry in files:
-        if not isinstance(entry, dict) or "path" not in entry:
-            raise RuntimeError("manifest.json contains an invalid file entry")
-        rel = str(entry["path"])
-        if rel in entries:
-            raise RuntimeError(f"Duplicate manifest path: {rel}")
-        entries[rel] = entry
-        order.append(rel)
+    entries, order = parse_manifest_entries(manifest)
 
     removed: list[str] = []
     changed: list[tuple[str, str]] = []
     new_paths: list[str] = []
     rejected: list[tuple[str, str]] = []
-    verifier: SignatureVerifier | None = None
-    sevenzip: str | None = None
 
-    def get_verifier() -> SignatureVerifier:
-        nonlocal verifier
-        if verifier is None:
-            verifier = SignatureVerifier()
-        return verifier
-
-    def get_7zip() -> str:
-        nonlocal sevenzip
-        if sevenzip is None:
-            sevenzip = find_7zip(args.sevenzip)
-        return sevenzip
-
-    try:
-        if args.all:
-            tracked = list_tracked_paths(repo)
-            payload_tracked = [rel for rel in tracked if is_payload_path(rel)]
-            payload_set = set(payload_tracked)
-            for rel in list(order):
-                if rel not in payload_set:
+    if args.all:
+        tracked = list_tracked_paths(repo)
+        payload_tracked = sorted(rel for rel in tracked if is_payload_path(rel))
+        payload_set = set(payload_tracked)
+        for rel in list(order):
+            if rel not in payload_set:
+                entries.pop(rel, None)
+                order.remove(rel)
+                removed.append(rel)
+        mode = "all"
+        for rel in payload_tracked:
+            old_entry = entries.get(rel)
+            try:
+                real = ensure_real_file(repo, rel)
+                verified = verify_outer_container(real, rel, destination)
+            except Exception as exc:
+                raise RuntimeError(f"payload verification failed for {rel}: {exc}") from exc
+            entry = make_entry(manifest, repo, rel, verified, old_entry)
+            log_verified(rel, entry, verified)
+            if old_entry is None:
+                new_paths.append(rel)
+            entries[rel] = entry
+            changed.append(
+                (
+                    rel,
+                    f"version={entry['version']} product={entry['product_version']} "
+                    f"size={entry['size']} container={entry['archive_size']}",
+                )
+            )
+    else:
+        if not args.base:
+            raise RuntimeError("--base is required unless --all is used")
+        base_sha = resolve_commit(repo, args.base)
+        head_sha = resolve_commit(repo, args.head)
+        mode = f"{base_sha[:12]}..{head_sha[:12]}"
+        changes = list_changed_paths(repo, base_sha, head_sha)
+        process_paths: list[str] = []
+        for status, rel in changes:
+            if status == "D":
+                if rel in entries:
                     entries.pop(rel, None)
                     if rel in order:
                         order.remove(rel)
                     removed.append(rel)
-                    if not args.dry_run:
-                        remove_sig_file(repo, rel)
-            process_paths = sorted(payload_tracked)
-            mode = "all"
-            base_sha = None
-        else:
-            if not args.base:
-                raise RuntimeError("--base is required unless --all is used")
-            base_sha = resolve_commit(repo, args.base)
-            head_sha = resolve_commit(repo, args.head)
-            bad_entries = verify_manifest_signatures(entries, destination, get_verifier())
-            if bad_entries:
-                for rel, reason in bad_entries:
-                    log(f"[reject] manifest entry {rel}: {reason}")
-                base_manifest = load_manifest_from_commit(repo, base_sha)
-                base_dest = str(base_manifest.get("destination_path") or "/")
-                base_files = list(base_manifest["files"])
-                base_entries: dict[str, dict] = {}
-                base_order: list[str] = []
-                for entry in base_files:
-                    if not isinstance(entry, dict) or "path" not in entry:
-                        raise RuntimeError("base manifest.json contains an invalid entry")
-                    rel = str(entry["path"])
-                    if rel in base_entries:
-                        raise RuntimeError(f"Duplicate base manifest path: {rel}")
-                    base_entries[rel] = entry
-                    base_order.append(rel)
-                base_bad = verify_manifest_signatures(
-                    base_entries, base_dest, get_verifier()
-                )
-                if base_bad:
-                    details = "; ".join(f"{rel}: {reason}" for rel, reason in base_bad[:5])
-                    raise RuntimeError(f"base manifest signatures are invalid: {details}")
-                manifest = base_manifest
-                destination = base_dest
-                files = base_files
-                entries = base_entries
-                order = base_order
-                log("[reject] restored manifest.json entries from base commit")
-            mode = f"{base_sha[:12]}..{head_sha[:12]}"
-            changes = list_changed_paths(repo, base_sha, head_sha)
-            process_paths = []
-            for status, rel in changes:
-                if is_sig_path(rel):
-                    payload = payload_for_sig(rel)
-                    if is_payload_path(payload):
-                        if (repo / payload).is_file():
-                            process_paths.append(payload)
-                        else:
-                            if not args.dry_run:
-                                try:
-                                    (repo / rel).unlink()
-                                except FileNotFoundError:
-                                    pass
-                    continue
-                if status == "D":
-                    if rel in entries:
-                        entries.pop(rel, None)
-                        if rel in order:
-                            order.remove(rel)
-                        removed.append(rel)
-                    if not args.dry_run:
-                        remove_sig_file(repo, rel)
-                    continue
-                if not is_payload_path(rel):
-                    continue
-                if status in ("A", "M", "T", "C"):
-                    process_paths.append(rel)
-            seen: set[str] = set()
-            deduped: list[str] = []
-            for rel in process_paths:
-                if rel not in seen:
-                    seen.add(rel)
-                    deduped.append(rel)
-            process_paths = deduped
-
+                continue
+            if not is_payload_path(rel):
+                continue
+            if status in ("A", "M", "T", "C"):
+                process_paths.append(rel)
+        seen: set[str] = set()
+        deduped: list[str] = []
         for rel in process_paths:
-            rel = rel.replace("\\", "/")
+            if rel not in seen:
+                seen.add(rel)
+                deduped.append(rel)
+
+        for rel in deduped:
             old_entry = entries.get(rel)
             try:
-                if args.all and not (repo / sig_rel_for(rel)).is_file():
-                    if old_entry is None:
-                        raise RuntimeError(
-                            "no .sig file and no existing signed manifest entry"
-                        )
-                    verify_existing_entry(
-                        repo,
-                        rel,
-                        old_entry,
-                        destination,
-                        get_verifier(),
-                        get_7zip(),
-                    )
-                    continue
-                signed, _actual = verify_sig_and_archive(
-                    repo,
-                    rel,
-                    destination,
-                    get_verifier(),
-                    get_7zip(),
-                )
-                entry = make_entry(manifest, repo, rel, signed, old_entry)
+                real = ensure_real_file(repo, rel)
+                verified = verify_outer_container(real, rel, destination)
+                entry = make_entry(manifest, repo, rel, verified, old_entry)
+                log_verified(rel, entry, verified)
                 if old_entry is None:
                     new_paths.append(rel)
                 entries[rel] = entry
-                changed.append((rel, f"modified_at={entry['modified_at']}"))
-                if not args.dry_run:
-                    remove_sig_file(repo, rel)
+                changed.append(
+                    (
+                        rel,
+                        f"version={entry['version']} product={entry['product_version']} "
+                        f"size={entry['size']} container={entry['archive_size']}",
+                    )
+                )
             except Exception as exc:
                 reason = str(exc)
                 rejected.append((rel, reason))
                 log(f"[reject] {rel}: {reason}")
                 if not args.dry_run:
-                    remove_sig_file(repo, rel)
-                    if base_sha is not None:
-                        restore_from_base(repo, rel, base_sha)
-                    elif old_entry is None:
-                        try:
-                            (repo / rel).unlink()
-                        except FileNotFoundError:
-                            pass
+                    if old_entry is None:
+                        entries.pop(rel, None)
+                    restore_from_base(repo, rel, base_sha)
 
-        old_order = [
-            str(entry["path"])
-            for entry in files
-            if str(entry["path"]) in entries and str(entry["path"]) not in new_paths
-        ]
-        order = old_order + sorted(
-            [rel for rel in new_paths if rel in entries], key=lambda p: p.lower()
-        )
+    new_manifest = build_manifest(manifest, entries, order, new_paths)
+    new_text = serialize_manifest(new_manifest)
+    manifest_changed = new_text != original_text
 
-        signing_info = {
-            "scheme": SIGNING_SCHEME,
-            "algorithm": SIGNATURE_ALGORITHM,
-            "certificate_sha256": SIGNING_CERT_SHA256,
-        }
-        manifest_files = [entries[rel] for rel in order if rel in entries]
-        top_keys = [
-            "schema_version",
-            "name",
-            "channel",
-            "release_name",
-            "android_version",
-            "architecture",
-            "wsa_build",
-            "base_url",
-            "destination_path",
-            "total_files",
-            "total_bytes",
-            "stored_bytes",
-            "compression",
-        ]
-        ordered_top: dict = {}
-        for key in top_keys:
-            if key == "schema_version":
-                ordered_top[key] = 2
-            elif key == "name":
-                if key in manifest:
-                    ordered_top[key] = manifest[key]
-                ordered_top["signing"] = signing_info
-            elif key in manifest:
-                ordered_top[key] = manifest[key]
-        if "signing" not in ordered_top:
-            ordered_top["signing"] = signing_info
-        for key, value in manifest.items():
-            if key in ("version", "files", "signing") or key in ordered_top:
-                continue
-            ordered_top[key] = value
-        ordered_top["files"] = manifest_files
-        ordered_top["total_files"] = len(manifest_files)
-        ordered_top["total_bytes"] = sum(
-            int(entry.get("size", 0)) for entry in manifest_files
-        )
-        ordered_top["stored_bytes"] = sum(
-            int(entry.get("archive_size", 0)) for entry in manifest_files
-        )
-        manifest = ordered_top
-
-        new_text = serialize_manifest(manifest)
-        manifest_changed = new_text != original_text
-        if manifest_changed and not args.dry_run:
+    if args.dry_run:
+        log("Dry run: manifest.json and files were not modified.")
+    else:
+        if manifest_changed:
             write_manifest(manifest_path, new_text)
-
+        for rel, detail in changed:
+            log(f"Updated: {rel} | {detail}")
         for rel in removed:
             log(f"Removed: {rel}")
-        for rel, detail in changed:
-            entry = entries[rel]
-            log(
-                f"Updated: {rel} | {detail} | archive {entry['archive_size']} bytes | "
-                f"file {entry['size']} bytes | sha256 {entry['sha256']}"
-            )
         if rejected:
             log(f"Rejected {len(rejected)} invalid upload(s); previous state restored.")
-        log(
-            f"Manifest: {manifest['total_files']} files, "
-            f"total_bytes={manifest['total_bytes']}, "
-            f"stored_bytes={manifest['stored_bytes']} ({mode})"
-        )
-        if args.dry_run:
-            log("Dry run: manifest.json and files were not modified.")
-        elif manifest_changed or changed or rejected or removed:
+        if manifest_changed or changed or rejected or removed:
             log("manifest.json/repository state updated.")
         else:
             log("manifest.json is already up to date.")
-        return 0
-    finally:
-        if verifier is not None:
-            verifier.close()
+
+    log(
+        f"Manifest: {new_manifest['total_files']} files, "
+        f"total_bytes={new_manifest['total_bytes']}, "
+        f"stored_bytes={new_manifest['stored_bytes']} ({mode})"
+    )
+    return 0
 
 
 if __name__ == "__main__":

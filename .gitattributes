@@ -1,3 +1,2 @@
 * -text
-product.vhdx filter=lfs diff=lfs merge=lfs -text
-system.vhdx filter=lfs diff=lfs merge=lfs -text
+*.vhdx filter=lfs diff=lfs merge=lfs -text
