@@ -9,7 +9,7 @@
   "destination_path": "/",
   "total_files": 191,
   "total_bytes": 3922784784,
-  "stored_bytes": 1211938857,
+  "stored_bytes": 1211952634,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -501,15 +501,13 @@
     {
       "name": "msdia140.dll",
       "path": "amd64/msdia140.dll",
+      "destination_path": "/",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/amd64/msdia140.dll",
-      "modified_at": 1798056898,
+      "version": "1.2",
+      "product_version": "2407.40000.4.0",
       "compression": "7z",
-      "archive_size": 584489,
-      "archive_sha256": "ff5d8b6a75c862a5874fe1369ae15fd42a3197e665eb7711e86204c4a1cfcd80",
       "size": 1745296,
-      "sha256": "4ce86cf7f9f142ce94f11b8cb7d795b7b9eeaa64a24df0fa8c9a5fc3a8f26570",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "b5zZ8S6OiyuI95pVTzEehS/lRRZSzj7avIDDN/Ayo9xSzfQJNp8qlyNu+ZsB2skLqwWAQsawuIZnFEP4Lfg7mKoSRkQOZoCqu7M/kwu5xMzYeBJaoRjFFAbqw4yFw4HYNMT+EPleQIJ4+7ebFvaDy0ToaiTtjgzpELRFo0uZEhwvk+gTT44yclkePd1omEqcGdym58hxnEv6+8hirvBe8xpy4R1UWDflspbFZ3vdSKraU5sJ3rFDLrq6XKRdJzvSr3OECpN6zdXg0e1tUA1Y9x6Uy/yy0cn6Iyvx5hy/Hv6qvB3dfPiTu+XuBAq0rypBbPgaKWV0iQWxeYxzcy48kksMQaH+bRbWezR1dT7wWly1tEWulTD3GLze59agcbn8RonrcyPz3yORzGneNKVnTt85FSTURgX+IMcpBF2/GRb9ArDXzAvb2/4JRkgR9BV1HDmo0tkYk6HwZzlGNPy04k/CARUIqez/OIrNEcEbVpJTCjl363Kzgpd4oKo+wiyv"
+      "archive_size": 598266
     },
     {
       "name": "msvcp140.dll",
