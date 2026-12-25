@@ -7,9 +7,9 @@
   "wsa_build": "2407.40000.4.0",
   "base_url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/",
   "destination_path": "/",
-  "total_files": 191,
-  "total_bytes": 3922785310,
-  "stored_bytes": 1212027091,
+  "total_files": 192,
+  "total_bytes": 3927896094,
+  "stored_bytes": 1213185688,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -2423,6 +2423,17 @@
       "sha256": "3c0c3502a182c7710f93f20501bfc7e465c079e0cd802c8bf674128a66a00d66",
       "signature_algorithm": "RSA-SHA256",
       "signature": "hWPs4QLb0H9haQM4ZxtScgSMMaVgOYfMnYlDpqA8L6Ud2cydmYgVtfy/hLhsRWL/5rHNz1oDt0+LjZ/wtu9lwWyvfx0aOZUEcPkprDb5E0DWq/0WXUtcTe/eXcrNSg8cP+oi6RJ0rbMHcuiNr9exgrt1khaa621HRr9KskdMTfBqy9t4uWV8kcOWb7yq/1O2qzzq3afVuUlAzHnlDLONLY1yEP2gCcLUDJQ0oJiVOwvczZaZdTyFZsqxozrDWvZ48xIG4F54ieSnULRla6eCVPrXHzgBkt+s6S42sBvIulFH2wZ8U/SsTp0iOoAIh/XPcrJlDDW1UwympfkNi4bMMgvhfpu5fjBhTGyRnSWm4pVti9/Dk3JIID+kgMk0OKOs3uIUbHC/00IVnokDGPZ2zfJS5CXsFuEYXcnwKVERRCgR7lvK+wAM4HBL6Ab9W8gy2vQX5x81CrJGp2EnA2l5Vgig0ogt1hG+decjldNhG4VRxjfhn1eYZPz/in73u1LT"
+    },
+    {
+      "name": "WsaClient.exe",
+      "path": "WsaClient.exe",
+      "destination_path": "/",
+      "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WsaClient.exe",
+      "version": "1.2",
+      "product_version": "2407.40000.4.0",
+      "compression": "7z",
+      "size": 5110784,
+      "archive_size": 1158597
     }
   ]
 }
