@@ -9,7 +9,7 @@
   "destination_path": "/",
   "total_files": 191,
   "total_bytes": 3922784784,
-  "stored_bytes": 1211957101,
+  "stored_bytes": 1211958142,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -22,15 +22,13 @@
     {
       "name": "appcompatdb.json",
       "path": "appcompatdb.json",
+      "destination_path": "/",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/appcompatdb.json",
-      "modified_at": 1798056898,
+      "version": "1.2",
+      "product_version": "2407.40000.4.0",
       "compression": "7z",
-      "archive_size": 188,
-      "archive_sha256": "5654ff6cbf7e0dcfb24387962d0e054e971f652915ce46a2cabb579848d6dcf1",
       "size": 46,
-      "sha256": "9a58d7d719c65aef29999ebfcfbc3e571591a2cd243a3073e7bd6894885e5e31",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "nKMI2uPl7mPXvDAaOafGV9fcJFcEiXYWV0CFn2NgWeH19uk0jt5Ou0wBtASjZJ5O/HQMf5lNuYoTX7inWPoGtgAbdkzEPbjO5KjJ/0gCwf38sc8oUYrqLKG3pxv0/DK1drc1vRVvLcV5ppHndKlVU8HdXYHeAdSHSwjc9KhbeUTMLnmFrGjGnVJQyeXGEnctrI+ffgFQhrLPpxI2uAadcYHAJhhX44dvwtOTFhVLlPd5KtwZisynlABbmMxHEIOVQbNLDqrN2o/MwwNGkPgYsavyKm+9K/gPw8Mh0dUFVGHBBTnG6ZpZ9Gi3vhL7TcDnQlucedy6HHBDaUmOV2ObZYxvtKTuVbhGOTFY0wQ+ZiRwbZlPpBx3wJZpkrAaxJmMXd8+fgjiOmxmygn23i8BZwr1W6K2PL+JjF/nWV6SU5WOx/uYEjEBWhB25eMV7rPhoLQ31JV9LBf5RvVW6tBnpGFgGegzDAvCQlcXDyXqaBkqYA11k5C2Pb/DOyCyiV7P"
+      "archive_size": 1229
     },
     {
       "name": "appcompatdb_schema.json",
