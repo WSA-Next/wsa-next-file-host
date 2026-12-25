@@ -469,13 +469,22 @@ def verify_outer_container(path: Path, rel: str, destination: str) -> dict:
 # ---------------------------------------------------------------------------
 # Manifest helpers.
 # ---------------------------------------------------------------------------
-def uses_lfs_url(repo: Path, rel: str, old_entry: dict | None) -> bool:
+def uses_lfs_url(repo: Path, rel: str, old_entry: dict | None = None) -> bool:
+    """True when the committed repository blob is a Git LFS pointer.
+
+    Checking the actual blob avoids guessing from .gitattributes: a path can
+    match an LFS rule while still being stored as a regular Git blob (for
+    example a small pre-existing file that has not been converted yet).
+    """
+    proc = subprocess.run(
+        ["git", "-C", str(repo), "cat-file", "blob", f"HEAD:{rel}"],
+        stdout=subprocess.PIPE,
+        stderr=subprocess.DEVNULL,
+    )
+    if proc.returncode == 0:
+        return proc.stdout.startswith(LFS_POINTER_PREFIX)
     old_url = old_entry.get("url", "") if isinstance(old_entry, dict) else ""
-    if "media.githubusercontent.com" in old_url:
-        return True
-    out = run_git(repo, ["check-attr", "filter", "--", rel])
-    line = out.decode("utf-8", errors="replace").strip()
-    return line.endswith("filter: lfs")
+    return "media.githubusercontent.com" in old_url
 
 
 def build_url(repo: Path, manifest: dict, rel: str, old_entry: dict | None) -> str:
@@ -595,6 +604,23 @@ def serialize_manifest(manifest: dict) -> str:
 def write_manifest(path: Path, content: str) -> None:
     with path.open("w", encoding="utf-8", newline="\n") as handle:
         handle.write(content)
+
+
+def refresh_entry_urls(
+    repo: Path,
+    manifest: dict,
+    entries: dict[str, dict],
+    skip: set[str],
+) -> None:
+    """Keep every manifest URL aligned with how the blob is stored (Git vs LFS)."""
+    for rel, entry in entries.items():
+        if rel in skip or not isinstance(entry, dict):
+            continue
+        new_url = build_url(repo, manifest, rel, entry)
+        old_url = entry.get("url")
+        if old_url != new_url:
+            entry["url"] = new_url
+            log(f"[url] {rel}: {old_url} -> {new_url}")
 
 
 def build_manifest(
@@ -789,6 +815,12 @@ def main(argv: list[str] | None = None) -> int:
                         entries.pop(rel, None)
                     restore_from_base(repo, rel, base_sha)
 
+    refresh_entry_urls(
+        repo,
+        manifest,
+        entries,
+        {rel for rel, _ in rejected},
+    )
     new_manifest = build_manifest(manifest, entries, order, new_paths)
     new_text = serialize_manifest(new_manifest)
     manifest_changed = new_text != original_text
