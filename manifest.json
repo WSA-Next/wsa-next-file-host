@@ -9,7 +9,7 @@
   "destination_path": "/",
   "total_files": 191,
   "total_bytes": 3922784784,
-  "stored_bytes": 1211968482,
+  "stored_bytes": 1211969556,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -66,15 +66,13 @@
     {
       "name": "delegatedWebFeatures_WSA.sccd",
       "path": "delegatedWebFeatures_WSA.sccd",
+      "destination_path": "/",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/delegatedWebFeatures_WSA.sccd",
-      "modified_at": 1798056898,
+      "version": "1.2",
+      "product_version": "2407.40000.4.0",
       "compression": "7z",
-      "archive_size": 9873,
-      "archive_sha256": "dbaa2ff45d505525ca2cd5d9e300788311b2280dd66e4e0a809e443e6628bdb7",
       "size": 16807,
-      "sha256": "16431ed869fc51a7f6afd3186620b0deadfbe4a8fe1085293bac778799c79975",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "iQqp7Oa3rRYQQwXqhd1wGfEVKfcmoNy2qmffAsbMGNee0cfVlcWLUykNMjJJOy19MEqlxjQQkn7Di2liv6mpTBrBg+hU/n/BuI4fl+S5tTZyISRIs0fxuC6oamQ2hcSgnij8DAuwwtGq1RujCZr9b+Tfbrwnsa/q0UYW9De25zELLkVxONuKQOhtDJNr0gQMiPhm/b1pq5uA+bmQtzb/eULXakqVlc0APuH9ebokdy+6kDdTAKG/2PGE2IPaEKgZDjFTv2RPLe3zuqfDgahS7MMmbIXm+WqQ/arcutiJkP1qa7vUpAEqEK1wUvz/4ByweZWYnPkyBQc/al6Fd1sIVzbKxkNLC828zuUjPNy0BmcwM4Ex737JxP3h+fyd9AkM4UMwIJ9mxwgZLveuazTpxK5ZX58QqHMhKnFY3EaexcJ4wYZKTCOGrPrbJZBg2MOxyXhLOHfrMAeqqalfs3PQHBcvDP9dXnRjkOtC5gQS94KTsCPLdgQ0uJuiC0OsjOtR"
+      "archive_size": 10947
     },
     {
       "name": "Dia2Lib.dll",
