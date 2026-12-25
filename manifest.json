@@ -122,287 +122,177 @@
       "name": "libEGL.dll",
       "path": "libEGL.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/libEGL.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 87071,
-      "archive_sha256": "1c122c5c17b1e586ddd7505608bf26f1589379a2a3d578eb29b832c55f802825",
       "size": 210432,
-      "sha256": "6be8cd4a2165b7e16782f9e70fd60a9645194cebfbd5fb343294815a49ddafb0",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "uMv9gAKv450Q7wqMDkCIDo7VABtEBNNwrWjb7Uzm4CYtLIx63lP5nlbBQTa7unHTRQBSk6lqAbB7kK6FbL4b0QlA7Vmm3h1Z1QHVEmh4OzN+9Hq/W8DxUi8Av1L1PZLaoy5NWF1L8qyBSu+UkIaoqcKm+Kdwz9+2O6EBbgGszuyajW2nW/tmcRE9NXfvkht4iuYNDXaDoCW6/BLwUO/KogvSmSp8e2lzspNGaaZePY2WAq0ucuhfmrmX/Vz8jmgrbiOgzZG+8RIOnpKghKLLoiB9yDl7BIOjSkcEG2514IgtWURzatOOl/PhL1aZrJOTOa/44fg6j/MIPyttiwT8rkebB3Cf9cTjSu4QEqdEIPSWw5abFa22d6FQE1Fr52FluxlY+Tc6GsLjJbDOsUsqaoMKlGoclv+BZ88pVZNjMK82AocxKf4cHkAkCA/uGml2eTwLLCugwbLjK33YdQWeCSDS5nizSSf59vJ2JK6QSkR6QjRr7KGgm1EXkidqDFSC"
+      "archive_size": 87071
     },
     {
       "name": "libGLESv2.dll",
       "path": "libGLESv2.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/libGLESv2.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 1179613,
-      "archive_sha256": "ff4c8e2fc550ca2d01cb95e7c715e85d4e9ee2b7cc8c7317716897dd264e053f",
       "size": 4237824,
-      "sha256": "06715a0b54a9eb80947c14cbb8dbddcf47049fc42aca3a1e8778caaa32d17477",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "AgaD2LRsrz5YqKPga8c8EYuNw6c2pyaqLHq5hhJaFK1ia+cgZJ8eZJbtap9IhjO1zeY1GFoQb1d4O62tmHurwimPkCQgo3bj2e3Sy0yCprem6Iz/CGPI621/QHI1SNPJlK+PYEqVuBgZxHdAN4iawqFaUdYVq7emV6qIdBIo81X1Exi29e1dSPwHzTgLT4pF5E2aZXFy34O75C1rkKS5MU+xaGRtF7E2p3gntGSTectPhE/NfHeOUiphRxDPoIeJs1zUnPnNuJ2TLL6nWAX7Q6ug+tcCb1s6kSlyjly/15I6LX7ibWwicU9XRBW4M73BjsfQIjT9K3FMyjVNka6FY9SWvRJPebYIvLg7s12EFwbWzazJHvw5bBVmTmBovuE9Wz8L4p1MarBjsPG/GY3K6OazzDFufJ04bSkN1WBqlmkRjWg+s1/0CW8Rpovo/TmojbHaRQgrmWzuPkf1MD92KPx2ZMA8qkDa1Xt/DXaBM8VyfVzmrMcOMftV7iQKN360"
+      "archive_size": 1179613
     },
     {
       "name": "lxutil.dll",
       "path": "lxutil.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/lxutil.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 20801,
-      "archive_sha256": "0f3f4989c79cbea20fa561bafd24d1e96f56b9ecb330f28fcf85ae70bd5ba8f3",
       "size": 65536,
-      "sha256": "272a21164dca3b29f1072133859a9c7be6abddc5503056496dbc427558cb50bf",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "TV9KNUxY7kiXCzki7oN/+vmAo1MrvpsqA47DARY0TaAGImPlx0CrgE6y2+7+VHQBEK7r+TZE4WMcusrgaU5/rcdoqwX7IeSt4hjtOpZqn/DPO/hNeHWtj2gzey33xt9W5C9JNeDQ9I6pzICPFV0YqrjcPtTi3mB06m3cRZGogppoeOC0p8hnfSnqosO66R8y9wcPvi5DkLJ76Re6vuDw8vyCwSq6G9/0sp0zY9avuWalclGNetmPDnnoAU22GMuVuVfrCfitKlFIhdgYWp0sz+dm44d3PHVTTFksLkLHdWH5W9z3NN8IxagzmsfjedvJnBPCyCJ0fK7SYeW9h57T7aMxkIHe19FaXycdDvWkK3cuNGONMr2EaCtMAkrDq+3r5p2KfVmjUFknqFTMhedgYD/QV7xi3vHuTrTieaS71HpuVqbARa3uFpf6U5W+0OLF9k8vwHFYxyruZuzkGOdWshkhqx7svMsS6MxVC4Db40S7c7mlBBM6MYbtmyGxfNif"
+      "archive_size": 20801
     },
     {
       "name": "metadata.vhdx",
       "path": "metadata.vhdx",
       "url": "https://media.githubusercontent.com/media/WSA-Next/wsa-next-file-host/main/metadata.vhdx?download=1",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 12987,
-      "archive_sha256": "0c52743bf840a276c281004252f506e6ad9764291884d67860b364eeca26acb4",
       "size": 34603008,
-      "sha256": "ee0fee98d396ea0376bcaf50bd0d08c468402cd3a9a070695481da7f2f29a5a2",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "lXbVZE7aL8DIq6c560u0updzIVcJpD5UJ1oaBeztvy9y25+0xMz+HVwijkuBuZzgKFxZywrbh+QxDoSjaPBtLZ58HIEOj+2iQZ9cZS9TaUYVLKpoKsgcjpJR+VSw+R97NT1V3KwLVDcPmalbDvK5lGAhpUeZWPdfJKg0u2OgFWJ1NdD8XdqKQcuOx0pb4H82eJ0LtI94bADaUcz1+8JfoUsgvpwC/IwTvdpkCKM4BB/Xb46LuS3ToALIbPScdXtfdWAgLWPfIPeA/EmDDq3yMaxgHkaNA+ohCpC8j6DtAIlQF2B8AUfGNdxOFO1jygthhF6X5g0IN9lhp5NoEHKc33kCB/5pLCURyn2Cvt/t19kN0qLkZ+vxzmmrSAaNYJVZ+G8rfv3+Z+yEcZ17PQ9rbbhtlhfDRS+zBnaXrywGHavgcvF8UqqtiIvw79gcclbXa/Ask/GVco5IJS7A0vA+s7DkaFtzQ7feJm5VOXPkK2ive9BKQAy0wCEgyxthups6"
+      "archive_size": 12987
     },
     {
       "name": "Microsoft.UI.Xaml.2.8_x64.appx",
       "path": "Microsoft.UI.Xaml.2.8_x64.appx",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Microsoft.UI.Xaml.2.8_x64.appx",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 4909048,
-      "archive_sha256": "5c59a243e085893226c81de2b0094a108487d15e5645874d9b1e9ff75cd0bece",
       "size": 4932370,
-      "sha256": "2e7c2397d95f415ff97e26e3a63d52be4c2e4be3f885517e522b8e94e37b4fe2",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "ZnvIBu2IZZHY/Kc9apY3Rmnp2e4K7VByNxFcv1t0pHQ0ZzAlUVpGiK38Cmft0Uj0wf+hbeAH0NgPCKMmGUR2CLvfBH32pzNJ0bZ+O6gYbyxo/ZNwlZG1Y1dtcgFiyPxm+ABY9Ue41vFbfsNxjwgzTVSbdEtKA81QQ5D7UJOlBQoID1/GMzLRcOlBnn/5qcwpjOYx8+eQgtG9JSfECO1DVT9v7X8Cw4VTCa+88nLNTPHZLqIdqHCwZukMhBDq9n8EeENZ7SrweUiG7gh34U/Kxy5rSOzSVPEoE+KN2cnEMAo/DL8tod9e81Lh/LSlUy0z88w9KzPX4/GwGYHi4M2yq4Ux3Gg3mh2NEIa3ChwqdNnaqYIKzL18uA8/Bew30VYBYFUv1HtX5AG4VJTfc4A6pXy3ptG75jZkXz0cp3A5pv3bTitOw6s2pHrFQf/JFwdXFYKVnBtp2wLuU3+nHDh0rcXzfcWVR0/OBp/+5VvyQOn9cj11f+p/Viq7yTZdvixA"
+      "archive_size": 4909048
     },
     {
       "name": "Microsoft.UI.Xaml.winmd",
       "path": "Microsoft.UI.Xaml.winmd",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Microsoft.UI.Xaml.winmd",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 70291,
-      "archive_sha256": "806368c50cb7dcb2de6c32a628706572cb5a51dcae3ab0a95ade31a8ad5b1552",
       "size": 295824,
-      "sha256": "90c873456a9573cd5d8e766170368755ab7a93c3cc0cda064e1e9d8e1c3e4211",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "XI/vCAvZNhgujeXDdAQxLZlfaNGmUorGJ5F2s3FyHzQ7HTUoHczoNL0hpnQSRf2CJzYcSL0ZxmeQUhMmOEVTk7QU5QwSQht/2g5CbXC3iqWkDK/cDx2TixKR90Yj8T7a5YgJ/ur+6h/63JXffPt/r+Zi+xqbspSWBLngu3fBJYedLezns0odRHbiHINBDN5dEldW3CPVCu/DYliPlvEZRNCaofPYQR8RuAPZ7yaX6kILoxli6f6McuA8h6NZvTle+zD9qww3isayEiMqveIhztt5+1yr+fffW0RroHtUGqFw+Ju3y8ZiHITHOOi80iNvhyu/9kU2iqfbWZMZOuecOrf9AKIWms6vYC2LgrOS5bjv1SCAc/ECkPNcTfPMn1frOeQCbQpLqemvnlmXdb6dPwhoR5Lb0Mx5plpoDtiuOV9kBAXvAmM01fSV+DphHu/4j7tFY8Wj3o3gMLODbTGLllBgxmA9mPPDF6J7lG2Z6ie75115BweBXqMuH4u3iCBt"
+      "archive_size": 70291
     },
     {
       "name": "Microsoft.VCLibs.140.00.UWPDesktop_x64.appx",
       "path": "Microsoft.VCLibs.140.00.UWPDesktop_x64.appx",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Microsoft.VCLibs.140.00.UWPDesktop_x64.appx",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 6748665,
-      "archive_sha256": "09d0a8a66ac3e90a08da9ff7a1c47159067a34b45c33bef5008d586e4fdeafb3",
       "size": 6757465,
-      "sha256": "077a3d1a5d0622bd3004dca85f5e192d6e98ec79b83d4aa06766759ea6c09c3d",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "kieAHDpQGU/J50PbQQ7uZdg4aEqmYAPgsIvs/EVg0afcWrdAdGAHQrMVJN0yklIuEs+VPvV6p4F7FGG3fL1OB8ym4sQzqJ96zhT7gjb+l+KP2LF0+/G4VDaSMPLFqwWHVle+CPUv05ygnE7NKTJajS5lJV2cA4QQJbc0HFyoZRyLLtuu3vZDIlruv1XbRRjXTT/j7YPEqpoSNX8Dm0tRIoCKaoK4zJ7VQjuFST4pjQ2w8rLv0oIqNuJU48R5PLLDAGRJh4VfnTlIVpFOpF/HAzytuCB5tZp7PlaMvVUEuj/LFTvejLv4ZFRPl3owWFUfoS7k+EmMAmruj54IgTqLXNZFjt/bpswYfIEB+wwaE7Uzn2nKpMFuOFExJoPEVg8Q1z0WSrci1GxorGuF9bRaVwcpygcZS37Ggvn/WMHYYoWntrMnqBhYJIidX57lhtRLDcL+GzPAqJ1sT3oYjd72j788Pvzb3Afyqa8F4sdHPJ0QdpyLYqKR66tFQ9y4dOuT"
+      "archive_size": 6748665
     },
     {
       "name": "Microsoft.VCLibs.140.00_x64.appx",
       "path": "Microsoft.VCLibs.140.00_x64.appx",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Microsoft.VCLibs.140.00_x64.appx",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 895182,
-      "archive_sha256": "240a3cc38d55405cb5f5d8289c532aae60ddaa8b53020a1022b543cfe6dcc3eb",
       "size": 896581,
-      "sha256": "9c17b521f9d690a1f504da5108ed6eec5669eb3a8fd1331eef43e40d84e74283",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "X4UXMHo67Nfz+0OoILnXRk7L4yZVxnSsdNgXAVdv1qZ0uI9lcAVprJ5AaJwUbwLpifKV6HsinH2q1vXmnS3Vas47s0KVYkTUhWRnJl3zGLFP3v1HocsjSvwkAWCZVJrawkscsG3YtrZQewH4GKTifbFa2C9sKfGyKEwvD6zQvsG+yATZ8mcZHhTZlGTHd3xW3FoaLAs80xdOERTcmzdMGNF8RP/eE7JJqY8kC8n5MB1DQjwkXdTwdOMzpE08eDjQRXETPOrBBM0qVZIt8i4GVkXU3seSw1GoHG4ksqhgjWvbBEI3KIDhbaA4o+qWW3iD2a6saKs+mUw6Bd4XU4ljVa4pSlHb9AWcDy8F/nIcGsIn+UphcZtbqXajXsN0deozYqZvYlwNlAe8bM9P20Mvc23DReY86upgiS505phtizKY5P07JpPaqBrXXyhqUO+x8IRLSb9xX/0Sq9PeMdDodLDvx2GXoD+gk9B63axYMYL65rjwYyO6t9+viUhNzDlB"
+      "archive_size": 895182
     },
     {
       "name": "Microsoft.Web.WebView2.Core.dll",
       "path": "Microsoft.Web.WebView2.Core.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Microsoft.Web.WebView2.Core.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 123319,
-      "archive_sha256": "5d5adef7c27d772ba2f228c5325b496192bea62e5766d2e0dd9e98f4319c2a4f",
       "size": 551368,
-      "sha256": "06708678c7cf54c94decc71ff0a3f5950b06f782acdabc0949bf6d3304119068",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "WBCEfCPwXPhgT+rQOCV8ax8Go9dMH5SRyEEPfC2fWpy7L36Zoh2SRnW3Tjp21hzeHnnIXNxQcyCgZ/dwK73JDGcaqDH+OQ3i3hmcIobxDD2sML/SYCk58hrGxmDZYvE6ApSmiDMp39hnfJVZX/4FtoK389Fm+mBOJ8afhgWGKoM5vHZeLhPtDOIVzixJoWC/PGsSgusFsNeQsXy9YNHiW8+G/ci+cjkqL0TnPreHAKUJhsqCSumY69V5vqgr0eZf0gRAbfmG8DRv5F3SIw6w9v+WqVboCYa2AKjElcNheEeNgsM2DTnTvh30O2m5Et+lFHlxrsWHPUmpIZSk9JMdufCcghDBnz3ukwKHriFwRvjgMCKr5bpnnE0tn8Th2vJPej/3/rGrTYRHX02raR+vwD+9vIeLu9mzxNyeRYbX6OWtE5R2Vqam+7emW1q0Xadh6L5ewm1gJWlT3EQdTi4dgH8ZW3ASTkBlocMeTMgujCCyn5IZdeK2SU2d4IYbLW3O"
+      "archive_size": 123319
     },
     {
       "name": "Microsoft.Web.WebView2.Core.winmd",
       "path": "Microsoft.Web.WebView2.Core.winmd",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Microsoft.Web.WebView2.Core.winmd",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 30550,
-      "archive_sha256": "258bbcb4535957d20bd444c4b000eee3de2f0aead3eac99984fd4d53b7405f17",
       "size": 98232,
-      "sha256": "29474f749c57a93f752acb7d57949c2cede293ca1cfe3d51a420875cb9bba5c0",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "GQowYl4oDa7H0fMTPH6OWn3gk6hs2ErwpMrFVvsIj/Ko2K9th03VEFBw3XMq0oghNYFWQjZ6Fv6b7kv6s9uqs206KljV7Eq2pMzH4w6bD4A0bcKGOje6SjqWgqWrCwuzq/u3bPeb1Ok/odwwKOhw+9xWeEH1ZXVfHVLeec5CflXh+9uhJIQfsf6ElP3pff7lq0VntNKf48AucK6Pq4h/QPxmR5Z6n8ZnrjEfnhqM1H/m1FlzUnNeNqZcsPKMkfYy57EiBdikrJmKDsz2dmFQCeVCzDYAK8Y99cC+yaQKws84K0nnZQliG/DS55lnSG9r3dOWsUplbVYp34ku3to49uBXVz+VX8Yo3KzbooUgn8OeWqE62T04V2nka6ABG37AsgjQTZOm1TE2WvzLfibuwVynWkNjVlKiXVTV/jJNDF8x2stAJpgmIej1lbgRE3EDBkLxJ4PqGRBR5cowKPRkYY0/DMgQ4u2GynbndrLN6NdN0Tria9QX0iFrHDK+2E+w"
+      "archive_size": 30550
     },
     {
       "name": "product.vhdx",
       "path": "product.vhdx",
       "url": "https://media.githubusercontent.com/media/WSA-Next/wsa-next-file-host/main/product.vhdx?download=1",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 621530717,
-      "archive_sha256": "d942da6ca965a715c9eaf1a33e200d313a5729a594d992282b09626827a72ee1",
       "size": 2071986176,
-      "sha256": "b6f4fd84c77e4a0a380ed301edefdabb7c83c85f628ed09ed7a38aae8666ee1d",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "FEdZSjv3CdjLas21vuwGix0UOuYx98fAndqMzojLCSmAX4eJlVg8Fl9xMNjz+oYsGRf+P7zk7e/WFp7SPl/xKh+65GAitxfwbq8AS/82zB01vdpezaV59dS8fgfjii1IBkuYVX5knxOlC1FAC7ZKXT7Ox0Di2qeowPEjXFJYqXJVf5j35tEk4vrKbWyp9rhEZvWsPRU+Qhe80v+HhQAy8+cOOylky2C0QI2ZwwV2YojkMI1XBOhY/oTBb5Wr/xyChWlc8dzqYChIrEP+qffzhOcKoqPscYEZyumjIj/MUsVgdWr6+dq9Ly0bX+rPVDLYvaK/BLDXUHmzdqYmuNzhVxEEFx1ltlSyRf9xaWeG/f+J1ebBZjz0S8aymk6BYd+c+U4nEJuwH5oT8skl5nKQv8Cy1GuJBLiQmhtBrDOkmaA3IksaAukjwenoD6aB1/+/Q71AmNbaNhhMx7TU9ufzFA54FGdS2QkdGEZ10DA8rWnou9NbikCsVrNQvOdx6LF+"
+      "archive_size": 621530717
     },
     {
       "name": "Registry.dat",
       "path": "Registry.dat",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Registry.dat",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 673,
-      "archive_sha256": "7b856f1564832a3afe02fb246e0b3ceef08372f744e9ae36fd56f13947c0e21b",
       "size": 8192,
-      "sha256": "11769423ab30a8d1fa2f6e9edc0106e85acbf86b06cca6de612e9c4586d2f5df",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "hKEKWJOaDhBFE5XPM87+qrqahemPSfm1s+CNBocC/ejnPHoFhTfD7txNtNEhG/jedVP43qCmdTpNuXXDDCL8rFleAzlafPTU7+ZJe5kAlctOzpakXa5x/BXGX7tUeA7mku1nWHVPsfNTEAXmkFs/xpvaZK0vDp7afWrG6cS1JsU5rNJ/OEheksQusvO+VdljmeusSlCCy/Sew4KgjHUTtYgr3+8GIFR2jC7K5H77oSXzK642EvVKxOwhORun2jxvVWBfpeM9hClwBN3FTR29VkRzHWntfO0iNmEJB/V0HB0BD/3Np7jeZvxERAIzeBtAZ2SV/uTW55r8cb5UbhCbcED2wNOFrQb4st/e1qmrjYgQI0FM5Xhb60HvhT0AuZw0yzhWjqTJT2MtTRPF9VclNlPpavyBVTrZX6uT2ZSUpQ8xgbWMGPu3AyziE7Y5VEl197p3LoeraylPcFPsJS4pmr+vqBSZZiviXQAW4SztrnNGpNJX2oI6XnpS9G4CjmO9"
+      "archive_size": 673
     },
     {
       "name": "resources.pri",
       "path": "resources.pri",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/resources.pri",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 261743,
-      "archive_sha256": "585ad570d8b124d12e3c26b711b431c06fe64d198fc5bbbea79edbb6d424ce8b",
       "size": 1094888,
-      "sha256": "6a8c79e397e2043fd8eff5b2654327327474466a17ad62df941c43e56669c1b3",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "EyYYdsxvwMqntcvliGKKMueFYsJrkCZJSzyEj+lcKXQeLKGe6T+OnKQjL0CjNjqofpFJbblMtd79hw5UiWB4Mk+gnyPdqOP80NrKaSifCA3ngwzHVQT6FwFwVluPbvY9RWTsweWUyWNnmUrxbCfn3oBbYePzWhaRv5HElL1pwmd3NH8KNQURWm60l7Hnp5BmZcWg1XvWKGRHCUByZgSbzouu109yLnwv88BQiLragozHIsOVDw9CnXm6YR/CxYdqtayNQh3RixpIlXOOwp2fXmpKU3BiaunmqYDahsf8CGbNU6Chz5t4UU856K80g7oVo8J/fDFVazcjlcXQAl5pkcaVfkchkVDLA2kGdqMDo60C2g6RQDER7XyPqtMX+BQGMaIl5AOIu6VbXDi+7OyGti/WyneBt4J0zVXBJyXuR8IrrG49geURXA0JrmA2jsv7gVF5N3/k+3z8mqJMWIr08cChW/a9TawMDxww9iX7eyKDZXHkAIZfDQIEa1RlkkBc"
+      "archive_size": 261743
     },
     {
       "name": "system.vhdx",
       "path": "system.vhdx",
       "url": "https://media.githubusercontent.com/media/WSA-Next/wsa-next-file-host/main/system.vhdx?download=1",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 405087184,
-      "archive_sha256": "23f159c62760dc1b05151015814746a0affe701999e87645dfc3479d9cd668d7",
       "size": 1098907648,
-      "sha256": "769e90a2fb3e1c876a3691755a51284d3508738fcec46e12a973093fa51bfae2",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "Vi9Sz9AuuqaatVX4t7rcUtbX86B6Lu0d3RkiraehxLwIseZNplYj2F80Tf2f5hzQNO1snE/AbpktPnyx7ojwFTuOcXbBaXsvSzQvNq4st5NvAgAIweT9xs2nb1MpMm530WcZWnhTd/6vcEsM4krWejNyhJ3i4zCPaQ9foagS9K//nGW/rdkAPQnVC/It2ZiSO653erQjNLztzlsayYdjIFp3iCX2UkfWWsj7waCJ0JzyMNakfS7p/LFUz/QksBjPVyJPiDL0e3DiAcyDPuta1EVwZgRhXuy/MLf9ilmj20jHVjIGwfoXiR0cSxLgXLLTP1YYVSTLyZm/abFawIf0hAWibiR3rV/DKCLs6ls5pPs3dNqvp/LDwUXKnEaYjGHiPCPgWKUgZ77816Ssf5qPEKwd0v2j5/dJJYRG9NfBXJDwGcmbOcn3SpPN1wVSBBbREM/uaGNLLoOLknkKUoa3T2AKG+bN1o6X5LVGiV30rjAhwU0cUT7mN/s0vWiNBo8m"
+      "archive_size": 405087184
     },
     {
       "name": "system_ext.vhdx",
       "path": "system_ext.vhdx",
       "url": "https://media.githubusercontent.com/media/WSA-Next/wsa-next-file-host/main/system_ext.vhdx?download=1",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 74863110,
-      "archive_sha256": "ed757da597864cfcb508c69cfe66c57cd107503669cc48167356391ac3be7822",
       "size": 301989888,
-      "sha256": "58af9221ccf6df76b1556a4927b5b29a6d5fc5eac1e72298bbf9670ed9b36cd0",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "fgBA+QBjLGxYPpYFP0t1O9twxmc2AFbpmMR7LjAvBiqnDm5FxriSNo4znza+25i3yXkwdTLIUKh+ruEA4EUyZvRMSZz4GFJ6fkT4TKVVGBuptmxuTpOHm80TyfjSUcZZMHtLZ+L5XYbePXj09viQItexBM/X0EQxZXkzEjscv8pVaFJ8vt/8rScoPVqQhDOxhR9gGvOYCUM21ui/UYhW11ryDBYDY6J+4hoCOCHzJVLy7g3btcZjqsCzwTL/RfOCyxpKZLQu1g53BNOotFh10TkdcfiA11mzXBAXiGjzeqhqWtS+6wGn4du5rkxxj5/ZFFWFHIFbocw9e5gQjMuocDyZwLWcpxluDnyJbU1+7ZbM1051RDdk8Vs2gACWJMLIjR0ULaT64C013hrR/j2oA5OJaebBX9A9VsDVU7A0aBdQbs6B0Uy6qDpQC1KfnquqaNmv9wQBT9dqH4Us3sR/7mhALJW3jrEw/iYKgvkSyqnoOArKXos/KWj8ok6wqpWh"
+      "archive_size": 74863110
     },
     {
       "name": "TraceReloggerLib.dll",
       "path": "TraceReloggerLib.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/TraceReloggerLib.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 12578,
-      "archive_sha256": "646a7a9050ba7a9b2d45a3a8af54b4b7097770fab6fa3cb79a294475273d3b96",
       "size": 23216,
-      "sha256": "6830c0f1d3f3c17719181e73dd5cfa8ccbb3f3c575329d2120576545103467b5",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "iD4TIP1cj+GN+6kBIeRp/DgFoKr5moWBqWvxyeHi2NYB5xfk7sYJ2yZ/SOcIyRGFrXTIPv+Xr0+uO4hRGbWGj1sIhiE62gYZlAoV+jFybgheXJAMPolOkC/Z3KXBVeAjX8BDCmKlaOLXenmmlB9og8aKB4Xx+2sFx+NMgSBZj3YY1sC606gcJkHvOyLJlKcI/QK+rsodF0BSY4vS751eprzDP5DrEwazUvqEuNfmG46fgxvDPVy8leGwD3Q4jVojcMlOUM3Vhtu0OahcJV/Om7Az5hLHPz46FJeiFm7Q1Dz7JLAu8NPWtjrjlaFQPBFOmW8+9CKZoSQ/VywnuraFAFvGof6Yoxm9aF/ZlsZcrarwvA+GfWIu33TEDHSI/UVCYcddubpvdVJ5ErcDDmOkY99C8CDYh9Z4hlWdlRB1+IsLbp2cmNOCHkWQ+relbb1Tcw7U9eF5NyZrcefeV/ydDq4cDlWhDkjAtOmSpBJBnWBmDI8lDysqVAac995NXOeJ"
+      "archive_size": 12578
     },
     {
       "name": "userdata.vhdx",
       "path": "userdata.vhdx",
       "url": "https://media.githubusercontent.com/media/WSA-Next/wsa-next-file-host/main/userdata.vhdx?download=1",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 12987,
-      "archive_sha256": "1f4f7069442cd3aa3abff3734b03e5b43e803347abef220d300451ff5db81c3c",
       "size": 34603008,
-      "sha256": "ee0fee98d396ea0376bcaf50bd0d08c468402cd3a9a070695481da7f2f29a5a2",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "cx6Gj/iifaVl/DhQya9o5ayLnBiyjUhJ2Fai2aTU7hZZ9rqdIaMqnEAY1Dy3d5m8TzjMFaf7Hew3mz594t8KgA5UB7m0c8gscbiCuSTx4L5sGlwhGnl8Yh9HhrgIa//t8PCjeTK29JEfG33PXaaPykDUzwyrY+GCrRAIWUbm64fGk4stBWAm/XjpfOMZoiw7irCe5+wt6tTa6cTHv1CU3Mxv2n7FN7nX8f/T2BAIGn7pFxu/l3ThHc2PCKLZeL8E9lxV1XvVU/MBpDz3X/TocabDk6PMcfZwwGnCGlnmm237t6QcnO2r6A49PnipuKHxLAhCnmNm5/6npzgMrVYBqhBjPiOu3mZgtekrtxbSKO5+ZRj50hGyi+q3kXJn+uPIC0h6BkqqTh3xm1/AqWg3HEplasQBPxL8i4/eU1kQ/2TOlU5vhx9Tf2YTZBItbPITuPxu1KEDKVoeq5tqVjCdELSrarL1CjvruOlRCkqfSGVD41fVXWMNGdN+PY4ln8TL"
+      "archive_size": 12987
     },
     {
       "name": "vendor.vhdx",
       "path": "vendor.vhdx",
       "url": "https://media.githubusercontent.com/media/WSA-Next/wsa-next-file-host/main/vendor.vhdx?download=1",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 62211199,
-      "archive_sha256": "62ce593425744dcdf413fb191fb24d9c5e7fa068b6b19e892ef8a5da0059bd69",
       "size": 285212672,
-      "sha256": "b65fbb2cfeb5f99af127989bc5cafafa9a57dc18b68a0cf3dc2529de045dd0fa",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "Jaob+pS7Ot0dJL2O3r0q/k6AufPtntmr8PHfqNV30jbwAbkJEqkTZzvOW4ZzApCQQ5VIDtju3Hhmg2hYhzw9qeglE6yq43BeMpvOfHWpQ9Gtrrj/ZRShKx9WGrmHYU03cCUJbSz0AlzUEKlYUKQDF1EpqHjFYGfLR6cz9fRxgyTUfEWGKYyjkcB/0gKJsS2UVIRodQSp4t4Edl+qLxt/cSjGsLtWNUh3hrHCbtPiMVpoZu1WzSY7G8nfcOvSL3c3H+H1j+JVoWE7JEhExZCRh7BJ63f3MRCo1MzrKT/vZJVMYuBQrTSmLNuvwuFAcBJ3enZYl6KDEkg9xclzQK8zU0DICpoA48FLaeamq2x3QMM1YZiX73eplXOBdbC0R2FTSBZT55X8/olHWu5Nspkef825EFAi43roOa1Dxsu5YzxaPl1ftspG4rSczdkIpHgRM2Y0r2ozNJiGrgJkLk+Dfaf5jmyV3qCgI4+ffmRYZm1xD66F0R5hYImaxKzEvxXM"
+      "archive_size": 62211199
     },
     {
       "name": "vk_dzn_icd.json",
       "path": "vk_dzn_icd.json",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/vk_dzn_icd.json",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 241,
-      "archive_sha256": "ed9c9038a5ffbb8f5e17dbad83ce392d9f55317e4d99ba3fff38fb00a45cc034",
       "size": 137,
-      "sha256": "62406bc7e4ed39ac0cd9e071bb461f4e20f3b10b3875338ac7267c1eda1b5618",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "O5Rew6d5/+bw07s7hJuJUoUOZAiahjy8WngZLicYQw/XT/SFt++Cp2JZDRASPNanuIa1dMew8i2hzhOEl0tP3Xg9c5bO+YpEGk4/2bc0meYIuIAd/awirwTLScuTcjjlOiJAvc+CN+tsN9AvuFm987fpGIkimec1mY7z4thy7B71ocpNsVIPDGPot4w2OW40V/x+DZiKaC+ZofyH0g5WrN0MYP5SIwEkRb8xRqdWWRFGlsLe0uIabqxNZr5QSNIuG+P5Ry0VUjbCWAnTgpfGfjkbmL7d1HAcs2sUKKbSxdH2VygxCAb1nFMR9rM5o/CDMSvGi1Y339b2YUblJxVn32iY3MAPGYxnkkjqLF1IB19LZmkhNKdq9Ov9C9F3aw6eJBik7LwLeI6+0MBEAuofBCPr85MFrIW1EnW8uHZ4ZMozqif2xJQZBc4L1psQe+e3nO3hdQOxiXzJXAOfFWv14tJGTxjRvjuJrqf9Y0ldVl57M4sKq6v59wISImPusdk6"
+      "archive_size": 241
     },
     {
       "name": "vulkan-1.dll",
       "path": "vulkan-1.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/vulkan-1.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 100885,
-      "archive_sha256": "62abd01daad9edb6784f7ba2241d7b9900f00b79c4cd994739ccc60458c20b6c",
       "size": 498688,
-      "sha256": "3c48530218a9b9ac5644871d1291445a6244d510131cff36184baa9fab4b36cf",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "lGmG17KyzUa68zYjucvqlownse+bvLyikHnsGvHw87RXmqzJ3oavvqk89nt4QgGrnqnQpeccGXmzXkkNH1F/JVeCYFeG0jysMAB39d9qweIrP31o9C2UM+jfiHskHp3x0qYQQQSag8cvCHrBE8EtOjbVZG0UcmSBRWvJ04koFp8ZoolDONjoxOREHYhDu4iXrceq0MfOdPx2ZXaJ5DFoRg0pVYqZ7sSPC+2/xW7RV900x0ixM2kt+zBuJETSi19D3aXR6EZIuymgRgzHYdK74IoKubuUiPWSouFKNi7Gkkg/eFxRNwfCc7hiALRie7OEymlynWK6wtJQYxfZrNCeu+YktsYCz8z7vfWyEoEs31yL5Ct+unQPsfeY5yWsamZCvfp00s0juWSghFkwlDFOPTOdYd/BDQfqUTtuzKICygLSDFIs8uAQny9zLkT/gD3mGekbCW1/R8Mh7VsVd4UJOUOL+LVqa2YfrfUfumMnnyiolzAozSJdDzv8oinAa9/P"
+      "archive_size": 100885
     },
     {
       "name": "vulkan_dzn.dll",
       "path": "vulkan_dzn.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/vulkan_dzn.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 867817,
-      "archive_sha256": "b675d6134479365885a0706d203eb07aa5f570d4b013d86e118f26467437ed21",
       "size": 5900800,
-      "sha256": "3cdd613042e762ee15f38e9cf6745b00f6c9de6d9ab9aada4af8bc9cd24f83be",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "qceZkf5gR/6gjiWoBsK6H0yQdfIKUmscfMgawmstN++NMOhmeG+RZHRSuwVpjLAnRf8WvozjSeXm3/SqKGoGczlyByncrROhLbmHwge1HN71AvEcGhq3jhEAC5QlwJ0tYlMwi7cndWYReoQwo3nT+8bXjpAln8ULvVUD22cwceH/CLJ6hUhK93Quv9NxLncfnrTKrU9brzK69m6LmmieuQdBJhzAvl6zr0OoF7+qlfxz/e2PrJqYAZWeK2ekmqqn2Q9ZBSod45ITh3J7vo6Sx7O1YBs1tPzDi0NwOOwGxyNPEJ7uFFYa+NiB9TdIKHkKKW9lWvDTF39+1rfX85G6X5lPC2Bx551gi7jMs9hzixMncz5PZQeCm9Vq2bSPWPHSso3Bc4OXoRun8x1jYh1IpPE/Q09k3B7/mkquGU1St8VwwuLB6XB+wJEpXcxXTJa+Kk4AGMK2TEFJTg597dfB8W5Ng9ttGCf0b87IPla3qw7mhWW9SgvaANVugMNbttN5"
+      "archive_size": 867817
     },
     {
       "name": "WSACodecs.dll",
       "path": "WSACodecs.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACodecs.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 169280,
-      "archive_sha256": "4392ad8291c7b7975025a54f4fde5c6b49103a8027a951057e36ea5216ec4d6b",
       "size": 904704,
-      "sha256": "0b24cf286a60e888700464716c70c3065aa3cd293ae5562dd29bc97235eafc0e",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "DQCunBbHJ8phyhVxWQwV6lKsEW1N3TidSs/gs9Wo/Z/7FltjaHx6mEzBt/kMAYSw1snp1jLF0Q3tIAEAAibKn4O15Yanhd5eIXQquW2hX7lXsBrAc045dkOAu+UNriX8IhFbGLRPF2nLUHv4n7PSwwrjmIy17tpKo18pO5GiobAZ3PDwE21b4iKi0OJcSXnWXGaXxWWxI+SwsUzdGtnSXYDB49FUUFFJLH7iM8AIMTspxVECSRMsCqsxArR4aXcm/k1eeMb1toB3X993kDakG35o4Xzt0G4jWil+AyBaEFsTgf+/PEpWMikAdO536EewGoUdwUrym2v7uujkwnPeWUojzPMcMgWecPknWCZnKCxhiy2q5p31oDKg77wUGIWQ2zo+bnqqwRi/nIPXIjwan/oBYLmLF+PjjCyWrPmaQsQyThDxvWRMuYO6W/Shle4HYoQwF4IxfmocfPwDZNW29yObP29DfINh1iZxvVz66uampkWqwnKZkmeMCt4Pj/wL"
+      "archive_size": 169280
     },
     {
       "name": "WsaSettings.exe",
@@ -419,53 +309,33 @@
       "name": "WsaSettings.winmd",
       "path": "WsaSettings.winmd",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WsaSettings.winmd",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 4638,
-      "archive_sha256": "82fb7f0dd87257fd6504cefb9de28fd5b9e5e1fa4a270f082f94f9685489ef76",
       "size": 13824,
-      "sha256": "b43c0dd15eebf21c3a9ec31cffe5161ae39331e15b2a278402336c53c07a5c06",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "R3kzjlo1STAGIXSXKv6h+I2HmkJOnWnPgfzzu7Xd9jqTsZ0SA4UFFW2xAxZb3L+KLCh3U5OaeasrfWGBvaxeb4CioRkqiiTJHZU+Ql0GLno7xEFtIlWAFYtfowvsJsusWNVAbKCpa2j4vBwjGLxQk5m2qDoBA98NbE6mHJWk66xsrqdT/BzBekqeISuK7evrRv6glQG43G9iCX5lc6VYJwnFarVfRBfLMvM4seafQE121m23mrtSeZyOgN8hEXhplGZWorTN+fF/oB0Nvcc60g83oAiNnkGOHoF9HLy/gwjtve9ZmXBigSqkLNXMHiunDgtERLDjcQTjxy/0fQgHZGvkphxHzRVX+6q8gJV1BWSqZPZYxJkktMP/wLBY9mhC+vmfpHq/yduRlXuEees2DSfl0ZrES7g5z4rQgYJPrg4R8IRsjZ9l7dRP0ZcTHdp6mnML0xcFuloQGYTwZoM2G43TCnlvYzzC7x8copHyytliBvTqSiNeJOWWS12L2pzK"
+      "archive_size": 4638
     },
     {
       "name": "wslcore.dll",
       "path": "wslcore.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/wslcore.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 1262720,
-      "archive_sha256": "651ab87e96d70c80acb1a9ddae8209928689f3281a4a3f8b3838ed83dc1a2bb9",
       "size": 5647360,
-      "sha256": "99519a05269a6e0776c3319bbf5052b587499c847f600a8fefb7caeb0fa33373",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "U6EzstsoNRM7/VeJnGBruq3S/n3vpl+z8GMj2vFMEHbAZYaHyyRayWr8nHHfSFY4jKZ5ly4rlnOS43Z+JRPQKf9hW9I1/fcTzSzy+4S18204nkIvJGghkl+tLkaXMKrwpzkfISGaOQdNfsGxESMA1Fe/DWJjKMvWtHs94I7p1jonzbA+uMcl7HVt7Z50MYAv0fSi4pbasY+ZOVQm/GpFMPm2O6N+mAjjY/MzFGw2aFN7bv4fRK+Fyt3qqbEhfDAE2AfoNEjPN8pKHtzyr4WPfhPVkbSphTOVuWI0kY/vqvJ5KKraWn/zl5S7p7cWq10AUwVgnnJs7utNsllJ40kfpu1TDwS4KrFOGljYDQ/bzE6wpes08ioFwTEmWzCYJMObrfLKA/TSKejH0rq27L4aCskGj6lRmdHy1y47l1VfBiENbSRC3LG6dttVO9H2BeEaLXN/iOtIPdDbbVUO+DYgjgqTw3l9g8syqPyWL8E1StQvM7eQguzpAPNzcCIs6ogo"
+      "archive_size": 1262720
     },
     {
       "name": "wsldevicehost.dll",
       "path": "wsldevicehost.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/wsldevicehost.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 466772,
-      "archive_sha256": "43fd6ef59653efffd5bef8b3fb5c6729c5ce42d6c094bf13216857d53106a2fc",
       "size": 1570304,
-      "sha256": "baff0e2654817db224e00268e1b2e637871901678fcedadfb79b164ce0462544",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "rclvr9Rayua66ZAtuXU/AHjRXOwC0bBg5qrsyIrbFK5tR/ENcoX1evR/BB+qGkQSrAPSxDO67hI+Hay9RhLzPOoYDKxmZRocvZQ/Dzd9L7HF1aVivrM/QliEqRr8h2zN5JsKmv4aOJimE8ShUI+i9n7dRHsORDbOyfcRicRQX/nT2tDcQvKVvQzgrcyXGhjEB2jJpsCF6Tsh+xNI0oLtHg5fwOprFlkcv0QJiyk9X6j3C579zBAQKXprlPb2h3J8R+sWF05xWzPqlnJ6DVPJCetHcmWiaMC74iGoEUpwXSSr7CrOrv7x2LPa/qFK3DHa/PF5zzcixLLn2NvPZyllEZtxax5C5XeC5ccwy8/9QLqmILWB2cpU/6OlgcI+0LVCtPdJSYhRoS1XYmMCwgwZ0YLSG4+nH1EcIGycLPNvb8c1noJjcap4b8jwmaPunQZbSr/DOLJqcmS79V+9Bc7OsyyJAjRQc0XZcQnFHRhzLH6a5Ivu6pDGE31p5XHz1BqS"
+      "archive_size": 466772
     },
     {
       "name": "wslrelay.exe",
       "path": "wslrelay.exe",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/wslrelay.exe",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 685587,
-      "archive_sha256": "9b09c10aaa8a3936cae14977ea02ed049deed93a9970cd09f1d13d84832501ca",
       "size": 2773544,
-      "sha256": "d864a892723895dd9b11cb895d54aeaffc308adeb6af1830e99739fa978dff66",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "cwle2B2nAsTiCf9SR58z/w4cyMP+gAfmgEVGat7Ytm0gVNpN1xdXecO55jDNMhOj6UVRh4ghD+IRCGZ61RoxdGxLT5yOT3CO0Oal+7tttgvVKINVXvCz3fXvEIoXQmTn+9ON/4xlXNeEZ3A4Q8Xeoo8uaizRewxvUkMwyK3niUSAb0De1qQ74oATiIBUI9tr4+v1EfGr9GGQOWdPZHHVE0RI3/KZEilGExEGS9MnUW39gv75VXZKLWYLv4HUSAYhnRGDGkkpfGGIq6+MJlHyfDDwDjKN8HTasz/lls0wqQX+PX5e0wSCCfdydKaIQyJRpaYgOQxga2hcYSIRJ6QN9qQduZWuA8Q0bK1t0n3HNaqcEoCegYYB/H7gimUu2S6jhoSaMOdF8ylx1E0GsTQoWGU+VYB8AUDKeGpTCJ4bFrk2pGO2K3XxGW4+u1wzyuISf4n4PMvt9LSePYofGiALLDJovV3SdoMOZnhW+rxo/VaZjmp6KEj2noxW2ZwAl6w2"
+      "archive_size": 685587
     },
     {
       "name": "KernelTraceControl.dll",
@@ -790,1639 +660,1009 @@
       "name": "AppList.targetsize-30_altform-lightunplated.png",
       "path": "Images/AppList.targetsize-30_altform-lightunplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-30_altform-lightunplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 1974,
-      "archive_sha256": "c9362dc4425833976513d5bce112623812e2859e69ba32d8a1d000f4a390b701",
       "size": 1768,
-      "sha256": "61b107cb0523f16a98b286e63ccf076dc20b8e675bd945d7f7d38eb92beeb1d9",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "f08shJvSYQzBdabBQ1tztS+A16Xvk68GSGEkhOruqm0cmHtVSFnrhRB72Hs+CUnRXP3W1IEy/W29gR8OEl/FeTaxVViGRTuWDfQ47L//rS58UkxYnM5pvztH9TCs+J5OUWnZ8Dp0gtEligqmsewXZYHb9kMs2gaFZsSfNuYv3nTRpF6AYtHZfiEpXbaycJhxRfwUCwSZCLGm4i5PwilXl1SfP93u2OGupev47i/S4tQ34awLiutdT2NbRow/9pG0cofKgyN4Gev4IUAhZmobqRMEBKyVRmASndz2TfNjn7hBG5kK2u3HqoLoG3g6awBa/KT04D0Ux29xsNGCahkkPOgA/sJnrbiB/1v4xaJ1fxRJYz0yzr37JBVRSoiqMRhubM/jiP8ZLMz7N26viNpjwUTjg6auSrzAVfxe+uwRyzjbh/Oq5PpQLwbdGZbwZojkemuAvUniolyaarQYfizz9hoOvACje2I4TIKFSntV1lUd9h2HfRyLIcwwrVcmqFcc"
+      "archive_size": 1974
     },
     {
       "name": "AppList.targetsize-30_altform-unplated.png",
       "path": "Images/AppList.targetsize-30_altform-unplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-30_altform-unplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 1966,
-      "archive_sha256": "e54c325101fda87b7b563f0077d7fab2bba3ac6246abadcf7946662a143eb1ff",
       "size": 1768,
-      "sha256": "61b107cb0523f16a98b286e63ccf076dc20b8e675bd945d7f7d38eb92beeb1d9",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "ekWLXWf97zGibsTTKFRjPGvdZNrNidZYnKFpCnhOBmcsQdYVVQYhbs0VuVgSwPx5XtZIwCpM2dxnSCRKoN7gjr70rjGicIsicw/B2Dr1mPAMb1oDTbhvuE6sXSJ/tsaX86jlHoRtpQARQDgnCz7Tl8MqaAVhSgW1nZ13Bg8lQ1qY+6SUBt8lM4XJZ1JBa11+0zX7PiZ/mrrV/eQ5vCcLb131GQjQsi2IIHRPIYURwED70RLNFsMBH5yz1UrLAmzQRQjcgUXzxxWdOR8MKmfwep2G7Cw9KxFs99rihKcEbGwsEernBUw4O5KJAW7x25XZ2LCVL0RYG8qYrFaLWFLG9wCGZm/OlvTCU/H/pHd2kzBmEpOXyrwKgPmGstJwr75YA0sak+c5rbFZBZ2kVvgUcctUlRdSulj0w+E6WV+jWeFnug3StpvQXNAc3/0ETD+Qda+viTZDFHMBKPKAddEpEDhZLSQN3aGykQnsVUGGTNnFxfAI8xkC471yBisJtRza"
+      "archive_size": 1966
     },
     {
       "name": "AppList.targetsize-32.png",
       "path": "Images/AppList.targetsize-32.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-32.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 1993,
-      "archive_sha256": "2ac22c7c4fce7d60359386d8cef6a6ec6705f77eb9d6a580e245000e60a9a154",
       "size": 1835,
-      "sha256": "73104c94cf362fe21d5075d201d5d8806b755ed64b6f75413bfa543a67819fc2",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "Y5uS/k5p7Qm+x6UoHdlj3pdGuTZ9oJZ9e1D8wdDwwO24+cEuU58/qZkNdykOsyuJ4q7Clde6xjNRItDvytecxmGdk6I02M268+twObOJQr9Y092TWpWARGVz3d3YCEhlg5TpN8GYrbAaFzmpzmTOWl+dsMzDdCRuAtFhUfXmrXzps9fDp/Usb7xdAK+/Q4KP1eGdBXnc4t9siv1+BwjyyNyvHjcA+MIxo87uG66Xs+o/Z72CZupsVzfJ6+ffyD47fIQ3WVQ2wW5pWao0vB6+RHObgMIM8py/C4ELMCg4mj1TydP0rkDFa66Y5xjgXtoGyBy0KID0vgv5TOLnqzi7EsboTO7PcqJ0HdyEtjDHlqYqSLTQmb/+W6kaXZEyyI+LTsWwNAxcEEzFV2MiPbYk1YE91IJnRoCDhRETX+LeSL1KTD2yP9/keJYgJ5AtBsve2bw9K5g/oprsPhW73iwAmm+Q7UX2KlYJ1jSHP3B/bPqlA9csn26dCL4S9ou/5Izn"
+      "archive_size": 1993
     },
     {
       "name": "AppList.targetsize-32_altform-lightunplated.png",
       "path": "Images/AppList.targetsize-32_altform-lightunplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-32_altform-lightunplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 2041,
-      "archive_sha256": "c80e1c74d297b5e90a5f78a3cc1b073ec3ead7ae127384c151de49a2d2f4d258",
       "size": 1835,
-      "sha256": "73104c94cf362fe21d5075d201d5d8806b755ed64b6f75413bfa543a67819fc2",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "jHzQ6gq/gARoXND3jx3r7AbP1E43tguD3is+AZvA44aTIbNBxxvNlFaFoiVci93vVYd3GBUaliRjFsxDKVxureMJWzHSdiUsy4ZcfZ/Go1bNBywLgvwS37S7Llct/i+LiOKmI3FdyDTziSSfA3QnlQ781cnSXOsSrx7UBY5BthJ/fobFiWSLQ96ziL7AZd923dzzhuFDA9EuaesAPgz23uqzLSUA8veb9A13sFHLUu/rsTO4ga6/P5pWI74ZCJ2Kp5Czne2AxTA8G2NBDNaih3p57ejKupG6kmjfCeEbFEaDNTxqss4ftJigMJi+pMrTsESSmMWA6iCTHArTubyNGesq2yjdkhU3i+SW2jhOYE8ZPSMsFuvOolCJGOZ8zVA3STQGFeJhMDtuODaxcm7lUDg9jRxCz4t2xbBarKR/xaqoYKqsqV/vJXFwtpEwESerg9xCJ2wkzJsLxTfvn9othx576Q25k6w+ZqBrW21GyaxYjKvXwuYOV9ldL6YA66nq"
+      "archive_size": 2041
     },
     {
       "name": "AppList.targetsize-32_altform-unplated.png",
       "path": "Images/AppList.targetsize-32_altform-unplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-32_altform-unplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 2033,
-      "archive_sha256": "74aeedd18dd98cfc9748e38eb6db5ade04d043df0d6867f875c2b3bf088afaea",
       "size": 1835,
-      "sha256": "73104c94cf362fe21d5075d201d5d8806b755ed64b6f75413bfa543a67819fc2",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "k56S15RMlyR14syBNQhxG4BBMr8F+dmGFQiGPtjhoZkqShGIVFTvbwqm0CIQkfacEWGJH2iLASMOrmfhaczHHRPSiP4jKBQvWasEFp42/mDNBXG0aRlC4HTLn1DEQgL7QA1pkBpaij5lcd4oijU+6PTnh7C9qfAK/ZtwkjeykKxtWQS1L1BFdv/LF6Rmhb3Gp8P9hj3/4przesTRJQD5OReMmtiFftmCLZf1g8z4Qi7bRReE5WSkRVOcBsdJW8VES1A0BERFUef6jHZ00I0AfJM+cAfm3Be1r4DoGwKpNhTa0u2Obyj7mct1aVy2kef/CyuNCkTtEUQ0pUCyjRKwrr8ixaSm1xVW74jJ6IMO0EsCGRHL/te+n7eZ8UKF5e4bNnVZzwA/tSBYuCjvW1VwHO4IrviQv0zuW03taK+4g1ta9mR1WSjwCf+SiuwqbtfOdtm6YNVgIabu+fl2QnVgAkI6on4epswmlBWUsxq3ZHP8GpWIsII/x17xHw7byN5/"
+      "archive_size": 2033
     },
     {
       "name": "AppList.targetsize-36.png",
       "path": "Images/AppList.targetsize-36.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-36.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 2418,
-      "archive_sha256": "447c23cce6aada70274bd996cd51f7fcf8d0cd3516fbb1fffcdc0e9dc1915036",
       "size": 2260,
-      "sha256": "543881f9ea3874560c291881c7365bb47e64df748eeac29e43c92818d6f99b78",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "Yg10uoVr3NUN9KmOZKCJY20SPLRDTVThTOvBtxiezN4qzkhx23TXRPQqOSQjUqaEZMjZDkJPItGYxVb8JQr4u80XrVgvLPFQDMsvyXKljhupIGpppvdqK+Tj2gWiWY8sDBfhu5H4+O8dsvR0QrSrppnQOze1PZZAj1wQu8AIAv/eGMVlgs66tCyp78R7TyYD8GvhCiCjObBCVjFIlH/zXWdp5kuyEkBbxQWuR8DH5G9PvZXlXonSdlKTyPjjgJafD0YCkRlLmWDZaSkPKKaKyMlGsZLS1Lqgdl64vb3BKmr4O0rKjsP9OlYoHAzBE9sZq8+XHwyIrh2M2e4WHJYScZKRfGrw3k6W3PWY38DqdxaZ/7v8ytVGCK5P+9FxFmuZhxXBQkUiitE6ZjVdPPEyxcLJ66W1zw1Ffv9S2wuRsfYfYOhT+OoM4Rd+bghMjKoZ6janVNeniPlS6aQ5ieK1gnleTk3oWH0rAFYJFfl0DloD+0GefyPCyq2I6hgEDG5Q"
+      "archive_size": 2418
     },
     {
       "name": "AppList.targetsize-36_altform-lightunplated.png",
       "path": "Images/AppList.targetsize-36_altform-lightunplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-36_altform-lightunplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 2466,
-      "archive_sha256": "64056242afc705539d0f4429731ce909c85b4f8ee1dfde6cc2a73ee4792c97b1",
       "size": 2260,
-      "sha256": "543881f9ea3874560c291881c7365bb47e64df748eeac29e43c92818d6f99b78",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "BkUxwEl1BiFC5ERTKfAwOF3X8Bn6uC9RHBKfoDvmu6C3NXu3nAxWGm6T98x9zftKg4IQvcyuKSXlOVCryvCfvQlVYHLYYtjantz8Ss1bPuK+7p1e3sFgx4T7Csm57aIepkgS4kAymB2reB6rY5kmcba+u9++m49wCNUcCd0aKf4Ctbep7mMRVqdtLmsqahIhEqI+aGCmLjzjBLja8E6jWrI7YTL4apcMEUj7Ea1xygctc/WiUcUxPOruNz2FRuJ9NUk3uWLLwh2r308Z771PEUmI8kc6ttYOnQIZy2SDRHaIazwDtAmauAtXEOeKfbxXGOUCBlPnnwV7xkR6NKHu6WQi3l7WielDEjrl+o0lP73mpIZunw6HBUaJPwZMEz2sR4+cQzSanPgIgp6dpf9uSSl+QdtxS4drK4kxT4LgU0qV3RS1P6QUPSnrU941nrmAky9RX50Azxy7PVFuSNxvKSEB8ALuPmP3OQ7W9iDrHtM+IvyUhTRHGtkugcADpN1I"
+      "archive_size": 2466
     },
     {
       "name": "AppList.targetsize-36_altform-unplated.png",
       "path": "Images/AppList.targetsize-36_altform-unplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-36_altform-unplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 2458,
-      "archive_sha256": "63f6c05aaed94b13d23e2f2f5c98571b5e538afb1a7a35038d2a35a97de23f3a",
       "size": 2260,
-      "sha256": "543881f9ea3874560c291881c7365bb47e64df748eeac29e43c92818d6f99b78",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "EXRoQG3NgY5ugFmFGM/AXpZP6sGZXynIH1n5A3T/X8UGValratas4zOGQzWhIHkp19A8YlqOZH6EzsEsc2W8x+p9/EJprTT5PbU9hiSaK0X63biHMd8F7ebpWLcPPcC/ub898PZuwKxn6hd3//fyHfixpbTOLiXCM1u6RrqlUzWeBztbyN7pDCij2kwPfq8LVeSgYXRz2mx3tEHa/IBDfxtmUAcs3ykb7Fl8iz2pRJct5Hce9RBYEoWkoQxJLH0gqjCs9Q3R/LAM/c6Ol8hBHk0gL70V1M0AGKwje85Zoh9ammBbH7rDOQ4pgaCT3XGpPv8lnML2ElU6WBVZmapuEL1KH0LSm8hVosYpl4yNpTAY6/FQJu8f3RVU4PDqEsHskkQuDL8Ir50eJXoFJ84yZZ8MdfQXPkUCETOqT8fy33UaPXYF8cW2vzJIvQizAps1kbaxPfsknCx4zl4CB/zGvrhHEYGXeIX/S27VgfVcrOli3jg00G1ZHtEv/nduqsHW"
+      "archive_size": 2458
     },
     {
       "name": "AppList.targetsize-40.png",
       "path": "Images/AppList.targetsize-40.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-40.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 2709,
-      "archive_sha256": "8ccc120e5cea9db6f39402502528e36e2fc2a5dcca2ebf51985472e3a4fce663",
       "size": 2551,
-      "sha256": "ddee550bffc38384ddc15080c0d76f10f69ddc1c07adaa1126684d7aedd20ad4",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "kvh4T4e2vOINpDhhIlRfkHmCyKYNidVPYaYUPhGxNtE3Nxbept+nNVeV947vOtyJ0g8DjNy0ZCgb9NhaXMkoVY+VoW8VxzMu5GP8tyvdUw+nm1eU/HQKcS/JLtJPgzn8A4FmvLZf2xPFXYETxleHvtcnV/rX8g9qDJZ0TIb3tCTKcJq3VULEK+VkuXSoQZap3F8cszLa/KI8GkrSHrUhTYYZG30WULGrh6zcuc4xiVawGKDNjroDVdIiQvOt95XxOyuxkIL8uf+I5wzFBBLxCHL8eje/FUZl/KzU8VkypXvqqRNPy81AvLRAnHDssVA7/L5nTdVIaOnsu30SsvhqEVHni5D8Vbj6rcpwtLBTfW7z9D9Up7wVMEY+ZBrVEXsqZevF8jWGTgU2QhJ/b0fsSNqfYQTWiLzRqT5hd5iRJut301nOJSR0by8h89PkQF3PUF2FqoLIowidedha9jcSRwIXgYE51XAvZSbGt2FqwdhO3awm3kciGw+ja8u5KUMO"
+      "archive_size": 2709
     },
     {
       "name": "AppList.targetsize-40_altform-lightunplated.png",
       "path": "Images/AppList.targetsize-40_altform-lightunplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-40_altform-lightunplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 2757,
-      "archive_sha256": "fcc97aed3d677a65f30506311f6d3b8b978a8ecdc09db989298d6b37346d0984",
       "size": 2551,
-      "sha256": "ddee550bffc38384ddc15080c0d76f10f69ddc1c07adaa1126684d7aedd20ad4",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "oqn1Coix54QTemnoDgNwPi/8Nxt4gg9BDxiKRL0QCjM+zrBmfZb4K7aKtvF8TEFBla7zR1IJScXx/vlzvK42h/fPjDpi7Wvrsz+nIdBAm8HvNXW6x9snT8Fne1kae2oSTWzTGdjDEFf42Tns1jr3K2uofvlWQ8ZbPInA8OtdJzVyAuEwM66MLZYsWp/YC5Ikjet03Wjk6d9x2XSWvjsK7NSyhbjJ/vsLaDYxHF3P+IhQ/goW0um9sgJGmRvlUZ8pyAW8eQT8cXX84a6fRpDAuqrULadaGzfdSfhNLXhsrkTPpvBINeoUSTB7VhEawb0iPLYaEUyh0zMlXM/wdH8N1ASX3HyT2NXmMzfrxBgylOdFVzt4Pz6MfZD33T6Fpn3dMDYY2MCt8TvA6EW+myMK2ONSlgj57udu/aTywP/wF8GgGbGWzcK8H8EieNCcHCe8ffA6VSvwtBQk95439xW/GPtYlyosnYT6WIEokx1WEgUvxNZ4F2S7piTGg4Fu/jYq"
+      "archive_size": 2757
     },
     {
       "name": "AppList.targetsize-40_altform-unplated.png",
       "path": "Images/AppList.targetsize-40_altform-unplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-40_altform-unplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 2749,
-      "archive_sha256": "bee596da9c07dd5fda4b8d46a168767c3bfbebda5d26ac313cf743f30ebbe2d2",
       "size": 2551,
-      "sha256": "ddee550bffc38384ddc15080c0d76f10f69ddc1c07adaa1126684d7aedd20ad4",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "F2zR2Uwy5zJSZqZ0C5Kl4putbKISdWZIWtcbSpdHDOw306jjmY9eHosKrWXWjU2PP5/dhig21+YZ7hIFBaJNbHZAkxuNJxnSkAhVWE+jCcw7yqXan99E2QaCTDyoLUcw5eXoljnrfZ8D2b9ACu+nMoAOOuTWKf4wq95KtsM2bRLnn60/SmgWoctwPbvKwCbOilS95HY/iMyhl5gAsolVsp3Rm4IsCpbARfb/KTZQ3hJHTZF+1OWF3xqw9hgctVJSLsjKNuHXfJ+feWM6sHrpf49/2mbryXvOXH/0Q2PnfbzTNR/P+fEXvInZHILMk6Gk3HzEdv2tLJyfLDGuxyZrDloD6uiHmiLhq7C9EOwRaLT3Hzw/QHbhy99FYqs1BwK/zXzCFgw7zpZh1f+kzCb45YpRgLHXmRqm4JY/m5w+OlD8w4qALzqOtDmkaCL2/ohgeu9ml6rdzi1DgNDpFqmuEVqNfGmTeBwafk9bU89viJsD9j9jpnylv5SrsqjiAx/l"
+      "archive_size": 2749
     },
     {
       "name": "AppList.targetsize-48.png",
       "path": "Images/AppList.targetsize-48.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-48.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 3712,
-      "archive_sha256": "3505edaf90ea4ac76f42500397996686d81e23ccda8e94a6a552818400c8e38b",
       "size": 3554,
-      "sha256": "c28b6d6cca45b01e931959a6df8758f96bbc6b676571e03211b57a0c9cd3369d",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "OPUj9+h29I+m4T6VLVPvXv1rgvnbdXte45VQHIyGBOGFuaN3DZBEyDYIrbmA6itt9wMl15jkbwYEbexsE6sxE81HgHnYaciPJpHgRqx7+XvDOz1w1ZNQrMQhfKJuFbypyPLwlSe+GmmcoMItmQGZgMgZJ1ala6293w3V1O7bPpOEsNruZiUKpkPiHhmNlVYO3Pl3ZicJxRsXuo0mvjQP+PYoCDKyB+GqX/Ur/qIeHUFMm0uY99BYoF8JVcft/NYC2fkb0UyBahIPDNA9g7r5m/nbxadhYjpobRW5vpHw1IhsKXs/tt1pfxwKUUYTQshP1KxR01sjeOn9epYT0HG0pKjDjnM8JTw1cAAXYjk4SQocMG2fshTQV1bfJfxUE4attOzcBnMR1OQpRXoGGyPqwxyttTL5+NVvydDKdlIIOTb9vlnhwnDp0Vb+hHc+gpPW0gBtAdo1sGzFNZ8VP8wFt0oDFB0NVpRt4iaxuBaS2AYtOZkya6WhhO8avp9ydASs"
+      "archive_size": 3712
     },
     {
       "name": "AppList.targetsize-48_altform-lightunplated.png",
       "path": "Images/AppList.targetsize-48_altform-lightunplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-48_altform-lightunplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 3760,
-      "archive_sha256": "89d7eb335545953337042a192272ef35cced7023583df5cc0f5c555436657e8c",
       "size": 3554,
-      "sha256": "c28b6d6cca45b01e931959a6df8758f96bbc6b676571e03211b57a0c9cd3369d",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "KeJ7nlwBoTbhN24XcLjA/Tue4a2WNC3IpTeNQvXRBKNzWZOuWxGR4XW714uw4Xtg8V7+5V7LgaKwmr/53VKwBcBdsOWredjuJbYFeM/zG04ilGG/n6TVYZ6nhmXJxTYE/5jAkDGF4cAdxioXurVbsRxh0No+3FBcoVmsNv0ZcmntLz6qoDY9SkaF4O4YV8UmM1nDLWhNwAzHvQo+M1Yn+u4blMiOKWNjK8k1jissACLVM0VPuL0xSUPSNWfecjqEbvc+8QAKfTC6ga3gupbblGChBL9dGMVbUFrb30JTIEGCssFja3gyHQ8z764e7IR/vAKEsBLum4rwUBXGlK8GnoIbVUPXgAZTBjO2DzvB55sIx561TehtNRJoZ2eRT24Z1QtlF47zK1QDhrEip+o44jftc6/yAUpSxjpN7fFWCm9z9zSppvnlJ0x/xwfAhThshV8dtTxGqDJprgnWWqG6oQsZF86M7uCyYKahI0Ih4LEC5Od1GCWqwdXAFqMhc9Bw"
+      "archive_size": 3760
     },
     {
       "name": "AppList.targetsize-48_altform-unplated.png",
       "path": "Images/AppList.targetsize-48_altform-unplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-48_altform-unplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 3752,
-      "archive_sha256": "723b79bb9f834dfd4c6b368e24338780f62b5118386b390538089438c2ef4ef1",
       "size": 3554,
-      "sha256": "c28b6d6cca45b01e931959a6df8758f96bbc6b676571e03211b57a0c9cd3369d",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "VmS2ktHKqczsZ3mgifAk2nQ/pUTdp/eYCHP717jng8ETNcWDl222Yu2MgghTL8jczsswrO52NwXGcSph0ir2KLU8/X4uR9PkZnbNk3fTUPVM6EbxfkRB6vHUSBgGNM41Us+L5j3PoLB1qi7VHsiy7oHfSvId84Vp/n6YQmG6Iw/NtHEIwvdZiDnmYFlQr5GUPS5N6pW0SCUH5sUI1VItVEyXHmFbOJJxI0yTiOoofrWMLYH4D83KtclEaijsw/wOVbG7lrcKTEI+4BQ+WoqjawCJytmFBshCIamqM4bMqWjbLcdzBrxeOc2LWZ1yBzS+Te+NyGP6LqX3V+GF1uh550pAHAiD6FoGib9HVCe95yOf8OsRgXfWbhcKR8/t408ceSvD3EbrwtLoTBhTC/53GijwLpmp55OTmP8SxtyheuZ9rqQ9olr5DG9TlU5GW5pg27IpwhmEUVnn5jJbLbznUU4Hsh7Ja/SKYnz+TwypcgQV/nqgrepKhWDsGR1nabMj"
+      "archive_size": 3752
     },
     {
       "name": "AppList.targetsize-60.png",
       "path": "Images/AppList.targetsize-60.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-60.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 5119,
-      "archive_sha256": "b6523b8e1f9745adaff5fc441f4ff71358c2a988dde390b9bbc6c32058a71e07",
       "size": 4961,
-      "sha256": "40e3ffdbae888c1d36e7b8a907057097bb371bb32211764d7b54426234882a23",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "t91pEvSexqLLpFRyhFurxFV+Nm5ip+2Us6S5FygEbnRc2Wq4L9AbSZU/2Mn86nnpAySsDW5fXOlIyaylYHkVqdJHOPwNkLXWswhcbOQJFif7QpAtilb5R/9P2vxsMeM68MtWUSDhpt3rJrn782UtiMmnh4c+bdwV5imHj0V5jOTz75O5B+zIM9Fr+7BXwhveGTjcem7JJN2xlGgjUCDIRdrFiyEVSlpoonKe+XmcJ6VVRwADmVhXQf3Z48maTNzCZf92EmvWfzCqFX9KBlBdKz2Fi6qJdALuq6aLaYd+zT5WGJ51szOb0yVMOP5XoC3haPPAwkgNZtfjZ8IaM7a1MEcnaeZaGdGv0D07g6kJPQyrN026mgXfGxpXv39z+LlGz824vUvhl5qfeOJzwUkp72NQLMka0dp6YxU5f8h1bZ8zrD6vgUv8ngNw63a3La475GaLiGYkPaIZ1pRHd25ZLtGCX2bJGUdQEtfMpcTuD+pc4FJKgxMrW49iM5/RfETC"
+      "archive_size": 5119
     },
     {
       "name": "AppList.targetsize-60_altform-lightunplated.png",
       "path": "Images/AppList.targetsize-60_altform-lightunplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-60_altform-lightunplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 5167,
-      "archive_sha256": "6eb50dc4d4ebc6c781a00ddf130c6c6973d23ff178ab92f79ea935830fe27c9b",
       "size": 4961,
-      "sha256": "40e3ffdbae888c1d36e7b8a907057097bb371bb32211764d7b54426234882a23",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "gaOyd+jgu5rfUyPWkG5dn3n1oG4jCYEizUV0ysHrXGDQ1Xwk2VS2RIKXcFUkUr6iq4AxaDvyG7hMF2wou0AkfJozuRPV1E7nTBI/157SyvRUVbENsi3tfhKYRcQO+4iVy1jeInNvHcUfIlDN3npB26z7MA+7A7T5myIF5gOf5V48F0XzC5fPVJ+DRLax/iVICRoXhnP4F6JzocM7IYW524uFP83wkbaDBZdqmg9aem7zzL7n0Xv+qKYfEPU36hpI316NrHsG2A8c2eybjAcXjMJaGyB0M0svGc5dFeL83br4QO7h0xyrYt8+PDRqv6kwolYPaq9eQ4PrSigmlvWxMvvKU5TXk4IqqSlbRgerIYATpCo2yxA5SFd9wq6wlZ2WOIeabBznHpslxFNRtKuDxxGeLcdCx+AbzR2q6vXaoIl1apLiIryCNlQBuo9ecAT09BE9n3gjLc/7dkytkJDD8zsILdSPYxK0v9cyNOc/DDRaAsgxi7QnPkgjOETQ/g6/"
+      "archive_size": 5167
     },
     {
       "name": "AppList.targetsize-60_altform-unplated.png",
       "path": "Images/AppList.targetsize-60_altform-unplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-60_altform-unplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 5159,
-      "archive_sha256": "875f96b5294e1dc2ac1c3520e80318543e043d0968c570a75df68d4b7c9e6f03",
       "size": 4961,
-      "sha256": "40e3ffdbae888c1d36e7b8a907057097bb371bb32211764d7b54426234882a23",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "mBitfBiqD9Nf7Cz8ISFlusv8/tg258iPIhNkDIc3O//uJ6gRQWynJV7iSHIPrelDGsT3h8nLTDkFOGpQuM4mRPDbp9kmgmUmiJd7kxrmCcV4Tmokhq+9NS9tU8SErlLXQhUabLhIEYaN8loSt6Gj8eKIyip0tdJ/oRbUeIZl99SZhP9/3w+JpJ3jl4i38yADq2JCMdN5ess8gpT2KvQSL9gP1APLeO4unb6B7PM9uXqFyvQMuPG7aP/RsRCLAaVs4UWlR6DA/TgVVIPzZk3a+zJSrAaliCYeVsys6DTooPGag0sYYKk2Qd7pTualPgYFt4v0jOVZkt05cP/EKWATAfeQHIvOPe7vb3tp7N+UiZr1yoqqyiRraBHBpZFUIOAqm0Koqa/Mrv2BTAKfLmd898PYSsd0pyuv9tIi6WhI2RqWXQjEyeG4kHeIv+oS4h85lPJ3KAc3h87q0veYaxIbfD9r6yxP3+ytDavDkltGf/F4PRnRhR/Y9NYeb/Xoo52F"
+      "archive_size": 5159
     },
     {
       "name": "AppList.targetsize-64.png",
       "path": "Images/AppList.targetsize-64.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-64.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 5607,
-      "archive_sha256": "a71ffafeca498169ba99b3bb5e0f2d1d33f246d001492792c17ee833088c5e45",
       "size": 5449,
-      "sha256": "c5278e2366268cf5e39c93e3406715bbed3a1e839795be35a93047b0864e3569",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "nB8caHyy8NK4vsAMYXAVvrRf1mwbs5yf92Dm21xjGHdBzUO2kbfw9G2K3cljsQIKtkTkehRmXFCF7BlxCV4LwxDsm2LnI8dSk8n267XH7N3MXbcaoZR/pSnsIKr2eS5pwq2WVsBbg87LxR7Z0MrcKTPqC7aqxJqNqhXMcrmp5m5moM8XWEp5gRR/oLs9dDECudbSwH/NIsUQMGKREiCZhTlzwWQgG5uF6J8B+gvxzww8+rOKBbtCcuIDFXafdjJIPVFzoyQKNqmlsPM4sc+k+PkrBwLfo2hOLpep+/yYeQaIoFgBtG/dk1Hj340llQPSqb0NjzZFDWapEnPc9uXmY5wX+UUEa7f210bBJwGSjBZgdjPmVuoWdnn+dWkZBETBw4veBYRwbvSOheD/pEKmEJ4oIMAtFNXw39jdtsCvuH5z+xlp1O6Fn7CylTEGN769dXnG7UXS2vkzVj1fK7ONssvDb2LRvtQrLv3Y5sz9FLlNiI6ahz7YJHWz/B9urTfQ"
+      "archive_size": 5607
     },
     {
       "name": "AppList.targetsize-64_altform-lightunplated.png",
       "path": "Images/AppList.targetsize-64_altform-lightunplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-64_altform-lightunplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 5655,
-      "archive_sha256": "7f70463f73e6de0e66ac9a68b08ed73bba2162637ce0b3213fc2b1242583fb4a",
       "size": 5449,
-      "sha256": "c5278e2366268cf5e39c93e3406715bbed3a1e839795be35a93047b0864e3569",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "XBXD1GK0O39E6HUkBCqkLf6wCd70+jYnJN2Ad88n7LYA+BmJeu2XGugctY19G4iJMmVVgy0wQQ8nlJxdp8s3RhGLFuuzb1Hou5HuGfyEQJQIMwsWdHGnK7TmWDZmClDX5Qj7bBgHmEzdXYRt7XhufjtCW134e/TnssWteFxpQ7gFCv+wPq++15Vex9Rx4rIPa8JgvNl3G6inRhAniRHS5wObe6gfOYGCwotu0WO+7TsFRLcYagm4UseCCNq8ablD389XWbmiz9ADsacbl9wEWvGrsO1nChKstVntTLufAGwjN/EheuQuMLr20tjye8Z8WWcXfQlrtHuqD+vXYoBd+v3FzB9gSklGYQgMcRiwd9d69T5QGHFc98DLf+E9aNFxm2eJY58jnZGokR14iFT89vaSurPmGVOmZzLxgwAveAg29ofkTBzgNdzyn8Bwq08OnHozbLxkPZMjocS1/zsbhYBvlbeOmrru4im3HMw50OjoIF2baj4BABA2fhxapkbw"
+      "archive_size": 5655
     },
     {
       "name": "AppList.targetsize-64_altform-unplated.png",
       "path": "Images/AppList.targetsize-64_altform-unplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-64_altform-unplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 5647,
-      "archive_sha256": "90f675e9d1643eb6ba5ba03f0eb11cbec33d5f2b0d1ee749bc38845bc21db211",
       "size": 5449,
-      "sha256": "c5278e2366268cf5e39c93e3406715bbed3a1e839795be35a93047b0864e3569",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "mwYJEDyo+flST/7eGzmrtJjej/8+A+rKCaEPGTFefgVAx0ERniqjSi0oUf8knQGdk41A5KXadCTSNRAVZeySF9qkvsZhhalF72s7ZSsIRb/I0Rh9wrkDzU/d0MTucXq51s1wOryjMihHsY4Pe4MYN8hVFXoH5MSnGMS1bDh9KOEwvjREXNhRwVwvajdi1O5nAJVXBBgDq0MVn2FzWCBKKN9PQQEAQVuvDrIbIqPcU8Flp6MewWFqV3VNczwkdhfU2XJf11d3t3dQZF0QrxUfdfizVkPb08RlRFUww91IvH7KT05x122okqrKhjtR02cqaFaEpNeqBOJNLBxwvgg+HuhS3wJoXJokRcW6EbA3NfqUCvFRaGzILhvBp6gyWjNe+DNhtUD9u7kt8JpXzc4PIhObwyNF7lScITuuMFgLYb8OqJI90u1fXKvmS659pmQJdVnsXDdJi48TZbq4GgcEJzIhQrVmWKSlUcNSRtyEJ+czVs+ERflEO9CWUDAn9tei"
+      "archive_size": 5647
     },
     {
       "name": "AppList.targetsize-72.png",
       "path": "Images/AppList.targetsize-72.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-72.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 6814,
-      "archive_sha256": "d681bd26c19ffec23c18dceaa5a8b3f2f23c19451e2d7c9f21e709eb0852d698",
       "size": 6656,
-      "sha256": "504d7f107bcdc2f3874e5b53cb0f2e1073baa11a57e664007a9dcaeb80414977",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "Lhw6AkeW7lQp3Okv8pcHzMongAXQg/iLiLUk7G78YSZ8/0+KJcoCq0m0n3YUsvZtv1fEQIpISDPHtX0HWUut1mgPdSMKpRtebioSlZc1b9ycSd0eGKDnpPBFro238ic1OPdPieW8Rb0WYtO29Sm/X7VCLbCorhhtMdSKnuPiLvZGjajyKN1pNmrpfs4ZijnnSJzPrORTFe/AWhvb8rZGwzY29qUOYUIoLcmxY6VBXfiKdGMzb8JFgsaqpz1J6MY1XotadthEu+i54O4fEu791NFSwXXaOSOvrasycbLYrqJpU2wpcQ8g0IEl1rjBkKa7s3yghut6DG7zdeoHPGDX2QZs9EI0IoCe54e5MndT7awU+BhnFBLx56E/UxVqeBtaBLYyh7tBOU3kW6yROl2qj+2mMx3PUN4CdhW2wtrD3YTZPCWOclR5gxdOsT7SU9G/wCqNn0htn108tv/VGZTUBMAlO2Ihoo0wnqUZcZFLxWWvC+AyyGGgOf9RTjRZ9+WJ"
+      "archive_size": 6814
     },
     {
       "name": "AppList.targetsize-72_altform-lightunplated.png",
       "path": "Images/AppList.targetsize-72_altform-lightunplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-72_altform-lightunplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 6862,
-      "archive_sha256": "3d46c41cf4180eaa953279e0996c70ebadcf9eb557503262bedc74bdf708cc03",
       "size": 6656,
-      "sha256": "504d7f107bcdc2f3874e5b53cb0f2e1073baa11a57e664007a9dcaeb80414977",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "TOYBuiJ2wB9BKf61x9SFEcD5YBOEn43j1LW02lIGg9tBdETD3GSwdNODDNEo9jtF/kawogEZ4HcOmEN40e99ARAc3CHWp99Q+08R7+jJnBBXpBfmiNA8NYEdTGM/JHkAz93t6r0EOvaVp6VcbK38tZQAMi0yWrpnvA3u0JnxYBGQ+385R4E8wVW5GiQFkWCydiENTb4JSLTnvCi7Cc1icUueKk9e4fCgRKmE/V/BhlCobrAuvqf2KrtFs1Za5Ni16K+uQVLa9Wnrlxz9GnUHD0Fr6csdwO/2pmBBfMXazfBTvR8NdP0Ri/6RB7z5M7BAX2z4zzDSSAUUz/M3rFUAfnfHaQ4vSxeQ3M0A4japzD/lxXaVZSqFuZ6ZP7WT4BYMSOu9/z+uhhihvUEvTG4fsOVLKxTBbge80ELdgF6S/s3+DKKHk2yMSfLpo2dn6id3tXL2M4K9b6QMgBh8LC/5ij+WIwI/WIUHaOLygUUhSnQE2PF8f+48UuvQcHkVCoHa"
+      "archive_size": 6862
     },
     {
       "name": "AppList.targetsize-72_altform-unplated.png",
       "path": "Images/AppList.targetsize-72_altform-unplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-72_altform-unplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 6854,
-      "archive_sha256": "21b425c4fdf425dff9965d4b94ecc88d338882aa4676511a7a1e4243cbb70299",
       "size": 6656,
-      "sha256": "504d7f107bcdc2f3874e5b53cb0f2e1073baa11a57e664007a9dcaeb80414977",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "pCUIWnWUYsVkbPF8JDQt82i3ml9lr3K18FM6m9q5bYctetGGYjpkkVj2qdNiMowB81jts2ZnzexK/tfn6JGqPaiWcmAOpDQmN546Rnfy5RA4Tc62fTiqkaSJzDQmDV9v+t+HwewBnab4S1J/SvSRaXc1HraUR0M67DnOv8Y7YUDXQ+ohb8u0f2LD2WSU1UuosbCW+8+0cpViP3+AhyDUrRQzcJphXO8+tmstxvMk5Ma33zDTsYdqmPfjEEy6DGlu+U1bZ5RZ349H2+Jgjvf8NFUaVECdMnxZL1zCrAYyMllz52s66h6BQ3BDMQe3V8enlDO4eMaupsja5gZM8SJ7TDioatVOij1y+nayjLWWgswSI2/S57I6ixhJkZeVnJOxCsBjII0TlCmySJxbK6fp6skmiovcfwe0coFARZJDFBpuH7hA02A2fIvy+V8pDlTEvDABzUHv84SeuW5gP1lCGDlhe863nNS6t9/OGsGSj1YaMQ4TtfT9AONSBHjFryH1"
+      "archive_size": 6854
     },
     {
       "name": "AppList.targetsize-80.png",
       "path": "Images/AppList.targetsize-80.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-80.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 8167,
-      "archive_sha256": "62d02f877e772e3aeecce39480d16a3f04469cc63bfe7b6e7008998ada008637",
       "size": 8009,
-      "sha256": "a85a5efac7f54b1609538f16b064711912a7483208f6ad427f22455aec3c1ebd",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "VjeJpi47aDtD0VfRk3t3hW8W8XfOPOvnmkDjIOu05+NS2tO8ocNHYsvvQu4NDZ0U/HuOUzoqU1NQuDrD9jRBVha0Hp4H4SISeS9964fRGNBNu14lKOShnKGQ0d6x21Dg7iGDFtyWvz80E2JE4JSHdmCm36Fr1Tfm6gzhRq7AfGdtqary4a/egmfCaGGYI+xMXZfi4Gcx6/rwva5yBmoyO56bNG8Vs1+ZnbD4vSK4C2rT2ecs9ENdyJGgUGBNmR1JlS59CLlVlhBUdb+he5DU4Do4fdlJaWYW/svMEbSa63M+ByIWppkrYhZtv3tcF8JiDutGiWENjL/pqbvOc6EYwyN/dwpk7jcCO4JIpelCqTjlDWUFOkF7nqjUiQgL+9mSAVt22SvjmOTlpHwyhN7C2YaeXmrKzMjRO0rCCrhOMVoVgCnSRvWej4LXkNzLu7Gfh4LcJrROBBq6ZdlI94isfVA2genT0gr4+fFkCttnWdq/2dizLI9Ug9VLWvGG3/u9"
+      "archive_size": 8167
     },
     {
       "name": "AppList.targetsize-80_altform-lightunplated.png",
       "path": "Images/AppList.targetsize-80_altform-lightunplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-80_altform-lightunplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 8215,
-      "archive_sha256": "82e7a5afa85bcfbb20fa5fc606dc18fb3546d4963f59b4ea3e9fc9ab3e9e9f47",
       "size": 8009,
-      "sha256": "a85a5efac7f54b1609538f16b064711912a7483208f6ad427f22455aec3c1ebd",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "ROKwQsL75dLDfs6jrqPW3uzpvSG0SEW3/rR0z3MP9wqCgYazHDyMLGLyMmraSUrtYHMVGyaofkOk0hGZRav8HuIRK0gBqOAZ2yZnkp+8ucicv0R4IhYVnK5arhmCa1z25mEomZsr7VIG2Gm7q5OEBI/NFQypuWh2aBCTAsSIGskc3DV1q7IobT8gfzZaLPSgFzdukMHWPjeztF7jcdhkGdqVlACxMaZFa0EObU+565qFBmp7X9i5S1lz5hunbZxBxt/HmLmtPORHS9sLzKk94aBGAakRJoVy6MplM22TUki+mwURmBI1wbDUthKGGayPO+q41hnylO1yuerkM9vApbzD2/A6lPV+fhWxGoQwxusYZVmeR7jNsDveAp9dh7TBI3jhiywSVWOkPwZUO2At0E/W+LMlSRoVNPnyG9B1oUSb1ylOUun5x71rKji4XMdpX5Hd+uAkoYNs2V4XL1UY3tLbBT0ZIm0MOSaBoGflPmAdnROztmWnTmOoHUXR3IP8"
+      "archive_size": 8215
     },
     {
       "name": "AppList.targetsize-80_altform-unplated.png",
       "path": "Images/AppList.targetsize-80_altform-unplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-80_altform-unplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 8207,
-      "archive_sha256": "64f9605bb7b89fefb7cb0833b9af7151754a8d100584c67d5e8cb93479abd400",
       "size": 8009,
-      "sha256": "a85a5efac7f54b1609538f16b064711912a7483208f6ad427f22455aec3c1ebd",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "C9Nd/ZLWybNhAIkb18gOmKH+THFV5b8XNbp2Vln2OSt5Vp4bloVoNttoaEyBuFAaRGHLPmj5I39wcHHTUtklSyij/N9LwkA5PuEePFJQ2Fv6cYRfaqFph0fjHkAp+52i0VGGgYKFeOSqBwGkBiViXFjIVXo+5dBJ2KpVAAVWVoTQuYJ1QYeuKgQ+UfuML+ZJgd7vPvYHCR8mEC+lpNEOKyYvIGmPhf/i0V3GkqjKt1I+YxtcGyL1pkP7YpKarlXGvbSTNp1CtrNoG/9ko1Wkz1W52xL0SsEExWng3/QcC4X86XTSTA2xTCfgQQ2MEeMShqwHj0waq6aMKLVCVJQpPEjOXI5jEWN4szlpfMMeMCpsQUno1ijjra9F6OxjU8i6H7JgjoB3tUATFlGNSYh3QAvtH68tEg/yASFIt3Ds8XdPnb7Yl2ikQfEpPJ8yy03c0HE9tXtHJ2RmYrtQ9w1j3ZZxfPHiMuTGdzRjaXORwcf3r2TlbyemejaOJl5n5608"
+      "archive_size": 8207
     },
     {
       "name": "AppList.targetsize-96.png",
       "path": "Images/AppList.targetsize-96.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-96.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 10858,
-      "archive_sha256": "46a7535f4100b0579da95239fa819563353498ffbfe1dd025e6d3386ba79f2b1",
       "size": 10700,
-      "sha256": "04a14c13692f22e0fd9c1f9f2d4b0db5a6359346624fe78cd01d4b54dd4f82fe",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "icEJySXArIgAiw0BtavWOvFfCn/s5XWaW+irMHiArxoPuJPIZ79J1h8t8bBjNgiChu2rDWYQy4SDrt+LjwvbZvc6umAyFhBGJgdxrZmhaJyTCKJCddTXVEYZX/JntWjNSAGGhiZLXCZ6ql5WFE7pbn44aXRVgrGFC7K69Sm2zvQmiGaFGIlWeu7Ve6MhKdCkQbwZZ5viR1fWxreleAuudrb3dF4X6vuOlhMUTDO27niYGObqgBWyjGtqiV+sz/knOBLhw2aCYGZyxom+fy3AUazZuoHppnF55fM5VqXroF1rP3F3UOLlHLga2aUJZ/yT5B+cr5E7rQpYJfAFOMJ4tane+lw+0HK4zuDLOh9DkEdDSMDTFG0SC6342d2phH/EXe9WxtQ1MCp+n2bGoLUQ3uz3dwFwEq59FjB7vv59nfHN/00NEaWpNlq6J3YJnPDv4kW3r7pdIuAa7c1/Huia8cWaCVx7SOuhcppsLejV+4Z2gg4sdL9d4tHwsmMnT3wD"
+      "archive_size": 10858
     },
     {
       "name": "AppList.targetsize-96_altform-lightunplated.png",
       "path": "Images/AppList.targetsize-96_altform-lightunplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-96_altform-lightunplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 10906,
-      "archive_sha256": "16fedcaa22cb326e0e011c8a86ca910a0561de5d654c86450ad8af644f34bcd7",
       "size": 10700,
-      "sha256": "04a14c13692f22e0fd9c1f9f2d4b0db5a6359346624fe78cd01d4b54dd4f82fe",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "ekZmmyf8rVZkdGeFLWZBPwS8Hoa0KZF97CpnYEyaQcbfPSmE0NGfvBK7d7waRqppVDeFLM/KGNLkVMF2gpBI3B3oNptsTsTR+vcQOIUSnktxVFWsG3xVwZHv6pQnH37A62duhsxp66vrB8/BqL0GSKOU7U5BcIzyaW6my+fcpXYSw1fKrg/AluFxFPcQ5UEVs1QF3Z4rkpZgfaiGoI2kOcha48/JqsSEOCCH2NZM7DrFTirSOjxvQl8UwrJop3JJE/9iYl3uqV8k6FYE51aM7rFtp/HASyTkJed6VHAH3aBILVFh4nywLfcSfKOHV2WL6WKQrGTVcRkHsq16WdKhO9w6Ij5mloSqD7+Am/r1OABT0PI5t9o6MckPXGJFMMb6RfQ5gXTtnBaEsL6kTCwb5kfBEmosfwNQh4qgcExQZjwMSNn+AKR9Inq/uSSydzsljWyJ8Pt71SwsMjuT/6qQEz4qPo9BP3kLjFjo8HsDthKeo160mkeg9c2MnZbrH1LY"
+      "archive_size": 10906
     },
     {
       "name": "AppList.targetsize-96_altform-unplated.png",
       "path": "Images/AppList.targetsize-96_altform-unplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-96_altform-unplated.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 10898,
-      "archive_sha256": "d61b7f27bb3646fae33d141701ec6a12dbe4e11e5fb42f90373cd98e842943ea",
       "size": 10700,
-      "sha256": "04a14c13692f22e0fd9c1f9f2d4b0db5a6359346624fe78cd01d4b54dd4f82fe",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "qr2AVYSpBckcWRMOlMhkc2ab7uOnHhaa/1Lzlk/4yU9Wm3cNaTOUdAI7scfSlktNYoCZQgZ1i37MkdY8yHezxVlxC+mPXXLA9zLCulfGoR/8jkdxOQOWvNXVis+impWtTHKq69K0lxvjzYgkLNRvtd2OnhN16ZyFU2GXV17Wu+MzGBwci5L8IQ7WD5QI4uI3TCc92dmUq7r4RCv6UjSPQzuCUGC3RISSKUjPCXShLyx5hcGp/cX6M00dQfamWAeYNdRP8giBdFNO6mN3C3mKbR/SoHO+phHccynAQjbV8St+XMY4QSFo6ZIt2sKnwGi+3HVaAmi7AfjGJgnP5ToCQclB+xa2n8SGl5nRfibz9h4rkc+2qqPgOkCK4shiEqCOLjFjs+EoNFdQ8gF019HDE/wSn3qQp1N5FO7m6YCyxXOTKiKIacByQ+SOPRM5XNVYLr2W3k5sSm5ys1Yc8DKaQmEGpUzpBUeF8pwd2BPkMkfmfJ0bX8TeZsNaJoylDxm0"
+      "archive_size": 10898
     },
     {
       "name": "BadgeLogo.scale-100.png",
       "path": "Images/BadgeLogo.scale-100.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/BadgeLogo.scale-100.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 1431,
-      "archive_sha256": "d617d91992a4040ea3e594a55356894d56d7a96739d2efa6dba5c8e6909d6c1a",
       "size": 1273,
-      "sha256": "73c86599c313c5fb408f55c5f1bd873c1b67107f84b0f9bca0da1f05875ebdff",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "E3okxqHr70AxbDCt312DPUrLoe1pTLJVOOdr1TXenF8V47M963mtfPenHuyiNkxazif4sJT6IDgUYb+XRYY+qZ3oNcYv9uGsIKB740ZUfZtLm922bv5eNeojosBn9t1s9Ox7l4ftW+vDQvE1zCLHg/TiB8rxTn0p2bZ4MeIxnA4q+lxswnAzq34FQTbWlyLTj/XM+ng/cawfdphgq0Y4KetQLhD6/fvF6bnWUa+WS0bNtv6v4GAnITJfmISN+Q6auljsB8YKnrxObCmxpsuofOcG0kT/FkEx4uhuNapyitXGC2i726ihJgG9+N+zGnbnVxQsdaNkX9ez2tBUBa+z1pGetptbf0FKMYX4NxG9YwZ3WWxBF5JJ7OlbWCtGTBr0oJUZyoLtxkN6N/YJXx9h4NZcA2vpAvM1dNi6NXje7UYIg3cGsxqOHumlHQtMqb9VjwEMtUoKaj/LOXN4rTJyEmrEjV8fMAEW/ndFlHSa5y0m9/A6PRVfbH7snaw/RdIU"
+      "archive_size": 1431
     },
     {
       "name": "BadgeLogo.scale-125.png",
       "path": "Images/BadgeLogo.scale-125.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/BadgeLogo.scale-125.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 1926,
-      "archive_sha256": "5d5d21ce35bd13a70dbaf972de0ce4b0ea668681668ac0106a22f0a092b05871",
       "size": 1768,
-      "sha256": "61b107cb0523f16a98b286e63ccf076dc20b8e675bd945d7f7d38eb92beeb1d9",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "kTALGn/tCCVZaCYlj5BG7UplKIktZgFrvkEUgYz1FmspERyZQjtYsRGb7UKMIuj5SEiekfsDE/Pn//qlA6NsQb/SQtco2xihmzzdPWjtGhm8s6HlE1qwivXFv4o7PbgQKNkdIfyI2HhRVzQKnl+WzHtcHxPNEwOvOzHaFq21nJca2TpPHeMpgtIUhacAHwOy2i6crlsZ9NHmRcPxTD5MdoVwiUvHCBVQlUZ9+pZQtRsV5/lRiJWFDTrDXP1Bb5EA8Njbi66BtvxsC5VSOJgA6pRKaMo8q95CeKXk8ZEb/3zrmsjlmGXMK+mTavfUCN9hcwnxLQ+kMKnxPVOBp2W/+5flOoXLA1rYwR9stFh2BURYfqfBvlxNJikref/IHCqLZByk7K4a92Lq2MTPvUa0uVbwI4KVyP4ZuthOSnEsEOp+Z7+I2PkRqhc+aB/q+n2mfPqwskynXSfS6bk0zUAKR0t97Z0NpSKvNg+SR2fRbDpb0JdIXtOQs3gq2rEgFctu"
+      "archive_size": 1926
     },
     {
       "name": "BadgeLogo.scale-150.png",
       "path": "Images/BadgeLogo.scale-150.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/BadgeLogo.scale-150.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 2418,
-      "archive_sha256": "fffb61ded9a35ce47638204798669bfae0d53377ad56c40477d788b34329899c",
       "size": 2260,
-      "sha256": "543881f9ea3874560c291881c7365bb47e64df748eeac29e43c92818d6f99b78",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "dUQaKhn4osqC909TDd05fp48qe6vXYZYzd4mUJrywR6Eu2nMOYrJU2FwkMbBIhmqGRAWLLQRY/fnO5ukn9Np3znRliHUXuY2ZzlRo8AGR8q0+lbg334xaIQcsIt9i+ll/DwM923eo6YfB9Dogippc/v7oeGnjkjLwagJnnhuEqKBMHj4oBDQZu3+qL2HC4xZbsbxbIgySdiz4O1kvUiGDDr7aOV5PlxjPZQypUkgp501cUueq3Ih0p1UEkPRZ3NsjUC6RN0Vl7xZ2XeuH2xRjcyc+0CN/fOeQE9E1j/azLZjUkB/jZmQiElO7DM/oPzuwbWNdPaFEPZiY3mdDZXTmXPjN4imopFYdN7zGpZZ41SZVSgHacbGoXwEo5NW0AhvGRN8XnI/hj0eAgi55fprEmnwMDP+AwwHVPOUiZX5qmdGdEVrHu6/GGVzpuAok2ZOqlkj01xQym8NOGpgw99Lu/pIJLzKmxrmsRDdvoz7hWlk/FLvz5vK0uZa3SABCeOZ"
+      "archive_size": 2418
     },
     {
       "name": "BadgeLogo.scale-200.png",
       "path": "Images/BadgeLogo.scale-200.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/BadgeLogo.scale-200.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 3712,
-      "archive_sha256": "78b989c9f8bc592089d3f78cc1363b0eb0653b1d1bb3ae2d97c4e7bc34a84d6b",
       "size": 3554,
-      "sha256": "c28b6d6cca45b01e931959a6df8758f96bbc6b676571e03211b57a0c9cd3369d",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "pWLhzFAVpBucQYEXv22iqbHjGRRoyIc8Scv7z/ooLo77wuZl21kL4j4K07zeCdKsY/AW/akcp/OMrJw1yxBhS6Nsqw3GouQzN4B3lj0vsrB5OwyZDkCLM0BSJ8M0n6XAIe0MAipCXsNtd4ir0VgYTVxDomshD6U7UsYIAVq4Kl2hzC8rm6/c/f6yamibqec/TluW4M1MmpAhS5mjsMtJhtU+ovJIYkZZeJItsBpx5zd6MC8HvmEIdNxG8njk+M+ZnH5/37JuJw/ZzYUET3eQaXhPMtG19EhPS7pMwWjZjQ1n6qlbElcCUAzRCXIASnaV3ziGcpCSGtUc0GUeS8V+882TW7OuvkDj7vpC0hItzcz6Kp8DOtj1/hcaRZYglTUzC3e0+Gf4RnoGxttxfv72pSgXpnRDHSdevxNp+zd7KfJdQ6ac7rOuilaafs+OBZLqVukYSbLeJ+fCFKlCwQ4PE186ucdraLKAFYF6I+n8voCPZA8zFfsl+J2xMec7n5VL"
+      "archive_size": 3712
     },
     {
       "name": "BadgeLogo.scale-400.png",
       "path": "Images/BadgeLogo.scale-400.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/BadgeLogo.scale-400.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 10858,
-      "archive_sha256": "5666f82d2ee80ebde5831e541c22580df067588718edaee4ec42572cdbf81c3f",
       "size": 10700,
-      "sha256": "04a14c13692f22e0fd9c1f9f2d4b0db5a6359346624fe78cd01d4b54dd4f82fe",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "g6fXwsPcdDEc0XwdkbLaQu3xcEnanvm5q8T2Pesn5fNG9xwkYsb3izkttgYdc/CxKvTtrKtksAKO5D8lXjy3K94sVJbm4ONG2X34R/DIg7LFMiLfShs6gqRboliDII+fLsEvzOXdlJv/PkSKtyfsceUvKdERNA0jA6CUioOq1Ik/ErWdr5uzsNBet2coJVdtlVu7yo/cVVSvg5Qwdk2O/BzifIOVWWm/MT0n5MrKnor8LCtHMqloUdNot/XYQlF/qNVmsoC71V65AOAyNFSLsQzK8wUTKgz7S4gR06DH7c0tcKQ0TBurX6lm4I5ncSfgVE5IP6dUByEgEa+OXpAOA9OFjZtILZuNtxhsEXTbWp/H4Gm5hfgsQVmeG1Dp2Y1X9etDm0Szk/oFz9TlZYIRvrW3wmmaDajW3gbvHLdMPrJGIiOKOSJR/MVS/l3SBd8SxiOGLbiAZkjG/oslCXcQt6aWtBwgbSJLgALypOMPR7O9RlWIe3fm1TzPkH5WuRFe"
+      "archive_size": 10858
     },
     {
       "name": "LargeTile.scale-100.png",
       "path": "Images/LargeTile.scale-100.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/LargeTile.scale-100.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 82049,
-      "archive_sha256": "6434300232381a02203ec02468183021841fde6f6f549f6f4975fd4da6cf28e4",
       "size": 81888,
-      "sha256": "04a5781943a289dd7f0c3432340322dbc3803acd73a2673e8cb644781b70ca2e",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "rYNLfkqgRZGsJzYALvIYNK0f0aJtTYcpxGgiMrT/IkJQ7G+zCQuL9ZD1TwJBPIRBS2iUUrZM4YdN6Gs3a7SYVozhhTy2PXd5she2+4qed4nijd50Yu5a3Kn2zDr3V6tLB9fQ/sa0CYWg6ScAc3AEKkNWCYLSey2OCMwIgBK60mlQHUNOziWzASbAwXczPmBiXLi2xDs0T7Ge1bDOmyCxyszN+wkBGmo0mAJJ/cDRSOzNQgY5ZwyddOO6JNkuSQGf+3rkHdopdQ7BxMvaQc5ZrSWymxScMREyll1UTFIp+VHOEJ4i5flDdccFZB/QrZTYbI47nfVuVdAWr2NvWaw+b58D0TZj0iDsJ7BXkh527eam1OnJeWawShdbySFksSJ3GmlpSDSmn34WRd9OtFBnn8sKMX3fwAExW6LqM6jYCL/DDYLe1TDtZwAjM8kjC3U4EhZkYLg4ubUW03OcydRU/mhb5/ojIBsNAjWkkSCIS5y0FHQrI28LRfT5A3MUvb/l"
+      "archive_size": 82049
     },
     {
       "name": "LargeTile.scale-125.png",
       "path": "Images/LargeTile.scale-125.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/LargeTile.scale-125.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 123606,
-      "archive_sha256": "aab33556f4bf1ea8746e576b537781946233ac9d3509633bbcc4e714befe50e0",
       "size": 123557,
-      "sha256": "a5a953423e17e10b459951ad420195a08ad694114b7c7e4a490843f38ed6bb68",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "Q4ACNJRcddgvChvDfcNwY0tZX3zviZRYhh/9iElP/Yc8ftXlTFkZNVLjfnXyCxCWgOxPrpHnSzZviZHLsjt1hjqaGdRuvusa7WcRnVHHcFbeCd2r5iYT+LpWKd7Ln0Pxc1pSxfVpSl8D7E7OBGyPLng9hB8vIDGenp+WN21FKsPs0of8IsAGjTiHWRNALwLCaewRqmVE5WXYhaPYcZV+eI+p5PJxnXySSMyQuKqeP5JFMjtOPlwQuIMYaa0ArVz1I4oFdfLWdh8FS4qWfhZo1vTEaxDM02Z8OpUyo6pz53dmiU8+Ph55pSR82I0SnHRi8/g4Ad+ASm8QmnxvHrSUjwHAID79WXtYGRb33qAtdgjZQDce/zGkHh+YWmyqxQumVxWSq2zwVlDoLshtDBydYC/suLYxk8DYtaUrjQwnlQv1X9X1xMXMISFT+MqhC1aXwTwbl2tg2vv1ZsFKueWJSjJ05iKrxr5LH5PFcAmuf6eNohv3wssEV+TJ7QYjJm0U"
+      "archive_size": 123606
     },
     {
       "name": "LargeTile.scale-150.png",
       "path": "Images/LargeTile.scale-150.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/LargeTile.scale-150.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 173636,
-      "archive_sha256": "802449c82d511ebf96458707526ef299df3e107f1f9256feb941a6694d5b3f13",
       "size": 173777,
-      "sha256": "c6c6d77bdc2ff09fa210b2be7ce0730223007126ba4de41544da40a58a5f8be8",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "qgDzwzDuTwY3TvK+n3R6HloEOSrG5f7MFdyd3vcPk83Ue6a2N4tYPQHRAzCRIgIIhvpzelaga25OPdlKFreryE85gk+zdKFTmsZX7eqjFyQSB3FuetW8CzRf7UKBq630q4vIUnXlhm0emaQSVvd0+P4w+gWQOm2ohKdR6e+LOz/IklsXFrWM4pQN/SpJL40anCd6IpqMwEUBUerAUcTSgpLRmyvY7SwbBAoY+WL7NFx3XZCgcG/MVc+mX7Pie8H0+Le4fc2T/nSYYR/qf4Tq59tM49YnEhOpLW5QLsdL9/MoinMSdvBJznsCkMz7DsCoJpKoJV9Wci62ys0Vi8CisObYDl36c3+7o6PBL2XEdmFeZj3aeK7A4BZE1WSJUGzbP1KXNuyvHrlw8yPW50Ckk0zD65UNORmuswO3BX6HGVNkmCEjFSg96EAOaGqX/dUET7Uf+XlNg9XDjst0rVduA4u1mBSGKgfIwTCDYqdVrkxMoVtVK7wafQ2OuLuMrzqr"
+      "archive_size": 173636
     },
     {
       "name": "LargeTile.scale-200.png",
       "path": "Images/LargeTile.scale-200.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/LargeTile.scale-200.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 294187,
-      "archive_sha256": "6cce7eaaf7f5b33992ef88ecda757320c65359d7246d189bdcecc8d86c97f91a",
       "size": 295308,
-      "sha256": "aa1e2f8e66b637a7571b44c3ba501c5c2bc1af938c4513e0a7ec385e49f15f61",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "uE49VY4JQpwnNWAMH9HDce+Zf7cDhX612tSNbbv/6Rh8j+dl2mEXVs+5WVk39wKPLIGTPB2p9TjYm8l6eYXXgeV3aW4i4gCp3E+Nh225qonEuam+MbgSeSKyYwyBYCGdSJ0yjXq4cZ6Vo8GcjPTgnA4lV5BEQwHNn9CWIJUhBJBcS61pukMF5iSMp2EM/6NtOnmOflydlzPsaLhhUwKokP+aZrevCeHij+6XwIUDkosZwat/BNkbaDgIY0gO0GYWixTt+k9983n749OdlvuhbDA7xdBQ7WB9FUss4tVkPWbjEsHERaOz6EAsHnKPuu/w73pQ3E/2h0e5swbzxlOdw4GUu5jnqR6YxPLhhYtsx0Oe6x+qyjWQ2RDzukZPDcun3JgcJmRy9mh1GH6P/XoytGFajYA5QlomhzaKW/e/FvP3ldePMUzpNsyj7YFzuzuWZmSgJBV4X11YayL1pQFhz970uF+8r2f47MrfiGj06EP7Ro9ou/dwp7kQ1gRtsV+6"
+      "archive_size": 294187
     },
     {
       "name": "LargeTile.scale-400.png",
       "path": "Images/LargeTile.scale-400.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/LargeTile.scale-400.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 829665,
-      "archive_sha256": "d30e3fc99e0399148ebc280426e106872e4524c49201515bc07ee871a30f23ec",
       "size": 833752,
-      "sha256": "86c425937ee8b67f9c56a41014be9464b7b5c636d4a0594f75765328f476ca74",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "PYOvSwCRXbh04uWCbqa/V+KFczoiFISzwxPSu/0Ea9WqSH9BDp4FC37feGkMyRKTkMLdwOCryq69XzD/109DQJV+FsAX1RQwn9eSZepp4eyYmteUxcbRdCmmbByJvInj2B0qx1C03F0Do3MbM1p9Mfr6j+YnwBJh8WxuVDEe727yswzz4BpnzE9VjHvAhPSScQNxqaphoha+AzAZfWwQCPf/gTKrEhcjjQs7TlXW08KRF6Ag87Ssd4ci1LY1WUy+BL7ruwkMBz11/QGtRDh17N6x0JHgISq7FBQSaMUyQyt3qAe8f0n+ErnyHzIeL1DTLOZzRXPLqCh7X2D2MXbcMMNYgy+5ylWiOP0NIKoKOmsKMWR26Y7gHMw40CB9G5w3wAo65p7pAfPK4d9OAiLeh640ZEqbDv/SBsgFXrpScbT1avlDzdEvqVMD6F/v+WK7EomZvo0rffWmQRT8d8bji8pO6+sBYcuPv8S4ZTnEjV+Gd80sHr2RL/avZY3pokyC"
+      "archive_size": 829665
     },
     {
       "name": "MedTile.scale-100.png",
       "path": "Images/MedTile.scale-100.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/MedTile.scale-100.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 22968,
-      "archive_sha256": "112d56fe314d4a677bef5e793404a075abe07d34b74e7246b53067b520559204",
       "size": 22818,
-      "sha256": "fe807056d06c4cb14ac95e0a7ce5720e5609ea1b07404ff9358bd33f277bcc79",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "Gu5WNnSV4iqX60oOym4Gayza/oQjGVlwNME2V5cmC7gFRGF/ZhJnUno8ARraqTZ/WU+3fKegWNdNhT7M8RaY/O4WPcckGKgicO+6t1e8CBkphuw3LZuEwuO7aWV8aWsAV7pydyIkdPYtHTrvG1VIDVXLsw0mAebwTAMCZYG0PEbZjy/x7ZtD41a2WLydi0cD1s3Seu1LNNvr2woMI6KP7i7vKfrN+AJbim6btGyb9AjDAMIbimzyVuZLHFFdEYUG1APYiI8Na6IgT5296PO3q6+VaocHsogOd9EXZogrvQh9KjmiIhbrhxLx18ZOdJmblEnrPvXy2jqlYKM3Ayn7Mq2ISrY5cqfScY/iXbMbQ2/fh4K55swSu+ocAZbPQQZGbZVJvCYTo3OGemBLohxEFaFmDcVxfOu37mDDM42yjK7M+/pljvgd6IxT7D+cyKP7XcDLTZrILZMXl+/VvfMz9aEdVWkDAQYh42WA1F6ahP5XGST29bdasiAQxRQu1i6e"
+      "archive_size": 22968
     },
     {
       "name": "MedTile.scale-125.png",
       "path": "Images/MedTile.scale-125.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/MedTile.scale-125.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 33521,
-      "archive_sha256": "f5373ac0b4325ec771150684adf2f89cb9f828d839958899653d09bc04c3de3b",
       "size": 33371,
-      "sha256": "0f173ab3abb392bd9f59681bc68d4604c19ff52500655be843872c8db8d57e98",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "W5OOnF2RqBGzu+f5twQcy0W7o//Cm3EbhtyZNKT8PoUDXJbLkJM2mqBhpqkbs01+UYOMmsmFvVtRLrXTYeHbZUiF5HfnaUmq9ghm/MLNwqn3EuWAwRLfgv1oFDlYZIyvxKJh6qt9XmC8WQBjcYR7mvGPoCRDz10CiBrk4cE/PUA63ZSY+mqvpZOqqKpuTLH9uGDTM7yEgi/aM0sxbDu5F6g/UKVqdIlIRllOLPluO0GFZSmaZPHMkb9kGjmV2kN50Im+gOGwE11y7b+PoBs1HxX9GyTpDPwgYpF1grlxQ52ZmpCrStj5kBGVoFpDyweHc7CAUhtUONRdU1KB9EYkHKsrNuIQL2eioaKH0XjOnmafacxL4cJGyFGUWyhMorO95t9cfjyeVslzoSO7Y+akz+yHjt4UH3kVuRhrWaG16dXgxJDH/HkHsUKs55tgnrE6UKco8CwZzYwYbvbD6HZdLLH8QAPgb+oorLEeHApwD3nUHM+8KsUdjYbG7S1MZwUH"
+      "archive_size": 33521
     },
     {
       "name": "MedTile.scale-150.png",
       "path": "Images/MedTile.scale-150.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/MedTile.scale-150.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 46190,
-      "archive_sha256": "84fd6cfd5372e307f5d5346f60e4e68b330194e7b804973d04c77c7142474e5a",
       "size": 46040,
-      "sha256": "eab5fb6b729b2672ae72a4d79539841793cc4cfe5d571ea798e5750611cc02d0",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "C4WvB4m/u4ecJ71LU3n/JGJ1Z0ZORXhMI9STr9F80T12depazVj9DR33xwL3T//ubeMzYJPozKkwNiAjW15qnSreJrSpjOjwLzN4N02CFIm2bC6+KXZDdm+fJfPLTXi2ywG8XvZ9I1nVPrVDIr5TdsypgGJ90LcwJWjRk2gVOpJK+DD+eFwhzoBKxs3JxwjgI5XzHRFffikWMl/ObKuMJuMETXlDxcDH22rzVLyPgjrtOD0U0v1VR5eN/9WEaLOZJRbDMXexGZp6Paaa1KnzqOQJIVsWx8tPEsVjb/vKP9Rb653Dul4zU9y5HM/1LMuLcBhRjzwoWVOyR1lbpaQoAlJ0kEXYjBKS2PMKTXKpBqylNva7LWOUTFkuhmnih1BjNTWBctfTpIAUqr+lTr06UiEXlbsGtJMMKS0PNU4FZMCeB3pk42fy0gkGv+LcYlCmYUoXtHWndrOfuXFZcTCdEsi9SWTL63hZeQam5QlyI3ifbokkJbAKs4FT7nEB5l7r"
+      "archive_size": 46190
     },
     {
       "name": "MedTile.scale-200.png",
       "path": "Images/MedTile.scale-200.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/MedTile.scale-200.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 77612,
-      "archive_sha256": "5056bf1ac6a9acaeb11ee0b54ef93acc4f87c8a9734d8f988a353e5f3f1df21e",
       "size": 77459,
-      "sha256": "e92c8bd8d211d89df9c8f3abe2b1f19710152a2ae4ab1e504982d286e3d6e23f",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "T5G8ZQlZmnqdCU6tyZeXlYXrrYISUOpTVw+J8Xk7AJVbqiQ8pUQsPAJm0o3H6ROJyggrGFGO4MQs1tpu6i5ilBwo4cqN5YmENxzcBYnjJpHeAhAThOZhBhS1lsx9Bz8PEr59bWT+KGiV0UnaUBzwmChmkdpwA9TirNYfw7tbKU18uFDet9yz8XnQkvTQDYXPWwMRol5DVAVtxbExQvovV98duKic5XP9BOivskDoNunWXiH3OcKn0N6S5PfyBslQFj69dbTpkP1l+KRtDTjNGUwW1JhT0WKC6DBtUlW+pv4t4Q0jwZD6h7nVYmv8KRIbbkSNgABEd0tdnrwEOiEAhPP70ulMnY4DWvcqZ7vzcEifThMS5t5uTSRl9TbzAOJxo3jukoO+3fgcucT0VgYTFZE+lcoAp1A2n7C9Ii1KNe5Jy8r2oNsBM2Ap3pTVbBD76xWJ0T+YBeKOhl+/K55HbsY4e6J0fqSqbj/q1euo6pZYFVVPT70qeYmGbYzfzd4J"
+      "archive_size": 77612
     },
     {
       "name": "MedTile.scale-400.png",
       "path": "Images/MedTile.scale-400.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/MedTile.scale-400.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 335632,
-      "archive_sha256": "74e8b19e0038bd22f96e46f206d0e2d46f2a03da8a1b0b31d9aecbc8c44b1dde",
       "size": 335464,
-      "sha256": "dd9c4eacc008210150fdeedb08a7cb661ac52d1bbb827b44c06fef4bb1244d01",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "p2FdtVsm7gipxC2zkGp/jtu43jHQR16CtmGVe6YD8V29j1dq/qYrGnOklt29oExJavaImmuieHdWzTqyn63XIWy5Z2ZSIKa7YULboR3dQ/YXxMfstdI7DN+qizha2f8bKfJP7DhuU6xzjmYnGVnrMi4WAE+ZNoBT3Jt0W1/Ysd3XgACNVwDfoYjns3HqHtfw/+gnQARjzKxjBADulhGY2X/3eDWKOpnsYgNy+IC32kYTAmCybqlW7foqb/QKisaSAP5h8MXn5DdNE/rkRGv7Piezpedh9PWOG7n4ivcqu7cXZWJBONOpry5j87W3hqr1Qno5ueZ6Ft4hALBJIKPfa6rPhBCEjDbLmZVRE12fYJHbRZw2xdzNMjPH1BmeOIPCSFTq6MPYFLwtH8BGQK74tOmAnMV/4s2BYmKyPKcy3TAmrWbejWLu02cKi0OObnXUNdFlCfzsYyrSPeG6xnPHqZzKAsYRqsr9GRdod6/ETjXaYGDntIIXFEmCs+LJ81uT"
+      "archive_size": 335632
     },
     {
       "name": "SmallTile.scale-100.png",
       "path": "Images/SmallTile.scale-100.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/SmallTile.scale-100.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 6587,
-      "archive_sha256": "3a4903d5f2f47783f5325b29f9f127ebcb67c4452cf6cb3890d1bb810806b8bf",
       "size": 6429,
-      "sha256": "df753acec69fdec9e450c3e5a87aebd8a8d958665a15a48d33f2d56bacd781ba",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "K8e3npfThFMrhX/GOX9bNEu8+KexQKb6rHyVeq7jN3VD9syOyaqS9+pEV2tuvH6XBYDeZi9vrZdMJgozutimBZVnHACoAfPIMqAsIPtiIRIPU0HblXrC0H9ujiQ6XDEejYOyDgPCiyVbkv2bETeEcOJMG71DTT/FjMZw8tjjRBv4b1kAFKQGXofrpHiD0vLvx/FyZFYLirN8XrnmoFLRZkUedkwNnfQua7dwnmLyR+BXjeXgt/fMwCQzu0/QHa1jjKujsxa9VQilaarTSVKKnmu8EkcawruLQTzDkVgfBk6v+9MC/nbNlo8K/3t89D3W3OlUqxnlTtdm1izzKker1plEFDvld0Tu4EhCjkU/YO7PqTFT5gocra612GN713dliC4YuKfLg5qpQB3HhClncOyRSYrC3CFa4yMXDl9xrClDdyPO1ZspD88ZU3JCG9GswwS3tPw+rqU+3zx8rlhu6c+vpwTRQBk3NzZjcTI/9eRpjgqpFbViobpX+VCMiyvD"
+      "archive_size": 6587
     },
     {
       "name": "SmallTile.scale-125.png",
       "path": "Images/SmallTile.scale-125.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/SmallTile.scale-125.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 9471,
-      "archive_sha256": "c3b85936e341848af61c5baa35547f23f6485f5f36ba9becd87330cf59a30223",
       "size": 9313,
-      "sha256": "d02c54a6951517f95c84580b4489358200386a00cfe4fcba6e33e59550a57dac",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "Y6Vbm1jEGxX+dSi4f1RfpfuAZ2VpbcqKyJcIdFA5dMAeQYiyJzMo0t6j1T/xHfG4+Xdh2xQiC3202W/bUUT/4nFXWUzUbQdySwbMJrz0ssp7+ZKc75PaJCRkoJKO8M2X4VvH2LtqbHY9IpWW+G9ntC6utcdrPDz144oNYvIuAbnLCRtO2i10vEa8f47jReziMn8YIeBFzVr5iRP+aEHg0GXYhKDS4WgLw7xamNpJc6daF8hMb0mBv6erWqGRCXbCob3FSv/gF9s2C0HT0GzQt0T/KlfzfXF0gLy3jvTQzE4RNFbZmlqgH78ZYn8pmjuPhrVI1uBvnm51XWiiQ2nuEfu3JHcLC7iEy9sgukFu4xx19ftr9DRaWwXcAhZmW1sUK5a9IlWBJqp5YiHAAeZelEtMk16mhTKRBKj0X/zE/r/lKraKNSt8yfJf8KrQnXHPCghdFzY393Z7S6DqyZZSA+2+rG7dA26spHeov+EM429khCJTB0kph+QMm14FAWbq"
+      "archive_size": 9471
     },
     {
       "name": "SmallTile.scale-150.png",
       "path": "Images/SmallTile.scale-150.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/SmallTile.scale-150.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 12821,
-      "archive_sha256": "320782e335ab1c45efe9e777291e377bf2d97e71261a20d4e079247daa0b2240",
       "size": 12663,
-      "sha256": "a033d8eb7ef172c8344fb9915ecc18f32a47e7577b85a82d18a9bea6b6dd4c0f",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "a7Ytg7X4GOCspaRCg40uMoLWGuEm8SpOffOCrWYoDFFJJi46JWYX4oW9/+w17YwiLfEUJiHFfzYY+rI9ziXOl4X0grdx3/88t21SvbtU+QqgcD0K/PvaED7ZnjB7jSuu7pCXAipPMpX459tgUOD/v/b6fRjR9VIpT7Ap9AIwLBIuh1Bm+gf+9T93dSZDbJEfaxcDjhan9O6ofn8+L5AtzkKLCHHmgDs3oIN4zXBNL52nQ+kQvHDVKNZ+qRy2ote4n3O47eMAPCox+P2HDYFKdXskfXj0YMBbLqGu/TdJ/+lp9ZLdhU7GyEaNVLKC9kTnL45St2fXDwnnrS/4eRT8VCeskgkIJjAHDFkMMk/4oBcb1eXIohQlaiN7CGo+qFSyWeuSZ2ipM1Ghzv3m0j6P4b0+Y7J5Eei5s5RnFWS4Cy4UAsteCdRPmJw3KdwaBgNWuuawwOoG+QudxlkZGeTGO3z8PFVTP8NAfG44JLF3GtABt/O8dhzK/FEoAe/KpaVP"
+      "archive_size": 12821
     },
     {
       "name": "SmallTile.scale-200.png",
       "path": "Images/SmallTile.scale-200.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/SmallTile.scale-200.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 21075,
-      "archive_sha256": "22c64f510402e32a2ba1b2af264ac228aeb211f80a1d0c48a0677e5714464e6f",
       "size": 20917,
-      "sha256": "d71b2111f57b527c18fa4396e5841115a3cf198e4de6e0e12ee5cc526a1a1a00",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "dByrlrxYL9hd2aLNYvAx6/67PdFpiKb6Cqzv9EYfMZEIrnwvlTf3TXiB9PVvETD6P96DKhVo0gEkfMPfULBLgqgXenAEALA/3FqsG6MQNM0ZIl4ZM1I5Ba4PaWmiVBVGwv1Vizea7NCkQ6bYDFn/27KE/4G2zEV4PL8Pcpkus79Ij4+vCQClwGm18UvarvXSaP1NFHdMs77C/TYqXhkfQfWV1W9i5iKItqGf6w0FYn8CiSlZNq2CvzOFz9kDRerLTimzmJNMjM50aeJCyZDoCN5vYLocMFT5KwCV/yXz3DXonXozbdnTFXjqsuGf8JqDMWr6nQ3rrsvkRM5VVvrarp8k7AnJtthvYSV0Y9nH3Y8GoaBufhXH+B86QgeqxJK7xTuBQAPjgYlZMIE+dFMdt1q8fmvXC62JRKfAqg9bTr/WFNiXh9QFVYE3+/vNbmpYD5hrgytMMGQbJJbK0Mvn2ip98seINZQ8pulfTbi9jR1emt64m0BviWAc3WtX9fMC"
+      "archive_size": 21075
     },
     {
       "name": "SmallTile.scale-400.png",
       "path": "Images/SmallTile.scale-400.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/SmallTile.scale-400.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 69906,
-      "archive_sha256": "091618ca328bcb5d516be213a93a9e7d4dec5b4b3cc63dbee4f625174689a587",
       "size": 69745,
-      "sha256": "dadfb21eacae4bd7c0cad948f70314570f3f2a30af385d24073133382b868b1f",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "lMmsNE/2hIACp1vwSpcrwl/Zmco4RgJBYY2NLdRcNAz2vlbVx4N1dbjNPTr28o+0Man8LlfIkVFUFU9AIfCZCgwV9X0+LXDxdG4nVsN5c9gq/lcCQcBhzM0OAQ/VEyFS54uNWdAErL2cALVtaGXP+g3N8OKnt6bXMjubd4fb5mojbqJcRC3oN0nvOW7a8XFXYasYDV/nospeXIwoTBg3fN8RL/rIrsF8sQw6LHWFQn5+1tn3VgQFsz9em70/hPIFsvTWNBGClwZ7W0tOwOP3is3TiFttsEuxh0rzzQ+FvZ/5TJgCnxW+5cpbXC+1vyBn0rcN46xJmxlZL/v3Kshbvo8wEkcEiN0mgEuh5TgZ6Ey7zd++R3Ct/5/oaxuIdEJ7V1Xqa9nPkd64NDfU57YR5zecNzih/D+jPcavOwCpOcDkSzpk6YoR9m5gSYMjCLHj0MfuTXK4xHsjTyuxX14cAIdi4YAxug9muJlgZoba7i4J5wYPpzJo311n+Xfjx8Tj"
+      "archive_size": 69906
     },
     {
       "name": "SplashScreen.scale-100.png",
       "path": "Images/SplashScreen.scale-100.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/SplashScreen.scale-100.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 34007,
-      "archive_sha256": "311266e87c718af038d87879e94060319fdf863f0fab68f4445a56934d3bca9b",
       "size": 35004,
-      "sha256": "54dc51b7af1baf43d4363f3109ceba12f7774fcb5dc70c28eaabd7f8abfe4823",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "L4m8YaqWNWhW3P3xMEC4pec857DwKfxM3eIF2V7i4uCGnFFk/kVNw7D4JW8XuRNoWC/wTDEZNIZ5BHjEJYncL7ZeFSf0iajNTGbfCYiDV+wc3baPzFAJz+yyb2uniLiQBWH24vrhF7bN814uvCLrynvj9fQzqncnDSLYPTvNhvkn1O7cxvg+mdFwEM1SSE4F7dOMvDBIenBuXsrwtInE18nzJBkWEVdx4MNbw/cBJ1Zlszk3gPiIW6qyN23kR5bZpYmOxLLWclqlSQyCFc7WeWgW56nSY3prOejF9PC6oFgVGEJyBCNY4td9f9RgEfJqcECSTc6WkPsLyUP9yl3FsUa0XHFC8CEFNwqhgva0Nx1s+LWlTayn+ZWJZ3JFLuJYSezpbh4og+lePfLCfs5o8DqnUe1iLx2lVEfmn9xBwmM1s7u02UCn2Ei5ZpAGwPTBvya2liyEHLIvkI1Eg4QDqmsYkmTOL2TpjNHvFyvTQj+j3O1VQMomHJ6Mxcwt93Hf"
+      "archive_size": 34007
     },
     {
       "name": "SplashScreen.scale-125.png",
       "path": "Images/SplashScreen.scale-125.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/SplashScreen.scale-125.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 50218,
-      "archive_sha256": "a7c41fa3420fa861f9d36c3380316b89f2cf266e63307cfe125b59fe8cb70d2b",
       "size": 51513,
-      "sha256": "42a44859dd83bfb8c495cf550c06006483b19ca611e816a5690b2cd05018a3cd",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "F7MDB18A7xKBqEHy5mXPJkUGe7tcDPpMgNQ6Bw1+mKoaqPwEQGDME4/gy4SMP7ibclNtJxaLolnC2HUlqRQXQPLpbcod2QQhdyVQkXwEMTajmNy5pskDfUKJznqcGvWBjYv4KJk7sThaWyv12+aOu0DM2nLb78NofjnqvxiNG0Ragd781JHPo+/sL82gcjplJaCNg7h9hsQTRDGfzWdTz8HXT4EScWXjYEfx/l/LNV8HferP7fvcOK69QInEW1sWzmflg8KQF8itCIk6Xa0n+a7eUsDmggFmvChBQowG8UZAOZkZ0rI1hqECzuRwZNGMaMEUdXwCIOQbXMcEQZpeyL63j2M5LNukT++FWOhilTKLDM2/FVsmg9sbdj9jIcx3ux02keEdL4rwAwRzG5O4F3V3m+lJbsYopj21A6c+MpIUukHQdauLOVIbZaMCaCm8Usyec7rMK1AW3gXjXrO0ko/V6x3n6kzLO4uEf96SQv8bfS/+EHhL/k60DybN0IZx"
+      "archive_size": 50218
     },
     {
       "name": "SplashScreen.scale-150.png",
       "path": "Images/SplashScreen.scale-150.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/SplashScreen.scale-150.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 68817,
-      "archive_sha256": "eb3aa64c0c19f2b9048fe53db89226c7c48522370c66f047daf09582a58910c9",
       "size": 71112,
-      "sha256": "d35adec24efc80612a362b5830b3ab5c8c96c5f34617be2f80f135cdf10f0766",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "VG2j72wyvOVGzns1CJ8LLfZSurOs/BYl5Bup6V6kFs9p39KtqpOiWr1WcL2n+cvB0ATGvLmgykq8kYaw1cBYVfUQ1xvgc4hUGeN/7oY9sqKPhlAM4mSzn+uQFtbyLQfuSJuVj5vSELYgbeMNUGuy+CLdgG35MEQ+E6rIPOLp7SbVr1nAKDPHfpq4ID0MGOfgAndhitTLMDse52LJxML5VRZdKLykchSjZF8WLzGoTew6LpJgLIltHwbHUE5jlh00adzal+FPbRSyuY7Hf7kj07mvconwaQpxqfqz+RseTyE7bAmGlfG1fVTVvKo8BCiMWd8AZ2jQZWvw5+O3n7+T4/wizMvJm5S3KS/WLoxD3M+H+ujc5388qQXLYuhazzeZxLWMMGq5Q4crM+s2ZFCvc8Z3G3n2cHcqIARmIMbq07vKDmjNodTIGCekOYbJbujSNOzfov4oXRXsE6wtV8nwA9gDl0AG0NX+BTXX12i+Ddyzm/I48XxSK70Hrhr8K2hF"
+      "archive_size": 68817
     },
     {
       "name": "SplashScreen.scale-200.png",
       "path": "Images/SplashScreen.scale-200.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/SplashScreen.scale-200.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 116757,
-      "archive_sha256": "7ce753d85c25043fd784db30ab68bfd4d7d68b4c8281249d0b12258f3f05c5a7",
       "size": 121308,
-      "sha256": "4fa8282e89f4764dad66f3096a3874892efdc038b072df659e6627b2fd1a72b6",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "J5WnYrpfGH9sqUds0H2ERZZAm6aQiHvUO20rS8A36pxd1C8SKIw2YYtJl+y62Mhw4+iP1pOtyBgQzfxJlfRh86/QBZbZ/NU92lJGdoZgkkm51tkWs1yWtF7SSsuCsxNJ7WOhHRbN0ISFk7aVPS2d/qnsYlZrqm56XoUOFpeYpSskOKyDpNP7PWOyWN0ecQAhn7vz8SBdmwe40o2iSvES76g0hhTdLDsSPv6e2cjXvizkyoKsCJ7NOhxfqOW4ymxwSb4sZ1VZ+eVUEWI215YXiq2KTkIAYDeQEj7Cn+JMPKYUIM8AfdSNBXAvNgoCZ6YL9Xi9ZRSP1KhqYgL6QOGMEwfQwWfFyJxgZk6KtrX8exj6Rlr4NC5VZciBvrmZ4+NnkIIZ2hr9FFNN35DKOvSVN6aMgMLGTdvMVqY6+keDgjusFCNedKX9BquH5nIIrB6HlUgfy6Fs+QQor9zsbrtUrRu/M4P6nCrf7vZZ6PRbb646DD4YNOU8R0hp8VcWmcqd"
+      "archive_size": 116757
     },
     {
       "name": "SplashScreen.scale-400.png",
       "path": "Images/SplashScreen.scale-400.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/SplashScreen.scale-400.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 400870,
-      "archive_sha256": "cbb52eeb72a1392cb6ce81af8cb5febdfc62ae0feceaff32a11825b49981105a",
       "size": 414801,
-      "sha256": "4966335108dae45d00c84da2386f52972c32129b8cfdba0d3fd7fde465bf79a9",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "gssq0HYAwTNxglKgODBSH1LQdolJRVWk8YkrXSpPH3SPZQq3rN7i+AkYMHhWUQJrLIPLGSvN4jtvwevlhylwJHF2WXcsg8139ObxFzJPrRSvtRUwpouDvNR+DGDOXAGEYNQ2F5w17k2GiSKUKYlzNEVATKfOuri77VOe48v61e7MScU3MvnWOY6+g4p9e5PI9TwcCUE2ZLB1xuZWXhbBiQefan4K7rf9jWLQUl7jsM3ToAtZifVfi4DKkGDhcP5FY8SIlVR7QMgO8LYoSG5WATirokTHKMhMZ0/vLlsIlscjBxBr5xebkKafM6+0VpcR2yIsML7smmsimZw9aHS2JllFvBQ7NQph6RPCUGiIXT11PEmEZ0ZJmns9vq6XCgcizFVZlZrHZEmyA97fFrvtg2G8tyVZaDN4OMqygal79eTDVwL5wB+Rb8EvmElfho/BglH8PaKysjd/d6+2eQCmCQtcS4dRxbbTMZMDr5i4MfcTqpDBEXRJjLgSTdxQ6kHK"
+      "archive_size": 400870
     },
     {
       "name": "Store300x300.png",
       "path": "Images/Store300x300.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/Store300x300.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 77604,
-      "archive_sha256": "fcd69d084c927750e90cda8ad1bdd322269cfd56700a4d0d63a4c6c90554cc43",
       "size": 77459,
-      "sha256": "e92c8bd8d211d89df9c8f3abe2b1f19710152a2ae4ab1e504982d286e3d6e23f",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "n/8QlqI92KuwWCmwdKXXYY14LhG/ZYxExS6ZNGsque0WCwewR8LIQ4dyPUADLLMNYPJ/qgOdmjKbJewB8AiNSktSy306adkh1AhRTdjNDbS91RCEGqeVBzJx+3bsK3hptK+bI0a9fPJyjY0fjiWUpEvHJrumkYqnNffvW+5Pgg2w3+XVMD5MVYB9lXtAwp5uDea6Laj2Fzp2qthcYxW3vO/F9fF+pRd2fgsoBnOSPOtJmutN7T9VUy4gFq72yH/xqhC3NgS3msbLixdS61zaj6hEA4UiiMMezgR0DOcVMpZ6AN1eEvAuOcbs+J7Y4EyZdhbyTBQQNuOcMEqvfRHg69Sy3x2iu4mdbch3+GSbMtSonRst7w7okir1dtOuX43SCtyXeoTSxuNxaf24YRPobrAdifER2i8BOFnXr8b815J+7+TucHh4zhNhuD4LVPgWQQG8oVX/EEALTivJjFMP+AhDGaFu1BXQaUkjvV6eCn8W3gSdhcpbqnBzHMA3Nswa"
+      "archive_size": 77604
     },
     {
       "name": "StoreLogo.scale-100.png",
       "path": "Images/StoreLogo.scale-100.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/StoreLogo.scale-100.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 3871,
-      "archive_sha256": "a4bf1e508c5a1dbf21b2802adf7b134dc2f630edecda7096a42253009ccbed4a",
       "size": 3713,
-      "sha256": "33906e41037477387fda7bde530541840d6e8e2a452f4c6bef1b8e8337153fe2",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "UXJfsT77fh0oI0suA5cTngo0HM/oAgXqvI/UZOJAiwIbYULLvP9IQp68EFxnskFu6pQGthwLB7NUAJTX/Qtf9VFnE2dzLqevksjecesJOPtRnB9JtERDU9vG6p+oHB5aI0gvatv9M8ibJU4NZBxTDtvUtSE4Lrw/3lvoIIP7YfZL6U4hs7uxKI/DIYVxmVUE42CuV4nISzwkhRHoKFQFHQU9o0R4j6gFuLGrZ4qDlSPLNC4bpxrGPFB/EWlakcx2K+bQ5/Utyreim7Gejf1fZ4zhg4IFGYgX0rH6EmqDAv6FgRagjZ/Gdx+l2LDmO0ez+2b3LwB/MIHVDWIhoa7gitu2uLsUMMVBqkB7S+r8lp07o6/X5bElQj5xR0dzCOVFvaznAnxcPay0YmeDZ8SAXdX3CBvSKXsQV/47WC7jbW1QICl5TcLMAmes8LwC0b0GxBOyYXLhFdtDWPvZ/Bazkna/qXfHIkwTMlx6/LOGAQQid/jJh7Hy7el+yFHoIK/J"
+      "archive_size": 3871
     },
     {
       "name": "StoreLogo.scale-125.png",
       "path": "Images/StoreLogo.scale-125.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/StoreLogo.scale-125.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 5516,
-      "archive_sha256": "d93b59a70f920a657e630ac77071955d253ddd9b3290d5e1236e6b7ca4d2895b",
       "size": 5358,
-      "sha256": "7e1c425bc31ca288ee6002deef23826a7083d168a4a2dafff7f28c6d3c1ac829",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "b+5g7/n4GhssWBSOHh6cNbGjm/c5bKE6Ib4nbJnmTggS97UMhzkoUQw7w9zSyhMTXf65ZbYSaOEhmkVdOs7cCZfl9m/l1oRWuY/iJbiegbgLkP1L+NLcfoJ/X6LoWSnYme+rUTieBHCDukgW4CkBMbB3yGALILVfqUH/kXqQfrhytWukQfXwnMT5xGRCqe/L+OdvTg4/4HEuwIVSWZhZI/msbeH8BUNGZ/PFvGExB3pq8z1HjVrZaqzwUP1+Mz6QJ0zhW26+tt50Yl77QZFBxyFTkGBdUgH4FnDRmjYHmhekyyq22KHiEkFCwxREbUKYlHPJiKsnCcM1BuKjjpKIVWNZdAbWk7EFZ6f/noNFLt/UHHoTbt88nC32Lw1RYWIxO+ZOrg7HEVWWbaumALs5DyQEHrEnly1mpHKzA2TrvAy7gNlsA9TnFNaM1ZUCeUaUlCBceRzIUHr8WPOllYQAW4pvRX4++wlSjNc7+unsmonKYl9krCN2RUjoHfDNz41u"
+      "archive_size": 5516
     },
     {
       "name": "StoreLogo.scale-150.png",
       "path": "Images/StoreLogo.scale-150.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/StoreLogo.scale-150.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 7359,
-      "archive_sha256": "88164d2c625f774a5580e2851f7f2cb5f414b1d5ec7f0f3b36ab6e395d215954",
       "size": 7201,
-      "sha256": "18edc7e2d1988c5794de2d89b73d480e6eff84775026bc9900cd4aa9deccbb55",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "XJ3qZR3sdoSzlcenws1cFhR6pXP1k1mfrmveADKn7miOTftLvR5hXaEge0sTRx2cI3q16Berx9G3Yjb5f+ugqlK6FQyOxp0oFprkvWsR1HAa+XzSwb8v9fYq/PH2O95Bw14xZgLYHUMKNehPF0YS62BUlZH14hRJW0SnHv0CXUauj4ItdGeFNF7X4foHl7UZ3kHU5C9QNtKr/FGHeA55QolxnBGpYq0lGJW57CI0RLDyY6G8bdgQ9P0cs0a+j/IeLRDVp5wS9xW4cxG2BkYyEdZXDMuTJ+n5Qz+mQk4wSCwQ+zjZbARGMhPpawo6bk6Z3Qjv6FNW72u1/CUWCFU2nMhfjM5go/6bjsNli3TQgk7oXoZjr4mWLO9PfkShkoTLOTZTfieYlBV/oLRSZqjTZnuFWZUe1Gy/TlOKAjkHY4gozhwuxRzF/7X+zrEHw7gUkjvqHJnFvUTVCn6tjpg3Ht4KNiPUG6gqbEvwgllodCudG9HRa8aUYrUrBIGJ54S8"
+      "archive_size": 7359
     },
     {
       "name": "StoreLogo.scale-200.png",
       "path": "Images/StoreLogo.scale-200.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/StoreLogo.scale-200.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 11705,
-      "archive_sha256": "8aa8714611464a3107c9274d0d504574d9771bc6e2ffcb4b183a1b00633ad320",
       "size": 11547,
-      "sha256": "b7d9881cc55daaed4a36cb2ee9a558694a827f39698a1a46d8fe1deb9ab9b185",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "Le7UBML1CeM15LzuLqakL+Y44wTqrNq1HZR2PP1ylUzJOWVYvubxkOOE/nCuQgB4rj6VQGbdA5HzrC0sFC9LyJPYcf30OW22RPxX8M8vnI60oYCmqICyi+irtZZ5M3UyU46AFJsTFVttj/nauPcFh36tngjOgFxP98x8CzgyGv5uM+zdXu+AgxL2hQkfJtkeUVzI5BndueVoq8srU9XkVMAr4BufJsm7Kk0M/wwRN1NzDBxHHCjcYIE/ZBwyDTZ9ILv6IkG9bDBmworMtU4vdn6KtLlbMeKbJhDvBozP+8D10dHmbLrpuLi4jwyFxKtp/1e36Lup4Y5L9W6watG2VCJUqlsREoHDrkKj9NmmeusGVgn+vYJdIKkVAudLwYHdK34XgTbIypiJURvFDzsR3mMRH5CpjWP+VQtGknfrqZMov99lLclTq1S7PxgC/eEUnUMTh5WM8sB+WvTHHIv7iYcSRFKE9pas9NpIkMvnv+Sr8taozj2IobvtInTaEnXU"
+      "archive_size": 11705
     },
     {
       "name": "StoreLogo.scale-400.png",
       "path": "Images/StoreLogo.scale-400.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/StoreLogo.scale-400.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 37667,
-      "archive_sha256": "8b5a477b4504061cc94ec14e6fe7a765a98a863dd83f050f1303cc0e952ee5f0",
       "size": 37509,
-      "sha256": "96bee4e17ec6a2f41f0c2d7402935307c2fd8c4b1e951c457ef5e857dfd41486",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "Lb3/Um9I31krdaAP3K0JYfzlzUGa4syrMYomgglVajlOhNH6/Mz1rbWt5/XtzgLe47pRo601M3qXSPzThcoixemk4loW6cTSbLdBSKsltoxoNEW7OB5SRQn1W2vY+CB0d4O7ujP3y31sSvjdg3sweaEku9h71MbBlUOsMMbtR/8ubZxORAqvDLr1AbJkn5bCvJ7Sl+wOR6AuB734QnWh7QTGfglIYh8y1cg5Lf1lIqAnLR+/K5O7JRw7zeDdRbZQ2t/xoKwK0RXAMuoKl8LNPpB/OPp7gbjOYPut3JU9KqP6tWjr3mB3nIpg0aNexVdedPn0lB5P5w4TGH7GDcNE5Ue45ev7JTo+ya+UWDkuUEfDoQu0z+oUh70YFia5hjCt/BXcJnJK+vqR77cc/vxVjWp5fZqwnkj+PTgOO9pvf+v/gUI8jtl5kywWO6LII/wzfbMjcTgXaWW4NKzWXeTjwxxSKBwD/7F8Y52ICnGeaw4p+0PFM9nNejPhcfuaobPY"
+      "archive_size": 37667
     },
     {
       "name": "WideTile.scale-100.png",
       "path": "Images/WideTile.scale-100.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/WideTile.scale-100.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 10293,
-      "archive_sha256": "85051d8eadeaf9e1de7f3206f9597c565dfa00c67131c1201c0827fc059db259",
       "size": 10331,
-      "sha256": "6a9545cae62f45654521609557cbe0281c0f8f743e0b3e225480f6d4db790d91",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "qu05zkF97QEd6DpztUFME08rQbG1WVPeAysd0kjhNJfdhXZEKQdu912j+85NZLvBJyzcebQ6sJvwZQiNMtnG7INMWQefpdkshWZWUYL30OIeCruGNwPAkIkD/TFG66wYId0FJq5UYDE2BWg2fGr2wH+Wo0WgSd5/6DdoyhTCFzH5EnLTEDEumwxXtiOXEl+Nhb01SJv6vsnp3N/eQcD7MdDj8mkOW1cp9Ee9I6PLGshgTX2oikpxM1f2uUyxf8+xwKpm51R3cCJntBGRRiFxRRWPulIJfUhM+jsPKHYzE8R5+XRyfrWHuaLl4uv1I3gPfkNYPtb8t2rKrefaBFNVBLIkUctZouVkVs8G+HlaBdfA771M10NZT4HlZKBi1CX1Y62x5kxeXQKKioz9LMcyRnvdgkF6DClFwFXeF8rhd0r9jAVZoSW/7R8seP8REo0c7Sza0ShF3KPgTafvSecRYCFlGQTBaEx+gTADYFLFaTo/N39XgXaQe8KA07mCdcgm"
+      "archive_size": 10293
     },
     {
       "name": "WideTile.scale-125.png",
       "path": "Images/WideTile.scale-125.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/WideTile.scale-125.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 15179,
-      "archive_sha256": "d6acdbbfb5149227fba8612d0027c0b05c783e86d5b72563d899a27be0051621",
       "size": 15391,
-      "sha256": "195be448f5cc0c8fc99b4fb75dee814fff53c21ec5e63630bf0034ecc79861b4",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "hTiKPklSjiySyhMnpDJVv9tQW+HmsGayYYDz0bhk4leJBhEp+BEIh0MnqnnqvMiM6zTvPnCO6fRXIWxMfeHzBmq77QlRFnO+GQyTF/8lmqsYqFrph6bT1UlUURUac1kNOlC8+rOvsTg3QRFquucOG7ywYKAG3gL0qoc339LC3AG9pIG2x/rGgVdfG/pMQC8ek5PXyM1dwy6wd8rp+Kbwi8Icsp5m+bHjpTzRXPGGas9Li4cCS/oIydMN79jk5llAlkHS1aNmprW508bht/zTkJpqjz7DGasINl2zRnuGgp3BiEDVV5Bmu+BO1AAwc0Gf5UHhTQ+TSoKU5U8uvWqjNz/B4ox3CldeDXvzKgSepr1Xqey+3rUa+WNJU4hRr1FuFe6qGhT0q4baJ7mJIxc27B+w0QYW7mfSuP9qqMtEd1vIkOUltJ4cjPkEa4bvgpMGmJJw3X7hnqR7Etc/rMVA0GZV0pd5PglplWSWviefSjifsGsdczMygXPo6I8KcO2V"
+      "archive_size": 15179
     },
     {
       "name": "WideTile.scale-150.png",
       "path": "Images/WideTile.scale-150.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/WideTile.scale-150.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 20680,
-      "archive_sha256": "6ac15fd30b582c14f8ba906b108a7fbe30feb8ed59d81dd2afe355c06118b8c0",
       "size": 21102,
-      "sha256": "18dbf975621bb8236ed1199e962f5ddcca9e3808d353bd3855c806a820e98bfa",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "r3qJy/sx+Lb84r1DN1imhmMdRbMxc5vTAFWbtjJHNBFOSIm5+FEWorhq2zLT1Eto/NBzy3ZT10GbGW73nJ1wDMUuEY4mfT8hIb7xw+Q7Hwgq4fXfC2BL3n1UJekbq9ssr9qPu/0QjrymJ5EKJPnnyN8QlYkjxAgJnpV8h5ZmZCDo6MGlhpqQGcy0CYq6srCTjGExhyc55/0oDfMKUV4IaAZ3z8eqa/SMVNoEUAFgf+8NfuEf28lGZOmwd9fkoRFxDTCCSEeuo7e2H1frLGRcwe8jdaOJJVcrmTaHYTsq6ObpsB2PXIUxdeWJNIvfNji4AKFJSXFzj2YzQWxEWXivjm5w0n4UB1SDDvGJQak3t8hWTesyzTiNQhlZ4PqGjcNiQ7jHtE24LuNlTy/sVPUfkbjDiWivIXFG5Vz9iJZzMfI9/sdATiWTE1V/I3+dL62PsmLDcBVEo0q8D7pRWP2/I+n8sRMOW37SKO/kBdOEF2zrQo2+xrZUmQ5qrzQxf05n"
+      "archive_size": 20680
     },
     {
       "name": "WideTile.scale-200.png",
       "path": "Images/WideTile.scale-200.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/WideTile.scale-200.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 33999,
-      "archive_sha256": "25171b5c041acb35612633039b8a7c400aa12aaa7856750d27bf01311d2cedc6",
       "size": 35004,
-      "sha256": "54dc51b7af1baf43d4363f3109ceba12f7774fcb5dc70c28eaabd7f8abfe4823",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "tDJ/anZNRoaBsbexBTicSxI62xegWonB/evUFPd9I58l31XKdSLm/AaWsWQ+/1ZnEfgME65rtCP350bHH2QHSIwNLypA6uFBbGCozJBvqvvVvj/uTNv7rAnZWXx17sXswTshVHTMzMGy/pG8hkZErZh+7M+Uz8dYb4R6SCGKMggs6Yg0IRVX/323SqdUvvrxjJBLkaE/hVG6kW8D9BSe8L4abyxZs+1+4qbsgeHwhVp+p5S/YQuxC1LoJQKkugtuUWEFll7ZkKQtQTWDiou6arCqu3c/k+zsnzNBMxE+JrAvUkIz94liJV3RJ/B9YWbD/N9fkW1J+iJib1yV0fIfvQWcEu1SzfB4A/duornCO/YFgmmuOXE12hwd27ZnzeqgYtWgbNBnGgxv/oa/hPKdZPumQpGYwgyw1X5O40cNZBE+gfKlpgEgcvy+ZNboXiIMe1mjjRs2Msg4JaclyhH5+L8E1J7DcomHsJuXjWZUi/IGee81Fd0SbqR6oOeobo5U"
+      "archive_size": 33999
     },
     {
       "name": "WideTile.scale-400.png",
       "path": "Images/WideTile.scale-400.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/WideTile.scale-400.png",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 116749,
-      "archive_sha256": "9927fbf663348170ceff6b182d9ab506c49efb84d96ebae53342e91930652c34",
       "size": 121308,
-      "sha256": "4fa8282e89f4764dad66f3096a3874892efdc038b072df659e6627b2fd1a72b6",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "mT4FXm+8gI/WzNnr0hjURkGUJKqB9FfnUlh9ktmtfEtrHEkUj59SBrq6K0cjfdIryLYN49TCaj+rigIVPRuOsZQb+s5LFX+FveCA6R3iS4rXNTyEm6uoD+L8LyRH6a7loSFBdMdjf3IUqtrYo0bgFBwZW3Zj0IjD0CbABBmckMHp2P3OfX9D2Z7DmMqphm04fBeja7Gd0TskCNstiLRjx3p2K+xbMdl3a1ShKzYzMQz2MLbyCmKr11sKrgowieWgB0+gOCRTc40QrQj5i3XMJ/yFcJqZ7W8mX9fopipyWeuEVawOr4s6kNuALqGSA4KKKb/vTrpIn5SDvegxWXFDq0KzNj2XYoLyg3ZNTKcurZYVrKPTQbUYrFxcf3gH7EXfk125/TrJ1vkAke0uxSl2mZlO92Ngb2XGWBncuW+s/VUHwBRysdKrT9TNaHfl3+wRQK0ekqXXu7YgD76U3PA0s3gKuxfU7tdJfLmBsVS5f4llxJ76GrUyPPQMZeq2zLxY"
+      "archive_size": 116749
     },
     {
       "name": "licenseviewer.html",
       "path": "Licenses/licenseviewer.html",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Licenses/licenseviewer.html",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 825,
-      "archive_sha256": "f843386223babede14fb8baf31c7d51972144fb50448c1f98d2167c729dbc824",
       "size": 1736,
-      "sha256": "55a2b4d3603763a1bd5216556b8d7a7ba95e65fc9b8a1b24e88da0ebbcbfa49f",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "opEO+iz+8IxaUs2fajvHlCKuowuPWBt/Lu2m41112TqpU7b6Ou/XBjL+MBsrsvyhsOXG3zCMvQjh0ukKX24IGn8i7JMKogndkgopUVvYVgdQANI3ZbvSJmLoqhM1nl2Zf0aP8Xl78EN1pJhBkKYOj1bkaTYmGGfM38BdkNIExuN5XQui7SiABaevQKZ6DmSUzqR3SKaExWB3Ztw/YMZywN5UPeo000NFRWemn8bQuRjzUsLjuKOhXqNYzvd5YMNLQK2ZNQ1Wpost4NYprrkcuIMoFaxgqAzshbd6LcP8C/uxImhMigN5uiQO4DyPv1cLilXya6w6nuUIO54SFokhCx2jMJBrqWuu57S6ceqBYFjM3hbMLXxwZMi8VpJa/OtxbSIko+UYvPpxEx7/AXp2awGvt/hkf7hVXK4+hZnXCiP5Za4eOm2ZWmN3zAqW+cyIKmROHcyT/NQT8TbaUqvavFK45yhHzDRIZqbpZts6qkSdIRGNVdrRDfLZbfwqrFpA"
+      "archive_size": 825
     },
     {
       "name": "LICENSE",
       "path": "Licenses/absl/LICENSE",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Licenses/absl/LICENSE",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 3566,
-      "archive_sha256": "76544a6626b42db5f13f168ffa8c0bbe7ed47fadc34e64eb176985d59f86b209",
       "size": 9333,
-      "sha256": "751643fc43d5d0a9330822b195320823942161456c35c0724a756cede9981993",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "D0K7/MzcJI7YKyVzI/7CPJKxUOoZBwNhRVfPtwb3RKWc6C17dkCILyughRKZ0SHtGFgw13I+tQbyVhBS7AA6lVgkhccksMWQqOyLzIzggSRYeZH9BV5+/Uz4C+3g2zAM1m8JyV3FVQgJbGCapDLP+JQWinHYHXp5RWFTy4QDwzLgJTp3xJhonM10JYTZiwTQKbBgCgFFKeqcFssFbUFoLGsYyatMCmMoJQ27S4EPfdGusqZKnTGk2ht7Z1wzUC7FhOyF+ZDBfhKZBVFc6qEOXIwaDWTL3EfmfFq4YgJmGrtDxWU+BNpjnAomAVmL8if7Qq9US3R5vxpylEVd1rIFhQRd75mRNAYaI33wUARCRe9nTEDiQnxGeIaXBrCV2s++7o3ZW71AnsYHgjjExTvT6nfZssmtdYd1U+7CC0P9WQEKqDu4QEybL+1F8gJMORjYurCMqQdJex017EcSI06lPdpuz8OMBjMmhIH7onHHeVF9HYlXSoW26q0ifHgyFYFI"
+      "archive_size": 3566
     },
     {
       "name": "LICENSE",
       "path": "Licenses/ANGLE/LICENSE",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Licenses/ANGLE/LICENSE",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 1011,
-      "archive_sha256": "4efa272fe4dce6bd258a14f2114f06450402d2f2894e73a3f4f27e5f7870ec13",
       "size": 1675,
-      "sha256": "54aff7276217df9f6b5181613999d208c9e40d2b1d51bf55217837e6871a4a63",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "Dgjh1KZI5LyEx4ilrCxsv/Juzc+KWJyMjG2N7JoEbSllDI/2MN8O29TXlR4WHec7oLrMXPsYz8NX9Gxq4sKEhL5NXumsSIE/K63aadrCwNgulbs5+cg5WPuotGElvm1+527AW+9t5NNk1kLIDqehNBeqGeeBUpEVXdIFz+1LRTS3jwnjQXFeXGPV34e1CvFrreQZv/Grs4q7ZIbm0/V4tQ0hfqjH/O2LzpTek9HUMpiPl7YCIH6BJhKc1dLzxBvqCU3GhkbwdqGGCF98pkLTd+hzezl7dxB6C206t1Kc9uVsC2NmjK2qK9Onb9kL+q5KpWSse7XpZQvL1mrl4YdJDbQLmFt2mDNMTrhHaPeDr/0VuNtUYgYU8hwMxUYeTJqArhvFRHHdnmUukgSliQDJVmB5uZ8wemsU4dsZuJU+7L6Oru4i7zNTdWLZMTapZ58o4/dpN/3RymfnBAiYsea682SjFWQwV7knYuJqKKpwoaLxPnQ45piA+QP7rFKl4GxT"
+      "archive_size": 1011
     },
     {
       "name": "LICENSE",
       "path": "Licenses/astc-codec/LICENSE",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Licenses/astc-codec/LICENSE",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 3586,
-      "archive_sha256": "85b59beb1fff34f372d7362276ec330c7a528a72c3a0fcb02ac7a8a17e0ade19",
       "size": 10032,
-      "sha256": "56841a37009a6dbc335266885fb282e34536182347d4870c68ca554a80d9250e",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "Xbxb4E+VclrBpuySWpiYTHndxxhKUamSUDbli+6kUiowTZxsIb30e+lqhwRdTZODLcsvN0o+OntcOnG5nPYpQkJ60mzWpZk50+/wIPLCI6mZHsZcKwqZxBiOmhgq8RYCGml16iCHXJkY17la33VoDLE9R1p2NU/zoo+5ofCmTfUTdKDve2XUZYfUMv7yV489X9RtOYR6saYeVZ44k3q3w1msyp5XXv7aVvvV1wRmnbyTjADThR3k+MLtbL4V+lGV5v72LIpeuYZoJjBnb9kY3dsx+f1LM2I6L7FxtgkmRG8/uMUiDHWq3pMLEInSs5iPCJKAwNqtJ+ZUB47esJr0NxuPdfVpBkvkGla6+ogjHXym+ZZ7UGoGRMK6fLVjoaa4n7Thanb7eGXXzKT5vS/EYdhg7qTMRWIhag2zvc8P5EEqW1BITjNkkBRsPA3Nn+IfDomWJ4gxRy3DlL6CllCUZXOEi678JSFPGpg5AuAzCsaDLiPXb6Uzd3Tf13GfdGXr"
+      "archive_size": 3586
     },
     {
       "name": "LICENSE",
       "path": "Licenses/astc-encoder/LICENSE",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Licenses/astc-encoder/LICENSE",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 3576,
-      "archive_sha256": "17643cf63d134f5ec1bd4ed6af48cf4f5237e5cf886e8a3cf28fc6e74c441035",
       "size": 10003,
-      "sha256": "26eda52381544b06f88c25c374700ebf0b6c16eb58b84e2208e64543746e0a7f",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "a0EoMCACUkv8iUE6lESCl3iDq9URrpotwnqez2c7jJXwa3iUnrM8yuAKPM9pK00nrrJ6o+xGy33/78kHXVEiaILo5Vk3YTYqZC+/fELkAORNVD27R9Ss4Zb1s4mIS863716GvG5BYIpTXY7DH8HPZdKrzTT1AT2UdHqt4WAYH6J2NZkp0eq39DQ57ACdQzcSdPdJ7ntaC0NO5bjCYo/hpq/pLjWUqiz5kLs5qi0CpAXGK+rPrNZ0qsUBUSfTqXK/sI4eRp4/KMhTwCFtERxz0Kg/KwYhrE9O5or/iSOEiM4fPWEI69y0WtGTm2GY5NF0D+AWmABCDj6PdPtyAALGsWeZ1ZS66v63qia8kjtRdBp5bxRR/okXHnkZJwjLjKkOY9S7UsnE+wcaKHBXujuS/FhdEasDiZYzT6gU2bRCqueMHCCWuxqLZD6OLHYClt42ur/JnoHXhozZ7W+rw9AC2VuVyfNKPRvTvJFu0gSH5Beak3x308Z5jsZEkPyYB5Of"
+      "archive_size": 3576
     },
     {
       "name": "LICENSE",
       "path": "Licenses/jsoncpp/LICENSE",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Licenses/jsoncpp/LICENSE",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 1263,
-      "archive_sha256": "292f60a7cfc84aae3c58d0df8964f37ad6e6a5d116f10497242e0bff2152520c",
       "size": 2387,
-      "sha256": "650b60df373292cf473db878ab33cf90abf4315e5ddb05f828bd10943cb895ab",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "OXw6/jB0IpyGSE3z/Tq3jREroqUNZNdpvletX6m973KmQVIpPsnIvw9sDHVRhNRS8ATpn6lpcgu8VXJXYBtL9MZw1rWMa+WmPxT01AqEzoxLSK8PRBILxR1T0aspyTgMF2WfYfZyqZ/jojGj/1U9Uc5BrEL4gkhikBfFOBbkWTPsiJ/tq+AHvMUQlVLFQgJkl/Gzm9In36SQF6xeC6pXns7DFPjwN/PQB68hu/knqRA1oMG+9OEvRuv2VHAvrp3JasePHBwP1WKqIsusFSkVqWBN/TK4NopOP8IyCVlYgp0dSQv45lWci4T0LXI9fr7rRfoRYSy42kXxQ2YEFPy4ecDz9oSXOmlIVvJakSx4RFrfVfrCQ4L++xBNexw/QPaagOXxYkNDIdEF1ZTizQC91cfIoEMIcHZgJ6P3RutrYuLDpcUDqn2fUpUWTb67ANHX4GWh7RXqHxHzf8055LCYI/YzdxpXPurMeH1xfPnAgaYxguSXHhCe+wOjEtFZr4bz"
+      "archive_size": 1263
     },
     {
       "name": "LICENSE",
       "path": "Licenses/libjpeg-turbo/LICENSE",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Licenses/libjpeg-turbo/LICENSE",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 1071,
-      "archive_sha256": "ca12fe1a6941381a9cdb238a6d54f56ebfb8aa65659f79ed470185619dac12ba",
       "size": 1743,
-      "sha256": "11cb7ec57ba034380ff0770039572b7c0a4785b8296ea958fd09c17aca61130d",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "Bt7047oSOwUWTeBXE2++Tq9/PwCA3avDY/VZfUI9+Y7Rt/sKA6vqZ1IYY5IqRihm8uCOowRWELpH6qeIH7jTyse1BByEMVyRvWEXBDHFdrqWxRrB/u4uG9TQca3AJmSiRezqYOMuPnuCEuTwZzJ0A9wVy/sFDk9JbN6+PeP2qUIwUlXmVwSg0WsIlD42Fj+4qs+uAn/C3YD7sQ+G6WRhz7UEBwavJMMulW43/G+KXYrNnKcb3QNIsTbuA1NIax0s7zGLDpmXHdzd7tb3UJHdcRuQxXYkbDWcdg78oSmK6n6hv0qfAmMT542DW6JJj64h4v8tGwUnrEMSLY2JeHvaiHbQ1tgEgl3nzQH8hPsldeMtnV5mIabaxMPp8eqk660KuCoNc/UZRJiwQoBHBe9vtfhg/h0vX1Fuwufey5IlWxHHMUqPIAbf8/plFHXpbU706SBu4BqoUp47o6vmwulWUJpHhEVvX1rN/B2b4jVAxK3+RFb8mzDQJ9hYAu3rgKkX"
+      "archive_size": 1071
     },
     {
       "name": "LICENSE",
       "path": "Licenses/libpng/LICENSE",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Licenses/libpng/LICENSE",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 2047,
-      "archive_sha256": "0fd8acfb0e0ff31c048986c1e4e6a2e1568704317f6ae74442eb74e59fcc58c3",
       "size": 5479,
-      "sha256": "dd877f3b9d7650e1dd5aa6272964a9437d0b4050ef3dd1987c1cf8853918eabb",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "GhkYVjc7JeM1cCtvCpgWFTS4X8Eg8ovT3cB0X+V8znQ+P9Oc/GdIOZw7oN9H60eFXnQXFDBarkK/2g/86y359gsnqUWmg9PC1StPvjcbsxtMqgCL5x3kYDiYfZ9Z+TPiOlXodIKriNhoku4fUILkh7J7pLA2o2qLoCNeQavIGkvM/Q5SR7EQQX/F4pwRSE45rBLNpLLceIHs4t4VsEitcCH5urW27tBJixDQQa0rGnLf6GKLVlXxDFW7/WivRFxhXa0aSBsBvc09A6S0++6k/grL//zK+rdbNG/2sbQyNe929ejyccIvPhSjnq/9Eci9YGyRyvLbq8lELGik/4gpBvi31LfPcjkuLGOfbQlqgLcnKcXYicEz0SdtcXypoaoR8EUuT83wIOUlBK5nOv2yGTkzm3KhiV42chnyYKwftfQgSuTimIr1VEPI9kunN3OmtaDNbgahS+3CXD2ZU5EbrIiEZixs6271mSJ2KlrzvWI+EXAIHg0e82goqyDRZXGv"
+      "archive_size": 2047
     },
     {
       "name": "LICENSE",
       "path": "Licenses/lz4/LICENSE",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Licenses/lz4/LICENSE",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 819,
-      "archive_sha256": "b09bc3939ab4c11108f9543a91e35160bfbba7cd35232f3ba0f14b50241aaa6b",
       "size": 1278,
-      "sha256": "56eb34c3871908828c3361a691f6277622e7233933cd28a4a0e0a40e23d345bc",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "Eso+/nYNQK9bs5Znj+ULXR3hpeOZWvr70SK7YKb9UEbODv5ACGdZKvGvs5wz8RT2yz88XNI6FtBHEur2khChl6+IiP7ixuN0i6fgVQyDohOElbnKUc1JkbhNx3cgK0ENG6GLqADtsR22YkDh8xasWwsZDqYOqXS0xPl9tjXjABAHV2ZvELfK8LHZnSiLAoFiG+NksXUI43x56VIMbRipMdsHurIYFX1MBUvIEVYkyFYqNjDLJdmIObjOasFkmVBeDSUBnPSLPkBZ/zoZC54TcO6fFIjq41RpOPVeijBRZlERaCosEftfwN9vJ6HMrbo/kjPyFliar5OuBmXQ3ZR/cV4KhqJFol0XAOQz8rq8DFMlwkRv+V9EmrTO2I/3if15ylOMtpeRyLtZdfEPJ3E9pWPaUqveKyc4l/KQVMM5UgiGla+7Dymt4Dzkim/Jm3UsmXtk5QtnqL2hxFZNIELRkk0XmdkGx04a+OxLi0azMN6j2VJ8vYCllp9X1srag0vB"
+      "archive_size": 819
     },
     {
       "name": "LICENSE",
       "path": "Licenses/nasm/LICENSE",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Licenses/nasm/LICENSE",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 933,
-      "archive_sha256": "9d5a23e8a515f794172789405f08ff49c0151d3cfbcda7d441d14209c6a5f26b",
       "size": 1550,
-      "sha256": "7c22a2d3d099a1167c281e437f48340dfad88634630c97afee927e5705626f7a",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "C4YXKlDJO9xiMNTORLwEeCJWuiByk7hENOuC0D7POwnmme+X9Ty76VP06K5tAB63DPlL9nNCjoqfZ48k37RVG+iPMy5CzpnV98zdb2Jg6BLCEaa1AjX4rnzIdsjRWtGB9eJRNRWaemNA+nq3CAvmDqjiQUBOcvH1faEMuFozi5VU6LSADKp0C1fmRFzqeDJqLCp22xZzKucCDZU1itY/nI39EIGs1D1qvuLlLq+0fvYujlSTIHy6le92Aaq9mcVm/JxkqEjFbbAnXLOHz4kbQX1q3xv/R7TsPGngC4OxExr2OZKIUA2cYMWHGRxaOmO+hgYBI/OPnJlQvwp19dRjPl0R6TJ/LFyisTf4a7QGPvGMpYf1pkD6WouFUlm+tJm6gKKWsvTUMaC0KvLXKUDlAHWMcly7K/w3SMXPd1Yu6h9G6kQU3zmDSA5gpVr7CBv9D7R7IvqlOy9n4bYTpTW6wHGRRfbYxhCg+4lqIDAkfKcUdk7rW3Ujbc5gVctq4yPo"
+      "archive_size": 933
     },
     {
       "name": "LICENSE",
       "path": "Licenses/protobuf/LICENSE",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Licenses/protobuf/LICENSE",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 1097,
-      "archive_sha256": "dfe3e77d8e5b59af5964f0d3a64c96bf1a67daf1ce16a77c7c56676688c649ec",
       "size": 1764,
-      "sha256": "f4df8b2457697851385d9ebb93267832c1dfa24e0e61881952f6b0c452663dc9",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "r3TGnWujcF4KTFrGpmFOVM5FwZskHKvxKsILYpj4qVHaOQ624SvubQhSCEFTI1MX3DJ8M6ywU8VAXzuRVEt8moj2CHZwO3aY0TPg6oCGwmyZFcVVOIdW7/MnNtQbK9M9LwZozhyEEV4MOFjfVSAYKs1snYL9VXCJ4t9I/0YZKOCaLZ2D1cEOVZJ7PZGtftVZYPQKfMQg7kAlFq4e+nHpHTcEcPz8VY/ztCSz8348bn9qdRpXjsgJ04qOxeboh7fpoVmSqG9q56wBMtSGAykWv8HZE2mpduWNvkiLOh8tTjl2YyzbP2bLHLwY/pp2iCeMzfpgEv+BAlyb0YLV0+9q2gaTcx1mdE/87jKDFY9Z2PJJvRSDItn55KnG0YbIe5SkDsYuRauauyEKdLRStRa4hQzDPhQOWtzDmVn+qirFGp+7djtXTep1e00KOa6pxkZTM6Im6t/WXIkl6WkHSmeP65xjbXQXjWsU7KEOcrCaBTlB4qb/ZqIiF2LFkUfS8SPG"
+      "archive_size": 1097
     },
     {
       "name": "LICENSE",
       "path": "Licenses/RapidJSON/LICENSE",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Licenses/RapidJSON/LICENSE",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 1427,
-      "archive_sha256": "eab7b7687d02562c7acb5537f4262be4704a3f18f47f7863f44da990450ebc17",
       "size": 3719,
-      "sha256": "5b2ad639bd2b4e0ced277b6e9983941108a4113dda56d114209a8dbee6502fa1",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "irzP6YR7LD+CnquCrim3mICvaNcdCIzKdMCdwuYniJ7szjTkgxC3ICOWmWZl89I/tjW1F/JtLe1rI0Gkbz/ea+g5pDGUcp7TR4uxMRHQqrqXFju0stgiyDWoVy2SMMzjcJ6ehT3vGrNX0D+4DuY3YJeo2m1N7xjRGtj1EJbPg9aheDWuxc1shPQ2b3Ir1qKKvzbYmNBTY9azxRA4VLx7WoKpefqI+V1J4g9d1SncfO63vJ6/0+OiahTDBJ+DVyx38n9KK6JMWKDlgKnl3VBWGoOXbB8uLM3BgLsZ25kmh1LRInUuS6FYFqnifZz6gVnjTuIWAypbHjvKopqHRVONxstXZ1Wk7XX0SI4ORTGleY0o88xUwbJIKvu6Kw8YjkeFwben+ZCpvnxwl9sffPXx+4oWzf+UaH/ZKdGrYhNQtNSErcHmro75g+yfMu5KjgI7+SSM0/VySgDD4d6occs3Mu3C1PdvzVzOWoU2REslMmG4y1Vt1VPKDw4xGmGSd1qD"
+      "archive_size": 1427
     },
     {
       "name": "LICENSE",
       "path": "Licenses/renderdoc/LICENSE",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Licenses/renderdoc/LICENSE",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 826,
-      "archive_sha256": "40ddf1bb15e64a08512b6a002ff15985873d69f49f53cae88f124cda52e958b3",
       "size": 1108,
-      "sha256": "687241f3491b0196df2827a3b1609df18b5a897b2367979b8e3582ca688bfe5e",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "m3T0l0KtWCU17s5dB8llFpCGZHdYEzF/otq8eq841dfrSGoqBf6ANnEgGjYf6+vOharXyXF8OAwDUdV0Wp/54J0Xm03iEWjzG13piiuFA/Y7/3D3Ghzx177vg+J8j24tjXUIYU+Q588V1OQynkcvubSHOyjINwqVz56ZcrQAP6gNlHjrlTBURebZPKOh/gUvpTHA9kDUG/pqOqxQiRExvYzJoJXf1S6Ri+IMkf1Xjl8XYuMYeLab5PSJPBkqUhYQkGJ9Z48hZQ5Wsa7p6kejQLDkItbiJxOAxWnhAs3ghBECSBFiwcaHZPrqGr/TjrDePsSDDz+HPUSQ94L859W6OagD/ZNEYMlqe1w3Sq7DwtAqE/PNmq4nFiqbmMTnD+bVkRrBaCn2Uv+qvOiuT4RPBmjcHYweBbUBNDuyJoBdi3BgIFl1fb4m9NC2XsZOmBfzOJ76u24LpayvigNSMm4rJh1u5AhGrxzKqytF45tAhZ7aNjPp66YzWVNxEPeECZzk"
+      "archive_size": 826
     },
     {
       "name": "LICENSE",
       "path": "Licenses/Rust%20crates/LICENSE",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Licenses/Rust%2520crates/LICENSE",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 10458,
-      "archive_sha256": "f701b1a32c2dbb894b6ff11c08c66321e29908cd60f648a49e97c55863cc4cec",
       "size": 872268,
-      "sha256": "66a2854e48781bc302d15f7a6513e9111fa6cec6a2ff9f3d746e00c6bd77e88c",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "fR4oIW5gqawP+Ov6F+RfK00cGUEv0YIhOZb5OHQFKmvzSKmP9Pib2TvwTevYn6UNK/hTGOkBtH7yLwxY6z6VSfUTysj8rJtSRBJB4I7UJzUX36gDNl8vaAZMOR02go680MuTmX4id7Av69p+rxDWPdFeh4iycSfsnmo0LZgaey+spenRFLkLkxohWr+8L3aSYiuBMZqcBvMRSgurnpqJEta4Qf+k5IuJAUN+msBrYPnZ3HThwnGZkEEEiX+pxLS38JTfUt3zmMsnsONNSPHfaJUZlCT652ukaFTx7E4yJNMAu4Rk41gR7ECWG/YU040wbOQLWiFCW0hjSswFTTuhQfJAygOWrOpVtn6wN23oKv4IoHdH6npyqyF7x89fkeYXHCeFl1IECElSQPL0BZH4Y8QkYXdhGaXt7C9Bln7f+lzXFOtlQbO5QvJ89ZuHdk7uyA3+nwyT968/sMHS9jdde8cbmurN829qri/j6xwdrkD3+AKYJIHeldj+DlyT0KPb"
+      "archive_size": 10458
     },
     {
       "name": "LICENSE",
       "path": "Licenses/stb/LICENSE",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Licenses/stb/LICENSE",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 1188,
-      "archive_sha256": "0dcbc5e46c79a87854d66143dcfa6a5ebafb4ae7a78f8f7cceca4f96bc6f2f01",
       "size": 2310,
-      "sha256": "416f62eba491931b0d3f194c9a810ad586572f09c723ece466b835a20248485c",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "T4zF/z7xDfrlmaST8Mzaa1efzxki10wgb3SyJV8sqEGD/VirMFpXa78gGLElHOeaV62zDoGPa/qEs+8AxVeE0Q8G0VWI3sbU7EuaqzLkjZkLqculSKGBHPG7hqtxFHglL6TKrmsYrz2dQzAvpRuhOkZRCJf4fN8M3v2AUPopIFfGrafuZR5FZn2o2gLcp8JdITZvRXA6+bBgKeFJDC/fek0njiEIEkGahXVLPNEDXDGLsSJH+j53XovVGb2/g7K7UBPFbpHlQ+kMplRecYcuLA/jLQzQis+iDDQjzvqESR7osLikEQrlpNmuM9dviYpf40QQSwZ6432AWBkzbbXBqfFay/EzvwJsqSeOFVTb1MGVWOExbi7zYoKAD9ymdCj0mPIiSJ1iK9n1TpVjIlac99FOUlRh8D/XT3XDdUZij3K1fZd9ksBHmIejFIh//fpdh+BS9pEoLJPu3aJ+IxiuyNTqRmuuaLJISWS4jsKzmZiODg4dVYqTuYM7L1ZSFAdF"
+      "archive_size": 1188
     },
     {
       "name": "LICENSE",
       "path": "Licenses/vulkan-cereal/LICENSE",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Licenses/vulkan-cereal/LICENSE",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 4783,
-      "archive_sha256": "d0125cc22ca56e8cd6eaed06f3037d844746316abe5db4ffd165455364787d4f",
       "size": 30702,
-      "sha256": "41a072125d816e45ad3430d16d0ed6c014b945f75c34d459e55788426d78ea7c",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "dR72Mv725rO+GZdcg+Y389VpZbhfoKSP1fUSFp3kD3K5mEWJrTDcF2ZA+S2U5Ho5w0MABgtkKVZu7w9UOkMjlEIGlZ8ALjIw5PvG9WrewtAzRd4bJreGuhCAKgI1YbG+ddWamMgCEnw0mljAcGB9M00fiBQWjB9SanLQvk7viVLHJizl7gUVdkJ6zXpVz+pyLmRai/PMA3s0xZqHJOKAH61yX6nm+4iTuZ68Uoq50Kk6Hz3CJbWttHVYXD/BuhgT3i5IdHD+FROTsxKT87J5WqWgHQtYhbRcAaGFNYjxRr17fMMJjg5uumevuE5E6cV0lkkfvUUfado/3Uu5Q6WWmvKbgIYXDo2prZHC8TQ7IRZ2v15fPVNdM7Zm4UDUvDx+nV/ox/vGMc/oj2hpr2rM/gNRQ+PG6DjyEJwiIXAZFpYJmu7gBOX/KBGEADntfPPMybRDQHA97+3DQWMROxwSWzc9ahvZDZH0oP197h07S17hHuHthtavZh/h3QI/JbA4"
+      "archive_size": 4783
     },
     {
       "name": "LICENSE",
       "path": "Licenses/zlib/LICENSE",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Licenses/zlib/LICENSE",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 685,
-      "archive_sha256": "41915127f62831bb58b951a996ca365ae325038eb4aa4b596c16dc6d958f2c12",
       "size": 929,
-      "sha256": "a3df9c1238373154d9e776fee8b67b5bab5b590f817fff6799c26e7516e6ae9e",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "V6/KjpUtAxgrONFV8qNpkgl6iBjxPuCUlvVjuGCscALzkDJExfjn6UOXoPYPRnuC33yO/TZ0/fdF7j+uC7ygCBAdYHW7le9SJXBbnczREW+Y6zW3NXizwNqmCOs/SJJKzMqqBGpGrSq1U8ZCoZs1tajmGhb9LvuynclxEDM7FlvvafXoNdi7ZbwPZapmO4AxpvJjjz5SBAAQQhoiyldowmsMIPYc6IfdnNOSLb54BO4IJPDgg03jRRcntSo0sXZEtAfkCpTIQMamO6NfXhQP+Gd58Ah25DBBtFn2twrU1/EvMKsRIRB6BcLK1hmZ01bZZ+gqTd8AkyuracH/+dRoVfj0pUt/NXHfUSUY5oDJVAv5WCK2nZZg4KhqwridhRyGMva20fxQ4vpgND/fs715/VFnWlgqe0ux5vUgQjheVjwYDtoESodsDAw7l4a7CS+2OVESLcr4ejVdshC2cTHIUuSQFi6SDuKYTPG68nyON2Gwtyn3hEdGUQjOdpOKagJv"
+      "archive_size": 685
     },
     {
       "name": "initrd.img",
       "path": "Tools/initrd.img",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Tools/initrd.img",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 646808,
-      "archive_sha256": "664a61f8aafc77967c2e085d244b8a685ded855c670e15f1ca65b40ac792a60b",
       "size": 2042368,
-      "sha256": "d79a985c7dccece52afe2f99981c97439b288c39d02b84504db9f598d8cafd1d",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "oTa8wE5Ct2eqC8tsDRHvN1zDZvuMy8MMs3X4cvhaDplyk2/x7dolKUMd4Z/Bwfc2X2msAt0xPT3Dv3KNDv0wOLDqpr711Z/0C81lgPEjv+sXlsO/hsHUit2+pwoy5Jckbe1jNuZM9uyt2PZrJ2GBA/E3kXClTUebA2Bh6hd9xhsXLOeQf+3JABDrJW1qW4NWSr32THPOIeLb7A9sy9x4yU5Tk1fd+ugKw5rj+h5DqtoUwttJEFBQQRYsvZBLu9RIr33/ax/HS2YhtAzJ8Q7T3Dew/9h+1Px+ixR+G0HbIxeWxAmFCQjOsXsYqtnAnrRb9Os1JTtzBbr6MuziYGKN8VjB+25mkYC1y8ZLHfGolnmDgTEQ3w2fqLihnW8LIncRaJ4yr+BPx/kfqDkInaOPD/mbRiA/hWCqcimgi3Vi6NnSWh8RNH0T0i0Z1YT6xLgjd9UUVJLlSda5FYQuzO+rOBiMfnBUCiV/X59lWRd+rlr+JLLHA3l8ZEQelYmbpPgZ"
+      "archive_size": 646808
     },
     {
       "name": "kernel",
       "path": "Tools/kernel",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Tools/kernel",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 17529918,
-      "archive_sha256": "73e90f93b751767ce143d6fc30e973849676c2d661f2f40e8098279a17e814a7",
       "size": 17859776,
-      "sha256": "986ea09f98b574a9a176acfff0140f806d30467a1def5765f045487ac2f30b79",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "Rd+X3mSZBj3gRA47LmLCNhF5JpCIkW7uHQwQnNG+apBdPoeHjvfAjc/NqnMCTdJt9bEWeVtbId7eF7QdAk1i2JuRFQrSnLMnzOnNQEqt/rhHnn24bigl2rQvaclSpSjCqn1CwtAWPzwqoodRzIgMXMidlT4c19BygoFzmPqTwDhyCcVGnlGMEWZ9Zm1Xf1mRumc/tgkRkOTIzYdwYA6lHs2rEcwNua4wv20BkDHGqjLLKEHYF1XPLy+uy3i1PhLONq76klorzcPBdsRwvOR5uTwoCjQMHKjI9hLjXNzjcmsctogVT5a74YCgB29QtwTjPuis0MMgCZKK1U5bJ3A32vsrlOwaVsTpKeL0O5gloBCpjN3hYrLkJTRmGfbeXf8u+WvIVmUHwfS8l2cZaFHnfac1jrKDxYApC53JSUR2mFPTo9x71V4hwKHgfTMHuTicVCX/6nZrTSqaO2KImJsvNqJ/zeOLU9raDCZIeFo5JhRpWQle1zUHkvm//4UXL3Xq"
+      "archive_size": 17529918
     },
     {
       "name": "WsaClient.exe",
       "path": "WsaClient/WsaClient.exe",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WsaClient/WsaClient.exe",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 1144738,
-      "archive_sha256": "96daa42815328fc085122823b6572a65b07c6b9ecf3eead54c9b0c2b0eafcc91",
       "size": 5110784,
-      "sha256": "b6ba78401e16ece011d78e433c0532b97f00fec66e58b4f97b61f4cabadc1054",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "PydAn1EWxelLKfE6zawYfbIe8K+w3vZwDBejjYDc9QtNpEJFLNeaMhWfq9oTkrE4ZpZ6LRL/m38bv5fcNtpxMqcf9SYnszDiv9y47x1to9kPY109rzcsVsIkhm375nsgZpLOehgLMRtnJ4/2CyaEeIegFgtp4iZRzNrk/klTsXQ45jdzuYgKcjFwkIP/IfvbC9Fu/31Z6wmndHdCpfM9ndtAtV905N9JzXaRoIkGAFPgtUn97sbXDB3RfwAQ14yA8L81Rccza+ugYXzeaEg1l+xyg+lng1rMr+ub2wsIWm662orV+N0F3LxssAQ4FBExb/j0TsS1zKJxaZQuu9L8ZAnLzdulmdobv20J3ooesnluzL/KmSskRpJJojtsSiCq5jPRi4k3yMKDimkPHzOsmZ2efHZNZ7y+zvD1SpHsHMLeuuyzjaEmu0EoZ0IPQNO65WDjX4xaFkOfe8p0Q5gTmtFLihd1D6h1W0cWzNRKynpQHp92+pbTRKZaejOdNjr1"
+      "archive_size": 1144738
     },
     {
       "name": "CommandLine.dll",
       "path": "WSACrashUploader/CommandLine.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/CommandLine.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 68375,
-      "archive_sha256": "e2ab56fb852e3b79f2eeaadd19fa55689175e77c4aaa2baf3c2e6a1854136e58",
       "size": 217088,
-      "sha256": "26af31165dbf6af3864609df7834a06404e6cfbd8905ba202e0a0bb921326d57",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "lD455FznVYggSfAqPN9TfZoTu73+rxlZFPzfAxHpCsJL4FnoWuNhJOQ8grH+/QG/QGtYoh5EK6JhtlJC60RUFTaESsUjidHCxUGS1d+MTqzR81tVqStpHix91jCpeytj5LyqjIdhhYIQ2M0UpchaU9S9zIFEewTg8dSRBRxaQ2F6aTLyABgwJYE+c9SoJl9FGNG5e/Ui66KjYbk6qijfIS7vjSNk000o6GAMiOV4APyd5RKHdfewLDHVS3i7uilEk4Ms7igLpFMTRjzIMGvE9hjezPEeesWgGo/J3584HnyNXDKCwX08iU2uoyL/MgBiYxpuYgbWhfgHnYeeBwvL57+WI1kv+5uG+eoAUhGAJtcbvveu+CHxj6qqXTBiKotZgsx99WjyN2jzdLBo5QR1FDF4cDvKNT/EJa6W2hYrV9t44CtOQEXJNmrZFixynZ620a1ZyYRrqKDYgxG9GwlP+flEb/d2xcChkbkooB2hk6sL8qsWcv7EJWgqhAJ4BjFZ"
+      "archive_size": 68375
     },
     {
       "name": "DesktopBridge.Helpers.dll",
       "path": "WSACrashUploader/DesktopBridge.Helpers.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/DesktopBridge.Helpers.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 2175,
-      "archive_sha256": "36a6e4c0d6fc757e43ad79d277951649817bda2f80651934ad6ece160541e116",
       "size": 5120,
-      "sha256": "c7b27fe7e48bbb183373ad018ba072fff3d2f81b2e1a00e63ccd7eada2161509",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "tCaWNvKT9GAj3nBNmmsoYE6aQ/9vFGdIe6gSU0pZqi5rgx8okjtE0RNmChlRXKwqrVeCCMPBjH+61LPvvBSdVIFpgOZ911vP+lhbq5IkcQ6KIFU/RcJmV/9ZQJuVxcO7DqenLzYJcWAC27piFdQf8PD8bMGVpLSdgrYtm93/XBbJOucW/OGXKqjD867cCUXtrSa8hylZmqJB+RWfaxgHwGB1abE9NExiwHQHBdcd/OAtIh9fvuVpUC7eXFG9p65kC/9MEgDySQwe0ycTOJ+lLY1uldp4NDEK8EU5wuK49kvSVLhpKbISIT3xFHsr2Vp5kXbfjQx9T9bCSgJxPBI0zyYYBlcwAHbEKzXoqQ3cmGJqRWke9LRPPzJ7wni4VEbjJZt/5xlhgN1EwOJcbO7FmQoyZG2l5zvspgsBfm95EGMpvCZMDaIxSMKjudnXJYJnn5ORHk1SfdlwyvQ8cuAos/q9CuqabB7F/ttj69J+xV+0IwLTxsX7QRf5ckH+v8XP"
+      "archive_size": 2175
     },
     {
       "name": "Dia2Lib.dll",
       "path": "WSACrashUploader/Dia2Lib.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/Dia2Lib.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 22234,
-      "archive_sha256": "32cf50fe4fbf2637f89a642e148ae0a931e38b31df45a3418fad6dc8231e0590",
       "size": 59024,
-      "sha256": "6c4cac68010fe032218efe5e9fcf46eef9f77bfaa5f3bd33f03c5ff77d5a8fac",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "H8faC9lB3erW1GH9v83k+fGjxhpJlK7EaAj8OKUYV8AVsJL+RdBCsGxkSU78CbOHlbjzl2S1HTV7C75Cx7IWr/r7t9EdaV6rGGSiPhCUxOvW1HSFpIcrlEmuiCNfv3Z1Cr62GGUcpIxaKyyc4qhToglXZ1kPViKtZaB1lkeMtKjHb2YzY4kaKEqaLe9ZGUd6zT3LJv87+TrfgAwVaxcQcH0jM+3+eTkPaG1ryqxhz4s/RLUQRBjENs4/+9Ulo7H6BvdEII/uQ+rFC/bpcE60JNhdDZ1NbNNt8QmnipcwyhmuL8bluHbCyttZ8vUzbMQ0BIARnTwEttldpnVBDnAZUxDpt9DVjJeD1GAYPPeQZsZ+FdkXn/lYojFN1DVnSRVk5S3wqnN9hPG52jFW047eBdm6kAUMa6Ver4tsYAoTEFObflUY6DdCREjA4qoYaprKgW4NBo4aTXRY4DAolvuLt70xBUrMoAaignUjaW3ByZ5vTf/Lo2YeUpNcrRp22yhT"
+      "archive_size": 22234
     },
     {
       "name": "Microsoft.Bcl.AsyncInterfaces.dll",
       "path": "WSACrashUploader/Microsoft.Bcl.AsyncInterfaces.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/Microsoft.Bcl.AsyncInterfaces.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 13013,
-      "archive_sha256": "f53752702c635b75a334bff390a455f2261518035751fa915bc089330d20377a",
       "size": 24192,
-      "sha256": "852108a0359da82cccf9bb86f2f660c43c5c0ba210ebf580b20d8b7c4586d649",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "Zk8dh4UwSBvMxtOsCjc631d/+L/dK7Tis3NpNttc2f+4dbOw5R48tytxXPZPJKO7sqVMPA8eqPvdXLjc2GzZ+bs5tY8Z20GpjLM3Jlyw2Mwqt0yAzMjC8P5mHRDK8Aih2JTdaRxau8cspNi0+9zFqlYC/7zdbQRV3ehV7e1pFPE0v8suopZYC1xHir+qITkOzM3PhD0l7GsDaxsZmW1/Ol9Lk6xF8V5yKO6m7hFB8W46YIeA4t4EgBqb5DrvmxdYXWTxR4oMTWvyvBd8QnzWkf+XvgKwTRH72KHvGZosi+xCTugIFKCxehpMpNAUXk9/18Hr2hQUB5G7jV8QjleLokoYe/bknZ/U7J2F7tdCQK8+PybWelUxsqrLVUCS/cutAyojbGwzTT3kePYCgBMGQ/FvYgZ2Z24PYooBPZDy4PxkGEWO6A9udsumc0Z6tEA1FTFHnoR3o9d+t9kuzA3HAwxc+cHD256yslkU8mVRav3XAIx77NBgFQzrdFpPQG0a"
+      "archive_size": 13013
     },
     {
       "name": "Microsoft.Diagnostics.FastSerialization.dll",
       "path": "WSACrashUploader/Microsoft.Diagnostics.FastSerialization.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/Microsoft.Diagnostics.FastSerialization.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 24601,
-      "archive_sha256": "016cbd1480292305bde24ec7cd288e6ef03ffe2bd8ce17225efa3640c2ce6fb1",
       "size": 65024,
-      "sha256": "d5a313e2b0450813ac16908a8817bd057e03b1036f39830ed412e56f0295bab8",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "t/ePnIO4fRYA3Su8XXSLPRKR3Q7yRYhTHAEfrR5eUXtunryjEFQVCLBr8xZ97i6HJRgEkPpSGIbaDuvSpig3rZ/YdwHIZLknIHHYkd6KXfmwaerBi78f2VmB4fFVQdwzBvMshCS3+NZYBwyhxxQyd8QwG399x+ByBFTyS9UY5j4Mt7On4Gah0n7gE0hsjDCANKWFy4J1mubvbjqTiqllbxhCD9iuSXv3i7r5UySjr89HK3mvJkzAu98sizAHHWayUgZPzTD2sUZ/lkzDccMOHOGa0X3FbMfNYOHQJtnvo9kDOUf2Gq6rN+2yYTSbUg+0C/B8+KhbtcDGB9IhnUWpSzKItCwWp7jogNFZySqB7Xykg2llTQUhk1MGTnHNbaFB3+fnl5NHK63ored072SOLx+DjsdZxMZ/blXxKvsei1Ll8kbwSi2kxlgzQJRVD/myuW79TgAP127LqOdMktjKkDyInJq6DkfGUNGNUpuVHRbCRCR+OzFEIMJZFA1dhCxR"
+      "archive_size": 24601
     },
     {
       "name": "Microsoft.Diagnostics.Tracing.TraceEvent.dll",
       "path": "WSACrashUploader/Microsoft.Diagnostics.Tracing.TraceEvent.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/Microsoft.Diagnostics.Tracing.TraceEvent.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 600343,
-      "archive_sha256": "dad65d7e0bcbe9b0b128899f32d11254d6db68b0330434a59444a50b08cbe4df",
       "size": 3125760,
-      "sha256": "009623ffc36043c9181265dde179b3d7ccd6cff97a48f9ce75afa3043fd44269",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "stPDDoUwfNosEPh+8naFWhs9ommwi0Ha51qZDgMFhcHsml1Hluew02ViyFkd1bLgW/GgedfzKExmaD+7TvLjZLxy8GW6NAlift0L+X1qpvs+uH/wofUHOtPE9Kq7isRXdMGst6WJcCQ69fND6eJY3gqGw5mLDnF80grWOc8aFFspr8V7midq2/T75n757HuGjKBv9O7mS+hs7J3O8QFg8+GkSlnfnxdm6U34KAJmSUSh1tFcTUbmW2VcrMvPSXYVrVnOUYEtGU1vUhtmELJu/MOuEo5+yd+HIxijLIbdXX7GbVQ3tcAkrRio9F/wY6hiArf01fWPDD07jxbkompLYDD2CzL+Bomty0ApnIFmK1332QO888r8dj3ywfRMxDifbjhjPqelk2X11aB6AdxhojR+LXxPfu9CSf04EDDYeGstGuYAznwT5dbyQZxZjyBtquwOyQrZH2r1wBtTJnO3JueSdBPDQi6WdPeZ+O4yR1SOF6HgCXHHtU3Qu34QYx2d"
+      "archive_size": 600343
     },
     {
       "name": "Microsoft.Win32.Registry.dll",
       "path": "WSACrashUploader/Microsoft.Win32.Registry.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/Microsoft.Win32.Registry.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 11827,
-      "archive_sha256": "0d770dcaebad4f0b28ad82c6f71682a5fd71bfcb515306bf5a10d4e0c128b48e",
       "size": 26496,
-      "sha256": "e9a9d281c1a708aaae366f82fd6a1742f65da2918cc4fa5eaaaada0be24277d9",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "Mygmv9x4KI9LPEZaBSR8ja79I7auHjPZshGmf9VA8NJ7eXWBA4+PmoaCjIxba57z+e4tud1alYJPwJrS+LWqA92XGfBjcE9TSMWhApqzKbgehY12oH0o4VK+zF8NXwbN25GzOnkBvw9BSVw6T6satzvo0LL5mseii2xpnT7GXjqRZKittYIJjlOy8Fj+Hcs/0icrPwRwBV3bchsQPSFymzazadFWYBHBaSw3LLRvYGE05KbVByy+KOreWKkGizOXOR+l9R8nlz6sSf7GbIphPN15H89TNX5N90GJwAB/73wDu40wf3v98i88MCggvhEQLsK0dSAxEELz3qhlNOYiEXRpKv4pKfQ/69vtEE+dZ3U+ZeJcHvduYWVR/To5FttUrvKRg1B6cVhFvcLs7HkHWTEGhW0/K2KmewAZN2jn4uca3at7ZQi52OD9SAlXMJwltZHZqYtvfLiDFpBNr5iyuKQK/iFIuUDGAl8SWk5JYR/qxs7BwMkNkKs1xgsKgBjc"
+      "archive_size": 11827
     },
     {
       "name": "NativeMethods.txt",
       "path": "WSACrashUploader/NativeMethods.txt",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/NativeMethods.txt",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 195,
-      "archive_sha256": "ad3d68877cd779035205763b4e4da0789c76705a800f6efad6d99edfc9dfb7ec",
       "size": 53,
-      "sha256": "58e801c1ad080cca6d5e5e3c13ff9d6de62b706e58b3f1d5fc667e38cbbec59e",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "gyTq4mNeS4YlalUeELNE+mgI3YBGTuPj+2haiHQbNEbkTjzCwlyH4BTGKBv5rpGX36mG0qEAlctPQluYnNXZ7rEWNv8LO66D0lEZ+B0Qx7ro6wyJdiK6qExWNS1uMg9ow1EW9PyFPFw2DtpRGZ/7a/C5LSh0KkJlIYVHxUob6PdHAPOowxc1YDqShOUcKI5LOW1moLMlhDVMh1Xd76vf7Z1sQB262YiLgcq3pp/sKEID45RmFijcdAu7nvIzPQHKqUm8ZpwNAJH+ZUzwxMcQu1UJDyB5Rf04W77EfSsPbqKHonrgsCSncCB06YojTX8IyjHsn5UlYxJBO9/RL26BcaruUWnYyuRtXqs30Zd9t4K5YI/fkhubPkCQQk12zyy9GnlZpNy+RF7Y1h7cnQ5DeS+baFabeDskWW+UJmUNcUDZotsTFSLFN1gOopD+TOUcZB8gvBXPTEm9weH3qpYl1irbiIUD8WPRHnkoue965pWLbqoL+fSM8RI7Jola3KGo"
+      "archive_size": 195
     },
     {
       "name": "System.Buffers.dll",
       "path": "WSACrashUploader/System.Buffers.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/System.Buffers.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 10804,
-      "archive_sha256": "dc8c9e29cf1f1ea1e02d085b493fad9135dc2eef1d38fdb6aba69f8c438368bb",
       "size": 20856,
-      "sha256": "accccfbe45d9f08ffeed9916e37b33e98c65be012cfff6e7fa7b67210ce1fefb",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "WDGpg6DOAGJA+CnMeHq9efXqb8wBjiPJcCWdN0WTRzfhMbO/puoObV8YEqrbutKGiOS5otwSuTDvyUSPvrjo8hyXz1N8jFrZlzbE7jsYqgT0uHc2/sVYXt28ItUjWBtWf5i8BtRdyLXPtfk+VIXiDGTEmrsb5P8kGnjiN0w72/EJFlf3XbOuZhUwTcZcgGxkNgUM16bTBCekSyXwLvH3P8jPsOblHdUnxN7L8lELImiFzhUI/sqhMtDxzAbKCOnLq87YszNHzvBooM8GNaFARngPyA9PLlpR4qksEXslGKh6m0MF5/PbC9CMVo12naa5V/KjZcWTRGg7XBdqVslVlbGZjVsPYUVlxASS3tk3y/b4ASfQ1Uspf6g53peS4j9148FD/VhSKlNimGQTfT900uTphZUoQLk4YZYx6C3zXJ5jgy62k7qIqWKzuZOW8iVK6npnX/aQi4BccGgXNxN7/wtAO89UsAqEEUYws/X0uu1VIulFlqWQmiTVDdR1BEhv"
+      "archive_size": 10804
     },
     {
       "name": "System.Memory.dll",
       "path": "WSACrashUploader/System.Memory.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/System.Memory.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 49205,
-      "archive_sha256": "b6000cf82eb3c923567cee570915748416ffcc9970a1c385c63b537c5482d827",
       "size": 141184,
-      "sha256": "8e76318e8b06692abf7dab1169d27d15557f7f0a34d36af6463eff0fe21213c7",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "ql+H8czVL19iDzXj26Oc/b+nwJ/at575Ht4ZJCU45K6jnb2W+2mDSw5Uw4VmG8f/KqhdU2yA7/e06IB+WFcxgeuUKro8VPdoFXcHqO+psPqNAr1BTsRRQx9olpJ4LEjQ1SuEXwxTQi7Fnqc1W9e49mV1kvQ1fV+ilFNGfONI+Zt5YTtk8szOY4YeTxr/7Qkt0e6MieVB10zka0FQdKl11kASNEo71Sh8pQPDb4v8H734IQK2vbmrOFxrqnrv//ppLnEqUWDSW2GQJTN5T8PZulHyM/0PmY4iN0Ro0fWyoRGAk9yJr/73yv9YpMXcH9yicWH531zh0HP007CxGDhVdp4HxdhjxrSPiX5FIoHbWvkS2jfkNa7Z1rOT/lE+8PD3GRLMHyhHDymP5txaODk8RZmnxHgI1YWpyd+sc7j3tfvox2a0HgCEsDcCFKi/SgBkAauEerVlGng93e2xnqTsnKiZIcN0k3+VfBMwRVm29PhxGyDC64Zk+02fIODuwu8r"
+      "archive_size": 49205
     },
     {
       "name": "System.Numerics.Vectors.dll",
       "path": "WSACrashUploader/System.Numerics.Vectors.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/System.Numerics.Vectors.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 24691,
-      "archive_sha256": "bd34e91a7debf7636d5799b325d51c1f1e4e6296aeb1d2b3adfcc90028673925",
       "size": 115856,
-      "sha256": "1d3ef8698281e7cf7371d1554afef5872b39f96c26da772210a33da041ba1183",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "JgzrFtr1NYRNPD5XCQuUf6TVa5xipGXciNLNCMLTtyaz5ePgiUgu+KZLoIOPXKEljph6lk1SzEqRa1anslGIXzPJ1yquKIm6KlnBNByh5mBtnXNUwwH53D4W88aucTwQhl9wFkvNsX0kvAAbHwhJ5NzFJTbShOhqte3pHg1m5EpnIX5pQXOVRqLCxv5az0tH8uYkuXo2627UBxCodY5emZinmf11+TiQsrYnAw5mOmuDGMiRa1fCv1RMqYQnWM5YZb9arqD1QVkRdW2YuGFaOuHFUXhmV1bfD1ig7WPdiS+rTLdeHlCB/oxgcLA4HJcPEAjVbwDrvYwoPloEWPIWE4xA8dH46qQC0SC4OXcaDcB/X2VPsecaxzDwOfW3U9VaHwXLSBBwfm+edPQZqdpt9aIXKD2Y/EoJTEwUr9LjHkdbgRdvheucOkXaYynmeraNwrHfC584sFyK3Ly/4me7xM3LbmoM5CDh8ta4K2A6+eJVCXn0cZyOZlOzovJxuhN5"
+      "archive_size": 24691
     },
     {
       "name": "System.Runtime.CompilerServices.Unsafe.dll",
       "path": "WSACrashUploader/System.Runtime.CompilerServices.Unsafe.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/System.Runtime.CompilerServices.Unsafe.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 10126,
-      "archive_sha256": "5001cbccd43963375c8b0018597c7b5d0862eb70becbdea7b09061a6ad4bafdb",
       "size": 18560,
-      "sha256": "9329b78420a1ac20651d933e7c6135ff3de3d81320fa70b462402d6db3931c6c",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "IL9TqD3vMPSylustR4WtFgNZ8GYorARXSd97VM/lwulTG+MnhAWjKGrXmJRLe9MpUhAyl+b6XoIfPaXkN0D84+mUJrjnUPqmE8irlv6p/IsgifcF8fSue0S+Ggcffs1z2nDC/4OvqyqsDOgnzFDN+D3h5/EKx25DYUAWPozIASxeoqzuH2Jyc+0C70gQtLpVxZWLeCegv7Yym3YGGzYryWVIfdcMsMR2lgRTU5wnynsIYWvAeGzthMyZP3WWfPBMk4S74gyao74/fCzFl9ut8Dpbn5OEiv63Wug/WfL2eQj06ESqakja9kS8ojxxO/Nt/37HSlRHly61OabJnmmAnZuTcVsZSg8Tmp32cbpLYraJDTxTYPUfypcRYMqOC/GDGQQVSjUcIwRCJTp9d9mwaeLKbSlmkS3EOVR65rmnkfc76imTleN9R1+5AoU0WA361wkRCdUrBJ15aq66+0vwpqzcicEIDxUB6jX3DXTgMEFKmQXN9PevvfHlW9g9RDi/"
+      "archive_size": 10126
     },
     {
       "name": "System.Security.AccessControl.dll",
       "path": "WSACrashUploader/System.Security.AccessControl.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/System.Security.AccessControl.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 13456,
-      "archive_sha256": "786e9323317a6c336a7808e52ff466e62b49d85026dfbb9bc3404edf635012cf",
       "size": 33672,
-      "sha256": "1fda491eebdb19ea0a83cf6c16ab5dd004a1bfdfc845ede017ebe0945beb927f",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "kwdMK/VVIhmbF3bau20qefAfcrW6lURh0ph6FwqBSNd173OAmQcH/MahpG+Tod5b8TJx0QgTWtFGemv9y17YNcusGgkLNXnr/q0svhBR23ft/Z9l0qvFFxpw4lR6t1NWeLTg76/SUl1ngInSbJ9/iegtVcdPtjLO++DPjWNs4r/fgVuxtvLjOly84Uvt+Gpvomol9yqKpm0iubH1pte95uRwumRWuru7qxuiI0YIRj6kP/psn2+4QjJd0qLkGVs3/9ukU/2jUiNacZeT0iqgqwUmxrzfR8RUNg7L+OWQDF8Zpt+hJ0fSIlSEhRjW9HiIPI2stKv7N69DOo22LpkBJHckRsBJSlaepKIDgBI0MO5OQdKHNAMXTr4h9jUorJx6hNZnBL482NljpmPlGyRTTNciakD5GXjSXhfwL/ywVC0ODUv9xlDuEdVGjzsenQEvovEm617Umvc7JDmS2JrzC1PeBpwgHow/CdjhnL9SkJBI4hwTFxOdGzqPRWt3ntWt"
+      "archive_size": 13456
     },
     {
       "name": "System.Security.Principal.Windows.dll",
       "path": "WSACrashUploader/System.Security.Principal.Windows.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/System.Security.Principal.Windows.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 9172,
-      "archive_sha256": "0c74ec1ac2b593f948660f104e1e84d28646c2674ea41f4fc2adbc3b9bddff2d",
       "size": 18312,
-      "sha256": "b4d8e15adc235d0e858e39b5133e5d00a4baa8c94f4f39e3b5e791b0f9c0c806",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "Kxk5Kavbpn3twnkcw7FuIHhwdUt3uks7B91UmGND7lYcuhPkg9jWDXX56C7ITijeCwBm89nrxr9SZjfnqi0aNZqwU4cEh12aJDvsgKyKaURV4Du/EqtDwUQZkM4ftwgMt53KrY70TDXj9w9pZNjh8o36z+YeB/S1wWemrPIisKuQ6DREVXxBdCSxsL7IPlbTEYEupdpgAFq18bgllSWPDJAjkU3SMAPiiF8liDyCQHD9tOYD1OIl1Bn61t2n4vtTocITVVUx64oPrz2akVAhUWFPUU80Y3DNx+ZY94/WRhCRAEMzc7+hpyJ3gYq062IudR9fPLyFWDmWmkmIfylk6byVg8TgJC1ZiRFTc+/TgEEObRYogy9psIGvVYy5RUmRCzwX59XnWxXfctIxDZjkMHqQZMoJamunVTQDCoOWxXUE/hGLfDmnI3oXJp4nFB2JCB5TctZN4kvc1ztDBW7U9BUfMXKDfM2Q9J2DiwGLruaB64XS11ESCwS+RigjQ9NX"
+      "archive_size": 9172
     },
     {
       "name": "System.Text.Encodings.Web.dll",
       "path": "WSACrashUploader/System.Text.Encodings.Web.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/System.Text.Encodings.Web.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 29332,
-      "archive_sha256": "5da37ecc3b335c7a133e3ed81dfc9ffc64fc38086879afc9102fb146ec736985",
       "size": 78976,
-      "sha256": "01f7089bc4b7119ad37eab5399273ea9d3eb0b9d730a44e84845701ab7d31914",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "jp1bMFBg/kjIiNQzoIB/+Abeku407MQJKci9iW7WhPC5XBuE1/ibhPGnDL7jfMl1lcXvlV032qrfhIHR2i0tHWGUjoJdvGAXtwis9yyhckJ5ZQx2Z8H4x3o+ZqmpWFDLGbFkGTpb1CxrD1W4bJiuY9nZwGxUI7QnU/qcCXpOlfg8aJawRVT6nMc6SXO870Q1lH48MW/xr6+nCcjG2L2HFUGkZdp3C0takg7Gvqf1dbU0k3E/skOOVTNCQ/wrnMJzq2Qpbyvn8m6MUF4+0RRmhZT5tlfXOqmztxnM0IjX8wxItF+MLoRZrlAQYui97opxxBzOw+I+Xch1izAg2Gaz2PI9YPjtwumonoXWqjyP59hWqqKLawhsVzl2fxdfmah6RPNvXothIAZvuac0V9j8TyKieKHdoS/PcHQ+sdHiUXYy6we1w6CDEru0xdtTnGDRmc5bYIq8YLhkTkEdesby2v23RoHp1kDytci+lNhj/bQ2bMNjVsMOT8ckDnL/Tqw3"
+      "archive_size": 29332
     },
     {
       "name": "System.Text.Json.dll",
       "path": "WSACrashUploader/System.Text.Json.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/System.Text.Json.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 144099,
-      "archive_sha256": "e9c20c510509c79e191e477a00df8c3911b37169e43142d9f8392593ed609592",
       "size": 517760,
-      "sha256": "d474c8dd0cfe7a47f62ef6d65f5aea285497ded5e55a0b162f16d1537daddae7",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "vkfcs0qa0Bt2uWvTJdoBnYNBiwDGhUbFz/N000EGF1DZNugDVpGbfK2XEmSr5Lj8AmbHmJWdr50FEVRqxiJBPo6t/gxo6PbkdXlpYNhfzd4kSRCp1A7Yhy5dkborgKZ/eysDfiKIZ0vT7C86JIvTLWja7sag7sqkfHPTjcwJzubKhO+4IdlLW8de27pN3/K1X19jc5lcCxHh08vvsjHZrsIeOB0KqhC1WtBt1vFm3yp0jWm97enm9UELrtC1zv7IZ5YP7IDmNHmmLF1caTGeqpcda//M+ey2D4ohU514tfrTUdJp9bvlvaEe41BPOzEE162eQQMZUQaAr/XCX8ri95N+3diNaf2eilWUJtnQYGJzh0BBpR4G0rR2UBNUulicOi05jbxYayheZ5iJl0LMUOdQGChvAJVeJk3QYscwJz9Cgqvk16SVMoCl6VohWGja5ncJjdKTPKNYJfhL+xwpSmH+fe7ExCasJd0vU4gb8I/d+spPv6cx+CMyTCjPOSI+"
+      "archive_size": 144099
     },
     {
       "name": "System.Threading.Tasks.Extensions.dll",
       "path": "WSACrashUploader/System.Threading.Tasks.Extensions.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/System.Threading.Tasks.Extensions.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 12359,
-      "archive_sha256": "7a65c42bd16521632065b06069447c0d19ec7a1e389d38302510eecb5ae9f2a2",
       "size": 25984,
-      "sha256": "4f81ffd0dc7204db75afc35ea4291769b07c440592f28894260eea76626a23c6",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "FYcoz3zwkzxLMx+DzmaTrhKdCHcbXxpmDL/QVngJdf7y881blGCR3hOhQfL7RJxWWU56TcNRk8/+Sxe7PmlwM3I2KAo2EviNOaw1mnBz2Bt+M/rdmi4ckz29XOCJ+ifCbNCUhCf0uXuhlbz/vWgo2sZFxRrmxzbZdJB1XvzwVxqp+qREhKTpD4S1t9H5UCh323SgSdeJdu553jFyPPgFXsXwxd8j/xIINl069qWuE1RYXvlzfXtm4xwUbsz84gGLtfzfvWDctd6RxSGfAGQxZ2tOA9oH77HtTXuqpqdGzWf4gcrv+TYUmVp3NEashImlE7RzLNhupbxosyVnIT0Vb94/vNkZro32PZMFjtnLCdG/Ns9mYGa4Dsdts/3hiokwKnXg7yyrWXFtSfqx96vvToydTrI7TPqztFo4KtpemiIosj9xZuWeY5t+VFRxM50AcDP9vEj8bJ0MBqT1z9MUYrULpX1USq3waQf+6mqKqBZ4ScD1YTEDUXHRcKIkSJbj"
+      "archive_size": 12359
     },
     {
       "name": "System.ValueTuple.dll",
       "path": "WSACrashUploader/System.ValueTuple.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/System.ValueTuple.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 12976,
-      "archive_sha256": "297db35f25aa0e1a7be60ff681cae7fd22588be8191b0d4e891f056d863cf803",
       "size": 25232,
-      "sha256": "e905d102585b22c6df04f219af5cbdbfa7bc165979e9788b62df6dcc165e10f4",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "vOxDSJb8X1QbCcwlrMrYz31WMmgji3838opVhq6Z5wHdETjoyweefpjtQhgDmvJRDFgAJ+iR4jIAodfFd44BaxQ4Ztlkh2h5PFlZvO/EHj2RRu79LwA9oZmVLm14kc240LT66XJQeLqUWWc3/+SMhto0FRYTxIFZUSlVIUohcytrotsdUSuXcii0X2t6LT9Nn7+qe+Kf8awCavDj6fXbR821E0Xjl6DNc+kVx09fQMR4KDUd1uXie4CASLhUFvZBelCz6QfYhgwCaJh6W9rRS5+B+SVABqBLRpxT6q8TYzUPoL0BIMQ7wZZlcopp7BL8yN4zIxJSpYHu2I0byPYh4jolZ7XiF891U5m40BTooQRcG6IlNcPG57q2gn+iIAnOc3OeHskh0fS6IsA9cle1tk1nxYaJTrXDaHZVW2sWe0ckgPfYZZG0CfC/UCyLlC6kFHHF6tu1VAhQOSxbCnWc8RoojiJQ4uFdtcALaoPsGGxJkUp3LiCIPgcae9hScbuQ"
+      "archive_size": 12976
     },
     {
       "name": "TraceReloggerLib.dll",
       "path": "WSACrashUploader/TraceReloggerLib.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/TraceReloggerLib.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 12578,
-      "archive_sha256": "32f537e9feb30033a7f54685ea068dd461a8334ba27fba3cd6992522f85810f6",
       "size": 23216,
-      "sha256": "6830c0f1d3f3c17719181e73dd5cfa8ccbb3f3c575329d2120576545103467b5",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "tM6ddolqTqsoFP6eGheZJzLZXaFWRov3qsRhQrzJ+akxkRlI4FEg8QVCi62M7PtUDGKTo/LvSIUgBU1leu0XQxSKFji5e7Ys1La8LzG/baH1Soe7aRYEzSPeZy0wggVKprtqziFqbBsm5lOdb9XBC3kSw6wEzB9p6i3h+Syzz5DUwFSoqDeT+Nrt+XSlLjolG509/D8UEYrCLUVjhGpVeOAverjTGFB2Bykj7DS50aqjovHaSMQgYTxRwWc4K6bXq6N/og+nDg22aYbjl0hjQZToN9oEByuKlkyBTmKiENSZaxz6+LbNOrYEnT3UUiwQ/ldlxDPqIrawATQv7NRc2Ls4XvQi9Bqc0Q6S8sVsZuS9AvVRt6siXfLHgtL7TMb2uHoQfZTl2wy4eSo/CL1RWBYWKkQO9tStD9V0Lb+fNbuOd/zgFWIuzjxFmAJM0Ln1oGbeB2Nah4KRbabOmpVDl7Vu5Opor5R/P0wwdwVhEwTJ9F46CevHHGAhOIHkg/ex"
+      "archive_size": 12578
     },
     {
       "name": "WSACrashHelper.dll",
       "path": "WSACrashUploader/WSACrashHelper.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/WSACrashHelper.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 58358,
-      "archive_sha256": "fa175acc18aa6a403e013cfc289e8ff996c5cbf0c40da56d94209019ce3e9b14",
       "size": 233984,
-      "sha256": "418127525874335697d9d6b47b5b944cacaef5098b5569f9070de25080325b99",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "M639bm4ph1TauA1CoRqBlg0kiqjinUuqJI5Yda7wqyNrJsLKF/t8L1am9PoMQGWXmBVI21FBc9JibYlQKYMM3e9hDgA8IsLXEZfRjAXd7vkNPGEIbEjPkdWCIS3bDh/XU+S8Pgi34royO6KqDSGDXEQ55SE/1p5WN4ss4h6KJQ4M76vD9gkagGoPtIDVQYxHx2Mzw2/CyOi8GywEk7mpt0YQl2ghi2zvEclaXLMkWDSj/h7T7hG0oq71mx/SIid+RBaDUwvmdTTilAWB6p9SbPdWT7xReZiSC5GC/SPcxX5mLrEwefoi4gjN7xgy0pUABC5v7CH+396YKAPFLQpLYCdABQg91XkaSLvImfk/Qxy6i6NetfcOC8pXF0zERAgxprRZoWwMiyNU2rLQb+sCBvXQJ+4zQgf+3WehT0mwbkUriFcNiq0LbyeEzFA81HDsUAgoA3r6vpzNH9cDV6jeQJ18nnst8f7yvMgVSCyB/OquRJ4tQcb/lPHVJfGvTnwM"
+      "archive_size": 58358
     },
     {
       "name": "WSACrashHelper.dll.config",
       "path": "WSACrashUploader/WSACrashHelper.dll.config",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/WSACrashHelper.dll.config",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 294,
-      "archive_sha256": "a207fe278a892db544d56bfcfd8ec6f8944846ddc1d47b708731a7ba69e0fafe",
       "size": 187,
-      "sha256": "f82338e8e9c746b5d95cd2ccc7bf94dd5de2b9b8982fffddf2118e475de50e15",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "ax3JJrE5VE+gaoGmBhDvyACGZ6PB14TGug7RR7V+AVLb/A//WqPdbdQK0+8C4mKkjArdxqXb3EYQayGLxeUvUPoPZ5IKhGwi5HG3KOThV4DESYnrz1PHk/ZLDZzyglSbpWoQ+p3mNinFX+XqTGgXieD/d40IRdcie1f+3iEKDOxpAgI0BW8wSWR5D0MlSrvRlPaqlIFGD7cOgoCP2VUs47ObWr9ZAxjLtK1gBdvJYgTQZN6C0GLnIH9968DosoyGjRhQVyd2N5WA42hV5YvAlY0s1EnFOsrHcULJrzI+NYMQgAYFJ9tlfx2BvNo88ndFFZjHDzMe8i4O6/qQDdhTwdhePQo+MPcy08G94975EB+yYBwl0mNrvbi06K5WNefCqIWrIAsi2VvOiSxyyeweZc1DeaHl2rD+OqrDR3T/apSRaCyzhd/tBuuegbTv3VfH1spXjhehU43qwU1ShcUtRFXmdkEAVX7fiCmk0S0zNwirvLyInlPnUoJhDczdolPe"
+      "archive_size": 294
     },
     {
       "name": "WSACrashUploader.exe",
       "path": "WSACrashUploader/WSACrashUploader.exe",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/WSACrashUploader.exe",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 6068,
-      "archive_sha256": "0621577a7f433e284dae7f860707dd0b6d8ba6daefe5d54404f5216d79e23cd8",
       "size": 13824,
-      "sha256": "f8c1fdcaa960ebea87a9a41e0a732fe7ac5f58c3a0a380e58c02bb514c90bcfe",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "dHEC5z0kpvdboILsH2gB7/Rj0DDAHMenYku0TMpTLDHhCpF9GfkH4nwryOAs8CwYZke88gDq05xQ6XcAmXrga2wOY81t3xGnfBLT990PmqLKP3H3VI4Q2l0ivZ8trZ23q8IkLN6dWFUZetu/rQj10nQ9bhDWsUm+6l4g6QR0bQqYC6sq+j7Yzrd5duLMxEET09vCHF2Qh/qQFlZGf/kpSP0AumnIzz0+Sy1sLqIn4nDhbWCFFg5hEzHtqDR+xgUjyHjfaHinV4gLWU3SuYnn3hW9d6qnHUEAzgL9Gd50tjC4mu/NGs3Y+hQBu8a9eNJkSmTdptddtEjSUYNSHEpLJJMXmtkGpmhF5tyLNp+3lI1HI7EBs4GBjYIRz3Ut/VKPSBZFo6IAnc1ykkESzSxx7OXvGwikVBjqPy5ZJK8Ag7bsqmNrqLl34w0BGm5dWIqdql09Mdm3h05InEdt80Yh4Yjo7rz2yLmwRGn2QX+eFrnIMM2zj/KaL75DKNyZCBgn"
+      "archive_size": 6068
     },
     {
       "name": "WSACrashUploader.exe.config",
       "path": "WSACrashUploader/WSACrashUploader.exe.config",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/WSACrashUploader.exe.config",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 550,
-      "archive_sha256": "ab5c15e9a34a9e48afc87df50f9ba6ab948c0e05f8c705c1f758364d10a59fac",
       "size": 1222,
-      "sha256": "cfbeaa9d8d7c55d7263692c07c7161e7dc3531e57902cc7b64b50f40694b58b9",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "T4ZVHGlBq/143XRrFMz74NyD/l7ic9nfXUWim8atNgyzJXJ7mJF5lzzZqi2PY7Z4O+KBDGR59evZ3MdyqKiAsRpitYo8HwJZ8CldR8JR5LqMYtyI0oqcidlc3+/2sF7xIyQPZIRUewgmCbi2IkD3z1N0KZvZQTX7Tjqc2MtQ7R17qtw2jStEGfmXU9k/APimhYhdWvuVLXzWdWGPvOcd1Bhrfp4S48oGiTCvZA7WEVJ4rl+P0sA5hzIPOiU+ADHaWmkfoKi71u7qHf6jT3ZSK1Wz9kR722VQ2w3ZpGysuPlbLNZmn4qA0PUVoe0YXO106SvVpgR9rGc9ylHLIYx+i33FyMGWJfgiN+7z1XQtOeiXZfZS/mTOWvLRwCnoFpNcbv+UFDhhWYsX1czv3BWK2StvnZXUcI9ucFA4iAgl9xiIfsyhBcLN6vgmLUDZp9V6TfrardLPqL9NYoJA0lt+Z7J5+jRzl3v4C/A6ZQJajfsHeBSNIY5mM912NDx1epZz"
+      "archive_size": 550
     },
     {
       "name": "KernelTraceControl.dll",
       "path": "WSACrashUploader/amd64/KernelTraceControl.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/amd64/KernelTraceControl.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 92708,
-      "archive_sha256": "1f284b59e0d28f06feb5988c9b06af3737f38ea1265aee4fa3ce2169067924be",
       "size": 266696,
-      "sha256": "98de2f1de4fb1711688c04e2cb0187bf8c47e627771e8f51329671f296bfc688",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "QwKU8KzgMlqQYuqYxMe1tepcTT3Lcvb4AO27A06NWsDgazOnCvzpz9f8YcjvS5S8ekv+xQkwKD1r/4wQ3rhvv3kOxQ+D+EL3y4hbr9Kn9wxo/2ViG2t6cYmi+Fi5Gl03uTyTGZwQlVdZfzcbskrI+AfI6/vTom3ym9nRr//hXOTlOsGDrq79NMb3dkhNJ3+ZP+akLnaSyRTNeIrUAm+W0R2PiNRCC9hhF8nRwlf6cq9As1BfRJiD4kFm1gOX8mzEB5TzWXUmpURs3KTq8AUdtHJHlDWzFLZlR5bcXqrl3QqyX8+nEzgPrqD4fYuBc7o3PgNEYtCqj+ANvvh9zdfa0V47l9+b7GBImPp03zfAKC6fb6PsfdIZXQLNYbxR60rzElnxTejRHBj7q7HCAvz92hYNn6fY+0NHKDWNaIRcHRCfPUnoYGMLqWx6DCPpTIWWaklw19c7n2S4sB7myAboKakw5X4suMj+PzdC+598Rd33O1Ok4/2gwkESEWe/TVhR"
+      "archive_size": 92708
     },
     {
       "name": "msdia140.dll",
       "path": "WSACrashUploader/amd64/msdia140.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/amd64/msdia140.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 584489,
-      "archive_sha256": "ed3157b63e746435a52709c66d5dfd5d8b84d3a790f6ffcb80c065181d3a77bc",
       "size": 1745296,
-      "sha256": "4ce86cf7f9f142ce94f11b8cb7d795b7b9eeaa64a24df0fa8c9a5fc3a8f26570",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "mDo5LrITeI8GGuf4/SipUW+0Mb60xyrdyz67EyE6uJqLT+tqai53a3Va2N0UU059XZT4dJZ7q3JvFVPnU9/I93LE6RQ9kv30t+6Ndeu3j9d8ER7pJ3LsX/pOg0MWOAv0pqiLO3Id3lV8d9L3WZmxWeWcsLwwlwS46P5mI14QrXmyO9a1pP8p6u/O5xAtfVs9fNWYEq2Iw4YSGL6T6EGTiIkOWIYkJolc2rnznGDDhGgpGDRwDXmFaZt7FajK+ZMXj9I7rSChZpVtIBPJVqhSNqJPGaUoydhYdGV0CmLXm/iteJl27v1aLjjpas8UsCnQBseFyQU2z3woLnwrrBfngHqJJRVfJuhlm30W1267JvtKVyH0gPCGYz/AWxpEcDpivXfdatxjrQ/qMKEOfkwewWr1O/zu64AxXDp/TC4AuZYqYVBMDE3AlUjQxYqLCXALVfLyFTcIlG81oecWvSIBaixkDukBvMPwYx/k1NanwgFrBQikX0IPT4kxSU3U/8Et"
+      "archive_size": 584489
     },
     {
       "name": "msvcp140.dll",
       "path": "WSACrashUploader/amd64/msvcp140.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/amd64/msvcp140.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 128487,
-      "archive_sha256": "40efe9184e54c6ad650c59d49accd150c6d29a012c8ac38e2a7ddc652bfdd967",
       "size": 567672,
-      "sha256": "92b315040c9cdb42492c8bf19339f95b758dabba6e492263cc00231a4c161f29",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "gD8xCGU9qo7PfDTe012lUgA1lmUG4Oj41DMIfoSh7Db05TkWK2zLy6H01RG8LhsUa+FoQhzjhMtq7dhRB0jT7zSmPWf8W2xfj4ZB+IKbovb3qiz9XeEuzSbjq2JxkkIQpcxgd7BD7U8NwIXLSdmxoCPSKM6BBZgwHOpjBdT8pbI6Ww0cfx4OdoWBFHt163YLrO54kgR1mDQJ7J29c8Dh5b+j8rN+2OzMSqQwNb7Upkl+Cv/d/A9l9Q5nHkzKOTMNBJxyr37EdyFF4c+HRS2rnqwd53NsUgAgFLt0EabL/qInmIWMsBcn6+R5STboyakYXvS705QpvXqeff+mn8uIb2NaXG6eO+E9T+Qd8GMe2NoQmQHw3Ujrf7/CrmFmSmyBZyO2czzM2tU8ZIcgazp6cq3kvJpo7lOojkZPN64XNe9vnXzjEGQFCq61a7T8+sG8oqUmQQWpIHKRIH7ztJP7MPDaa2ObL4Rveepp6aDaOYSjnya8ypVA9BQmIE6HMivw"
+      "archive_size": 128487
     },
     {
       "name": "vcruntime140.dll",
       "path": "WSACrashUploader/amd64/vcruntime140.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/amd64/vcruntime140.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 43331,
-      "archive_sha256": "ef0c0a9168e8efe738a392fddebe4ed64bb6529fda8cb233c6ecacce39e429fe",
       "size": 97168,
-      "sha256": "69ae8da07c71d09728260897375c7f0ddd317499969f32a4a2971967aa1dc9de",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "r2ZwVIo4f0p64lU3LhTjRDisaK2fyAA1Khdlv2XY8zvEuNo4KzgbtUQwwGxyv7twpbuGhAK1+M0e0QFKOCIONFWUpledvLRC83/slFNuBD7uF8vKTy62+1qOCQLzmgW9JAq558XmeH+pKH08jW/2Sz+3yZ8MGGlfh7xWwuTE9N/zObQQeWv1w57ieLrDvgldjweFWgx0nkcvCPfLOkAm+PBrT2ANN7o/Yt1VGdzqZK3dyiCI7j5diKYwM350o9Ffxm1O0Y6WYKhwYrCh7jP81sySXvooZEmLw96c1hu2XqcSAKkB7m9ciDzTu15yBBhhU1soKHO0s4DNd/Jag50LXbrj+PHXai4EQ3np5D4njw3JFPYwbwyD7By0GKopIWsNJISXHoUWMKWmvhKsWzijO+zZZFmpTzxgUwou/uZwxkgvK8gVQkas1+VZ9rHpFqcdEZFmg8v5Es7emalxwlfqLK9EWnAEhEf/tVZgG5u3tDbhMDFito7vQWPg9XcBtNNs"
+      "archive_size": 43331
     },
     {
       "name": "vcruntime140_1.dll",
       "path": "WSACrashUploader/amd64/vcruntime140_1.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/amd64/vcruntime140_1.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 17936,
-      "archive_sha256": "fb62f31e1d9ff23c99d8ca8142e05dd3855ae8176ec9072379842e293ba489dc",
       "size": 37256,
-      "sha256": "67a4a07ee9fa855c7a505d78569f403430d9dc4a06f04ad8dcf55afba4224009",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "ez5SbZzrOSFsnfHAH91nk/hpRFWx4+xJoGI2uMyj0167A+EvvRZGwIMIRPULxPiZsCDErsXTUKuH4W8Ss/Hib4VB8GlbjdYLSTlEQrTF7YIEHft5u9O5LMhUQnl1PPfLONPvlo8krm1vEm0mK7JtGDl7/J/QTsudf+EaU+TFuqDfU41PdqaJ234Kyv4HARtRqPKe+vY1CD+LOLEz3zz7UEi7oIPJeurkg+3VZaCsQWYQ0cThCIc7zcL1bgJfF6S4iYffsc3pwIdQ2HlNtfbywICH9aEEN8lRLdD0uZgwDTTk1uN7WgUnmGYn6ttClkDdhuWCxXKmXEFvDnJvKgNFE57jUxlh9cCKXOg2QiN/DUQpGmduMr9sXewrtYLBRBnubyPEwgusfpES5EZUjZ+7fdSVE98ur+6//dfgjflAnleVEAqF/ttnoSgcm7/U9i4L7JSkOd71rVP+NYXUjXPpP4DW7c/dQEkmao1XEmZ0Z8l+nTLK80TlD8sXmT/UB0CE"
+      "archive_size": 17936
     },
     {
       "name": "KernelTraceControl.dll",
       "path": "WSACrashUploader/arm64/KernelTraceControl.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/arm64/KernelTraceControl.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 81624,
-      "archive_sha256": "802d48150dff0d71fd65b7e35b7ef91e52f0cd7b6727bd0cb4cf318ea75cccc0",
       "size": 258504,
-      "sha256": "45b6d97a6c64229976b71a0fe709617190267fd02147a5c7e1e4fb9b17fa2956",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "BtEMfteD6P4zK6COwLGBPmePFg7mclpyK7G56oO9aDAIAcLJvmX2DdkwUGWaYgu5+DpwWXmPGb3sV4mibQJuK9uCZBOz/lzC2dpt20WS8xJ3YEoQRSDLAqPZGODNhxiz2lc5JqqYvoNi1MGk8qlAmB/70Xl+YcSWHkdssvYjE8n4z9AcGMahPMb0AgKzRIWgzCSUDxts1I/m8d+I2sWsBn2kYB/eKrYYlR4TyuECV/qj9mdsJb/C4Z1OwPVZcfAipneIod3FMWbWnL8m4h/0kjXdl5ZzKXrN4e2afJjfdqxbejCrNZ7pYQmgL9oFCs6XAYMtsCiv75iSVXIO3oa/xsRReH6UNCXwZC7uga7hC5mx5s6CMBW/JpDtBebc9iaPmMWv3Hxyj8P3xqwWnsRO7Xlu1fZPFz9VbeXUzpBU0pQFpEjdtJtmxQ2leSubjX+2+Bej87rxlAzcfGhuCxaSzsQfhz9YOWwrXrfpWycqCOoX7HE0sgPQQOtvMk0Bdca4"
+      "archive_size": 81624
     },
     {
       "name": "msdia140.dll",
       "path": "WSACrashUploader/arm64/msdia140.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/arm64/msdia140.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 719228,
-      "archive_sha256": "121ace3b4394880544acfbb1150c4b36336d7f792a02053ae0c7722290e7ba1b",
       "size": 3414288,
-      "sha256": "7470f52ecdab3317897383092227b92a86c4d542691b61fe575a0ff658794ebe",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "lpAP4ShZndEX9B5/R453ockxCMKphJuIXXom4uE9Seu4RObTwKRej2zRN549t6QyXJyeme73YsUJD3AWDX9BlT4H82+rVxasNy1ZiKoNLLcqWcZLd5ijKEl3nz2xlEuY/zZ8aCK0hh1obtBN//DMYXNVIn+U0evYARV7t7YAqpNyI9/n/HcJttbJEPcTVAzeG+fkHM2R0hSt73MdHlZJo8JZmclDmUA/ShtraPpKD18bYiT93pWBt7a+LFVYR4kWC75G1elDgqarSdJ1r0GJhTWOPgmde0bZQ/wwdv0upCg+kUdoAQvesmcggJ5xi+Ld4IydJWh+Fbg1wZXIJcqDBHyHv5z+AFV9ZI6N/zzzBJy7+ldr2kqShtMRwg4fxwX7iKX5cC/8e3+am35das4sLqw6bNrMq6dTrNwS0Xt/Hk++wj4HWNbeliv9A/hOhDBIi53B+cVpxpz5yrWIUMCSkT3jOEbsCSFvdNQgCXbkHaaDRZd7tobLfqFlhleY7nkT"
+      "archive_size": 719228
     },
     {
       "name": "msvcp140.dll",
       "path": "WSACrashUploader/arm64/msvcp140.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/arm64/msvcp140.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 190660,
-      "archive_sha256": "080e057b606117e2acd4c517fef7eedb2ed8bb2e389dd4d42ffc2b1aad66fddb",
       "size": 1396616,
-      "sha256": "2f1439e53d0f562c3afcfbc52552a525284aab0267b7057258d4134bfa4f7f4e",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "DbRAiS+l4dBN++m+sE2dYbD3J5l+qZ5pYNM0dq0nzx5z+b9qqVLgefmSFI5Px1b7nnA3g8RKniHxwWvOyeNZU0d+UfeyCnSdHyA1C7CJHTK0y27tTLW3SOXoCen/Ttzb17qbYIjTqh757x2K3VW8w30SUZiPyoUzcHYsjin3/EjaA6eOUSKIGQmtzp2nTPtGnhLURJbMrtNYFYqMhH3Th+JRRsREehCTBs0aPR4wXgWdfykQUCtOplcBAkz2dAaZXVEnWdoJt4UYEW0cfemgUhsOHwSYXMW6kHBu9MEiV3++qZTeSzrScOHWsJGgon5F5/HPwHIXgQ3hgYXcU9K40239AqEtgPgDUeO7XVVZXR51BRu3Gj/FqB3A+XdZsttMCcdjFGJrPXwsCkjcC3z/8u2bF+FEU9r/BYXF3XUoREPFAWG+jiXgtJeTCeRNurQ+bzJ6AbEdbwD7unfHbg/5ocTdqt9JMhpASax6PbZPiXWxWF9WMtdIbygwlqqqJx0/"
+      "archive_size": 190660
     },
     {
       "name": "vcruntime140.dll",
       "path": "WSACrashUploader/arm64/vcruntime140.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/arm64/vcruntime140.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 51805,
-      "archive_sha256": "dc2fa9fc5ea50d7a474838922e53146f071b9394fb908f68944912e608e22de9",
       "size": 198024,
-      "sha256": "69fad276f63ef85a3eb93564f368a0fac833d3773654f35f6c736d2ce6fa8514",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "et+4E6ntykPwZZz9BjEtIOk/PPKzAovHv1r5cb/TgHlpH/hlUj5ysRcHpn/AKixQB074OVuJCtzUpfyczVZbMmkHy1UBhG0IRU3gmDKyMk9F2VACZ9I67wfWYgpskidTOmVNijkAGIxoYSATJq9gbmV9DZyUzUazWDYJye6tnMDLoIE7uQsyE3P7gGFWy7HSJJJ/byJaWJ/B2hqcWOR+bkAODCaraQuVSh+wDoMV0agps9lGNAh/ztXRBBudjPcPcpLMjbdn/hW2l5OWas4dlZ8/tkUexCYUyRpRLpN9+FUcJopl1THjDpy23nax5VENNXZ2xtmK729vC2HbxrGkhJggr0V37TugQkcMJmjB6i3Fk2QBJdBXULOTellp/j70Rr72c0YnyUFlm/lpqFOtjRdK6QMF43qo2YAagjKsyhrAXfKaBQfVHWg3QPuPYMmTSX8vbcYBs4nQu0wAW//ckSTaJn+9F3/blw71+AGk2TuwVm+Ju7aK5gIkKaD87oUy"
+      "archive_size": 51805
     },
     {
       "name": "vcruntime140_1.dll",
       "path": "WSACrashUploader/arm64/vcruntime140_1.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/arm64/vcruntime140_1.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 18586,
-      "archive_sha256": "d5e3b22c979aba16e3eb2850d6781788017930aaaa2cc7ed2e80b95c6f9a9480",
       "size": 56200,
-      "sha256": "e93e7d270a5f3d017bf845e3ef845d032c500da87cb215e39bf800fda407f0d3",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "smjHe8BEukjZtcaMIr472tDPHZlw0eMLJmUt7T3CFaPXr0kY6MBJv8hhNgXu2vUf+YxeVypAGk7XmjuuvQ/wKMv+LZKI49CpKrxRzI0QRLW9AItPPlH5LZ1HmutDiFE54fbr923kdCTpvcX4yJcRyz/1+6BSjpRiIiAFFSsIIJQaQ1sm1mRb5/q6GlZ80s/mGPT12Zjk7SOiX7og1QqzY7K80KK0IZh9nCjQ1izmeB5UISOCoszBB938M6j+tA665RaI/BVvAoXSIPnxy0o8eHx7Oi9EfY+1AWgobzdaKavsl7eW/Mr7V6Jx8aViFHqQKzGXqM0JuSdv2mVkRlZ/cvK3mVP+yOWX1eP4XUOOLvQ7n6I1eGIxyOlRcQJ8AUKc4sYD1B2pDckgid7WQE0aDssCQ6ksjEOEjQqo3G3mMwrGcOnqCMULVq3dXzYbtYNuYGur6x6lkXnJ9UkMjNFdV+tm2ZxqMR15lpaFoSfNYmJW2nh82eSWcyDD5fFGiScg"
+      "archive_size": 18586
     },
     {
       "name": "KernelTraceControl.dll",
       "path": "WSACrashUploader/x86/KernelTraceControl.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/x86/KernelTraceControl.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 76612,
-      "archive_sha256": "e983af9ee8595c14b06381e5252e65796e579ad19f22861a5f2193688c2e2e66",
       "size": 185800,
-      "sha256": "7a4b8319f36304a7686576ea130a351818f73fabf90c511e243b957fdfa8cbb0",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "EZ5HgFHlBU+VJm+D3tmrrv5LxoSeNS8hbxzPDY+uHWGDKhyA+L3wBNbiXKLF6tMfFKdB3X5nU+iJHbZAT1AzQ7HvcNHsEvF3iy7c4aCmGkSLF6KsoX+EfDCseAjqYZC1mTEhbQLkZ6uuXPvtAVSJCTfhk7RBBnYesOiCYQGfRHyTcTkv9rA/9aE2ZSBlr4/0sx/zypVAQfbsMZd3G92Uih2Mr8CcKQv7ebgME22c9txgZ6/vnhNtlKf2Ghj90BbWi8N8JP4c3ks1f4zATEGS6yy2akzcrE+Maz7XvMBWFeHgttuO6ZLhtxKG3ZyNR5WH+uQ1td+hWnalMUZ5Tl2kpQFwf6XUosvebXQVf6q7PagiSbCuGLMLZj0qHNuaGaKCZd5XULthBAt1LA/61tZ0JeqDlNccnnYbhHcmWoQ2jqkckfO30z8Oh86s+DzfVNn6XC8wjyb5Gk/cJwO3eHO8a0I84v1SbrYj8XzIoMzxGtWdZdJYYj96Fcklfq2KxATv"
+      "archive_size": 76612
     },
     {
       "name": "KernelTraceControl.Win61.dll",
       "path": "WSACrashUploader/x86/KernelTraceControl.Win61.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/x86/KernelTraceControl.Win61.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 67835,
-      "archive_sha256": "ac7a701e00a3af1a4f4baf1d0e714bdd38f00e140c6c0e5678159e698ae529c7",
       "size": 159952,
-      "sha256": "b7a83f51eae2824e9259ffe567f0fb42177d7b02674be760eb88df270459d8bf",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "r1goi9rdreHxMHAY7Swkic2Zh/jXOS1xYBAOjg1P6cr/0QB7XPfAXvvIxPhIF4wkrMM/IBvtlCFliWA3/AvUU5GKs5x736VdVQ/invGjPBPlzkRmv9dFpuJyf+rVp9yMbKeGpuJ5+epncXSXNesmJucZZfGj0rYpKCS57TX41bm8Xx5AEbVucoyKf2+Kwl7/FC/iRVQTKo99N1xcllNBtw6fuTO+pEUOSDkYO+jIWcm40i3+xts5YIjCWchyFHi6oz9upAOL6468TnlFMy8/zqjjF4Cyxon4ZG1/MG6HmFJfuPJ0wjks4P/A/gxdfzPicpCEdesivjfO20HogGUCwR8/dz+XGd3zwthT0K8zaxqPgtoA4xzxpb0ofACx5sNJWQbRCqWSaxmwwrtu1Ehv9eYZBMlQLsIPtUzMVo0pVAhEjKz3MJe8tqG3klY5LmspsavzDSFTqDzmkT1IgAIJG+gI6Q8CHQGEk4ugMgFZld0Db01IPm+bSzmCuPy9r7EK"
+      "archive_size": 67835
     },
     {
       "name": "msdia140.dll",
       "path": "WSACrashUploader/x86/msdia140.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/x86/msdia140.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 489732,
-      "archive_sha256": "1422524ac00d2da0f0446e8bb37339e59d4ae7241842a44c0d7ae84354f565c3",
       "size": 1455496,
-      "sha256": "d3d26d22ba1a93ecd32d5feba5a9119c8c07a342d34f9d1488493fc0c71b2214",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "CTCpvEV7JicqekL0uRtojngks0Zz1aIxx8xAMypTzLRxuoGp5Xq7+s2fC9eR3E9oWNbvY09Q88fNkqe9Bh20ZMlHwn7Na8LqttTmzybnwe++bVmbs7sPIfaYUHRpRuS0qzVjeb9dSQ3DJzG6IR49UzaqCd07tTTJCo10bR9+IkJnrmGcV8htiCM/lQUxTx7LO2Aos8rVZKuShm2UBIlfWvCskfK4///6JxVzNoaHEHRB5TS9nMKpel2r+NG37P0Zx/quva1f0E1Cvf6A0fMFNldskwUoBhEk16iO14d7NphQ+jcktY8XmEYQrQ4hGDBm+MdYveecxF0WH2OSaYpwmr/YlRdJMZ3RNT1D6IXbtHr2B3QtPKbB+x8GAr4lMjK6wqXlK7VfCQJNO2aPAcya4Gzb67m7x8YivQpPJ8uAoPOy7hSCQE2NsZzKv35oWB78yAUBxB0U1wUlTAqY2w1/aohfyuXQwaNCnUlFQFbEEm7eY5ExRQVOq/eaFnZ4AJz1"
+      "archive_size": 489732
     },
     {
       "name": "msvcp140.dll",
       "path": "WSACrashUploader/x86/msvcp140.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/x86/msvcp140.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 102529,
-      "archive_sha256": "29922f14726b03bbd17f762579d51c41638d513c3753d1c11e74217b48c9cd8b",
       "size": 435600,
-      "sha256": "e4c71980dbb4a1e1a86816687afdaea043b639b531135fc4516fb2429fe623fc",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "KRoFb71Q4kT8XDGHW1VMDbP7ONV5cZrbfqpUBWaA+cM4SgcCoNkzHyPIPyhRTAlRz3DzNgm8mLS8TQlIOK6dfIIvW/TYt+TaeJBn5tjR3QEqTqn7ZCcPrdu3EjMShRqHdR3koWD8VUS38hOE2vQTNyvn9/RuRNymv9sSlHwQ0yesyFFuOk5Q2ozHePS56JYjkdJRUNlzsVuW5wzfjU8X+OtPfKwBgjipUHtj3ZXvI0x5a2UOj/I2qwcbL7tkpATkpfItH3LWKMnQov7lbGbgMnm/YUEf7HZoDiACWZROsnzmUVj74QkMAFWkvpsUHLjYh0c2Vz4IhYgSAxi4Pv5COoVezW6f59ODnDiQPHKuB9hNT/byq3gdRTQOj+QWO7g4NXchJ1ziQnAzdFb7Bc+nZy/ssCN9ezqJBUwYmKZrWFmMSWkkIYR4jY1btaGQsgafgsseXYRpCqrHQeZ2bgURD4vXycruWQEpFqEzaL+YtrdBRzkF3xH+Er37LrwBhB+S"
+      "archive_size": 102529
     },
     {
       "name": "vcruntime140.dll",
       "path": "WSACrashUploader/x86/vcruntime140.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WSACrashUploader/x86/vcruntime140.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 36965,
-      "archive_sha256": "905ba12cdfc0238adef777d8ab50f61b44f54442e220aba25fc71817b8b3ea01",
       "size": 78224,
-      "sha256": "93b114b1790d4a9831ae635e6df995edf5ea1864619fd58a59e5075d0eab2b9f",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "IjKXfXAmpmz6jgriAYDiD9zQ115nrSWerxET8S5zqvMybo42acd2MmdWqDgg0nALZujzRDi3dh0ep2+FwIQCp2EPEBe6kCa42rF5WQ05PBX8GfKT92I2YsTUxcZEMy5dIWN2bIGzp+8Mw8puKvmLmYw6GQwyqncKVD2lESCYb+3iyg+GknLKaQXdPqxVVNqr5mxJwD4FauHduF+6GIVAwHHibjaf/JjCOR3rAa+Q+HTwk4WqlP7I2c86rd4r/+3nAlMJWqX0zx0V5z+Y0PSYU8adkaK99mTRz4S4RG+KUayNxbuMcUA2k5y8PaSvOrfZ0BFkPnYSKDjAJFgl03f/e2RsTwWM3bvDjorSbNLqkijNwxd24R32poU/bANzKs7m2DByP2J7cFjyjc64GrhgUEYoPUg4fboIL6fATwrRrMxRnVOts0kjB/WQ4BMMEvw4SfyegIH1d6jSoFj6esBguo5R3WFfQY230mVmVBnm4JF+ZbTOIun2C5s++fAqmK6p"
+      "archive_size": 36965
     },
     {
       "name": "WsaProxy.dll",
       "path": "WsaProxy/WsaProxy.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WsaProxy/WsaProxy.dll",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 8412,
-      "archive_sha256": "467100b44fab02d226507f19f1c12e262e564a8ebd276098eb7156a0d46abf0e",
       "size": 26112,
-      "sha256": "7729bb0238c6467dee571370d8c53a15d38819c07d2b11cac9ef54ad3f6a7b3a",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "KLb91oleyHh7M/j36Ng6XuqaDlZkdFK4GE9p8qHvXZT+Tl+HlSMp9R/CPGGeAYVRXwlPuVAgDaM/BAeJbgAvAdO6MedOMTizjBrjilRIBoKzmzozc5JT+sSy7Ihsnp22S8JPRm8EKc/Sxc8apb8Z2yJEsrcFdc3fE05EAj0BJGmyWoG2AmIjDh0al3h3rZ6aESXgZ4U3/wphQsIT4TPyua4LfrjOhE7plB64QD01iD1eLVQPbJMO6gkFTgDKqav2tiTdCXSjz0Wo0X2ZkCQdjCAt2NlNMM6lYNvVrbFDmS2nreh/wF2XPKVlMB0/7r95CI8E3PnDU9Bx2tZDSC08yPLNq1n/uS5vr5U1FpAxax1GPGLlFAsbB0RBIHKGn0NjzX0FhKHsl9KlB0PYyBeQ/x1Cyf6HwHVlibdA1lz6u0xqmGcbaYJZsvkthqMlL7bprCLH4IwqoUJOLcjHVJ9EBBnvYYxo48ZUUlyIWotA2ZcfN3KW0xkdjgjIgLdwjApK"
+      "archive_size": 8412
     },
     {
       "name": "WsaService.exe",
       "path": "WsaService/WsaService.exe",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WsaService/WsaService.exe",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 292069,
-      "archive_sha256": "2b93bd0d01f62043ddd69c23e6fd2c30eb3b9eea1eb2211543fcfa63aa72a0b7",
       "size": 583680,
-      "sha256": "fc9cefee4e03e7f24af2cef954010429533aa642798a0274a094963d83dc78ea",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "CdDhumZLU/ehPFMZ2fOD/CvkGzqzNvZ+pkJL02pcrrdrvjGpn0WertW9zcuNmhMs4kEgY2CV0EQOHd4KtdkAaJAye2bu7jaXVCER/q/xAZHqZv/D29V0PlP1mh2023OZIcrN8ry6BLWws7Z75yR6kSXY8EE5KNQxXUJkKa+sBRggRzAwkTR9XSo+vUW0BVGpTvV0ah29JW93swdcTTBBW0pqnu1DkxTKI4TluR2MwVL3mLW1Mi30HdZjbDV5icIZsieOYttTCDFLBSedfT082qg1ezn6hlGNLB9ZsFE6Ab5+xw18XkF2i+J0IfW7bEYDhTlnB9pTg3q2t17FHTBdmNmBN7MlP8pG8MiFtNvSABiQ/hn0fHFm5ZMJ8aWoivQZrvC/SiJxsVzFB5zJY1YREGR+WHvA3P6/sBgML56AWHg61vIP+2Vz++FN3C5CHPFTnIjeLgAl5XCUZB7eDtWKkHKxak7MFCQIEQNyK3+cV6+NnA0Dix1LRewq+D8JFnIe"
+      "archive_size": 292069
     },
     {
       "name": "WsaSettingsBroker.exe",
       "path": "WsaSettingsBroker/WsaSettingsBroker.exe",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WsaSettingsBroker/WsaSettingsBroker.exe",
-      "modified_at": 1798056898,
       "compression": "7z",
-      "archive_size": 67202,
-      "archive_sha256": "f71b30fdda327ef49c36ad8f654c7b0effb2db0629e95f2f2ef954d965a08693",
       "size": 189440,
-      "sha256": "3c0c3502a182c7710f93f20501bfc7e465c079e0cd802c8bf674128a66a00d66",
-      "signature_algorithm": "RSA-SHA256",
-      "signature": "hWPs4QLb0H9haQM4ZxtScgSMMaVgOYfMnYlDpqA8L6Ud2cydmYgVtfy/hLhsRWL/5rHNz1oDt0+LjZ/wtu9lwWyvfx0aOZUEcPkprDb5E0DWq/0WXUtcTe/eXcrNSg8cP+oi6RJ0rbMHcuiNr9exgrt1khaa621HRr9KskdMTfBqy9t4uWV8kcOWb7yq/1O2qzzq3afVuUlAzHnlDLONLY1yEP2gCcLUDJQ0oJiVOwvczZaZdTyFZsqxozrDWvZ48xIG4F54ieSnULRla6eCVPrXHzgBkt+s6S42sBvIulFH2wZ8U/SsTp0iOoAIh/XPcrJlDDW1UwympfkNi4bMMgvhfpu5fjBhTGyRnSWm4pVti9/Dk3JIID+kgMk0OKOs3uIUbHC/00IVnokDGPZ2zfJS5CXsFuEYXcnwKVERRCgR7lvK+wAM4HBL6Ab9W8gy2vQX5x81CrJGp2EnA2l5Vgig0ogt1hG+decjldNhG4VRxjfhn1eYZPz/in73u1LT"
+      "archive_size": 67202
     }
   ]
 }
