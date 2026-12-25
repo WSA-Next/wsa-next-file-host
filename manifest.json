@@ -321,7 +321,7 @@
     {
       "name": "system_ext.vhdx",
       "path": "system_ext.vhdx",
-      "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/system_ext.vhdx",
+      "url": "https://media.githubusercontent.com/media/WSA-Next/wsa-next-file-host/main/system_ext.vhdx",
       "modified_at": 1798056898,
       "compression": "7z",
       "archive_size": 74863110,
@@ -347,7 +347,7 @@
     {
       "name": "userdata.vhdx",
       "path": "userdata.vhdx",
-      "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/userdata.vhdx",
+      "url": "https://media.githubusercontent.com/media/WSA-Next/wsa-next-file-host/main/userdata.vhdx",
       "modified_at": 1798056898,
       "compression": "7z",
       "archive_size": 12987,
@@ -360,7 +360,7 @@
     {
       "name": "vendor.vhdx",
       "path": "vendor.vhdx",
-      "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/vendor.vhdx",
+      "url": "https://media.githubusercontent.com/media/WSA-Next/wsa-next-file-host/main/vendor.vhdx",
       "modified_at": 1798056898,
       "compression": "7z",
       "archive_size": 62211199,
