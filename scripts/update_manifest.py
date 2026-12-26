@@ -123,10 +123,11 @@ FORBIDDEN_METADATA_FIELDS = {
     "content_signature",
 }
 # New manifest file entries must contain only basic details + version.
+# destination_path belongs only at manifest top level; entry path carries its
+# relative folder structure (for example amd64/msvcp140.dll or Tools/kernel).
 ENTRY_ALLOWED_FIELDS = [
     "name",
     "path",
-    "destination_path",
     "url",
     "version",
     "product_version",
@@ -135,6 +136,7 @@ ENTRY_ALLOWED_FIELDS = [
     "archive_size",
 ]
 FORBIDDEN_ENTRY_FIELDS = {
+    "destination_path",
     "sha256",
     "archive_sha256",
     "modified_at",
@@ -514,7 +516,6 @@ def make_entry(
     entry = {
         "name": Path(rel).name,
         "path": rel,
-        "destination_path": fields["destination_path"],
         "url": build_url(repo, manifest, rel, old_entry),
         "version": fields["version"],
         "product_version": fields["product_version"],
