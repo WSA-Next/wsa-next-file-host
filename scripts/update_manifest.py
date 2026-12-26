@@ -16,7 +16,9 @@ signed outer footer appended:
   [ASCII magic "WSANXTF2"]
 
 Outer metadata JSON contains ONLY basic info + version (no certificate, no
-public key, no thumbprint, no hashes, no signature fields, no algorithm field):
+public key, no thumbprint, no hashes, no signature fields, no algorithm field).
+New uploads also carry an explicit boolean `critical` flag (older 7-field
+footers without it remain valid and default to non-critical):
 
   {
     "name": "system.vhdx",
@@ -25,13 +27,16 @@ public key, no thumbprint, no hashes, no signature fields, no algorithm field):
     "version": "1.2",
     "product_version": "2407.40000.4.0",
     "compression": "7z",
-    "size": 1098907648
+    "size": 1098907648,
+    "critical": false
   }
 
 One file-level signature is stored in the footer (not in JSON):
 
   * file signature = RSA-SHA256(canonical outer metadata || 7z core bytes)
     implemented as SHA256(7z core bytes || canonical outer metadata)
+  * canonical outer metadata is the 7-line field list, plus an 8th line
+    (`true` or `false`) when the signed `critical` field is present
 
 The GitHub Action never decompresses archives and never stores file hashes,
 signatures or certificate data in manifest.json. It reads the outer footer
@@ -107,6 +112,10 @@ OUTER_REQUIRED_FIELDS = {
     "compression",
     "size",
 }
+# Optional outer metadata fields (legacy footers may omit these).
+OUTER_OPTIONAL_FIELDS = {
+    "critical",
+}
 FORBIDDEN_METADATA_FIELDS = {
     "metadata_version",
     "scheme",
@@ -134,6 +143,7 @@ ENTRY_ALLOWED_FIELDS = [
     "compression",
     "size",
     "archive_size",
+    "critical",
 ]
 FORBIDDEN_ENTRY_FIELDS = {
     "destination_path",
@@ -318,6 +328,7 @@ def outer_canonical(
     product_version: str,
     compression: str,
     size: int,
+    critical: bool | None = None,
 ) -> bytes:
     lines = [
         OUTER_SCHEME,
@@ -328,6 +339,8 @@ def outer_canonical(
         compression,
         str(size),
     ]
+    if critical is not None:
+        lines.append("true" if critical else "false")
     return "\n".join(lines).encode("utf-8")
 
 
@@ -400,11 +413,18 @@ def validate_outer_metadata(metadata: dict, rel: str, destination: str) -> dict:
         raise RuntimeError(
             "outer metadata is missing field(s): " + ", ".join(sorted(missing))
         )
-    extra = keys - OUTER_REQUIRED_FIELDS
+    allowed = OUTER_REQUIRED_FIELDS | OUTER_OPTIONAL_FIELDS
+    extra = keys - allowed
     if extra:
         raise RuntimeError(
             "outer metadata contains unexpected field(s): " + ", ".join(sorted(extra))
         )
+    critical: bool | None = None
+    if "critical" in metadata:
+        critical_value = metadata["critical"]
+        if not isinstance(critical_value, bool):
+            raise RuntimeError("outer metadata field 'critical' must be a boolean")
+        critical = critical_value
     name = require_meta_str(metadata, "name")
     if name != Path(rel).name:
         raise RuntimeError(
@@ -433,6 +453,7 @@ def validate_outer_metadata(metadata: dict, rel: str, destination: str) -> dict:
         "product_version": product_version,
         "compression": "7z",
         "size": size,
+        "critical": critical,
     }
 
 
@@ -447,6 +468,7 @@ def verify_outer_container(path: Path, rel: str, destination: str) -> dict:
         fields["product_version"],
         fields["compression"],
         fields["size"],
+        fields["critical"],
     )
     digest = hashlib.sha256()
     with path.open("rb") as handle:
@@ -522,6 +544,7 @@ def make_entry(
         "compression": fields["compression"],
         "size": int(fields["size"]),
         "archive_size": int(verified["file_size"]),
+        "critical": bool(fields.get("critical")),
     }
     for key in entry:
         if key not in ENTRY_ALLOWED_FIELDS or key in FORBIDDEN_ENTRY_FIELDS:
@@ -736,6 +759,7 @@ def log_verified(rel: str, entry: dict, verified: dict) -> None:
     log(
         f"[verify] {rel}: outer file signature OK | "
         f"version={entry['version']} product={entry['product_version']} "
+        f"critical={'true' if entry.get('critical') else 'false'} "
         f"size={entry['size']} container={entry['archive_size']} "
         f"core={verified['core_size']}"
     )
@@ -799,6 +823,7 @@ def main(argv: list[str] | None = None) -> int:
                 (
                     rel,
                     f"version={entry['version']} product={entry['product_version']} "
+                    f"critical={'true' if entry.get('critical') else 'false'} "
                     f"size={entry['size']} container={entry['archive_size']}",
                 )
             )
@@ -843,6 +868,7 @@ def main(argv: list[str] | None = None) -> int:
                     (
                         rel,
                         f"version={entry['version']} product={entry['product_version']} "
+                        f"critical={'true' if entry.get('critical') else 'false'} "
                         f"size={entry['size']} container={entry['archive_size']}",
                     )
                 )
