@@ -18,7 +18,9 @@ signed outer footer appended:
 Outer metadata JSON contains ONLY basic info + version (no certificate, no
 public key, no thumbprint, no hashes, no signature fields, no algorithm field).
 New uploads also carry an explicit boolean `critical` flag (older 7-field
-footers without it remain valid and default to non-critical):
+footers without it remain valid and default to non-critical). The manifest may
+also carry an optional top-level string `update_message` shown by WSA Next's
+embedded client update dialog (preserved/validated here, not per-file signed):
 
   {
     "name": "system.vhdx",
@@ -701,6 +703,7 @@ def build_manifest(
         "name",
         "channel",
         "release_name",
+        "update_message",
         "android_version",
         "architecture",
         "wsa_build",
@@ -781,6 +784,8 @@ def main(argv: list[str] | None = None) -> int:
     manifest = json.loads(original_text)
     if not isinstance(manifest, dict):
         raise RuntimeError("manifest.json must contain a JSON object")
+    if "update_message" in manifest and not isinstance(manifest["update_message"], str):
+        raise RuntimeError("manifest.json top-level 'update_message' must be a string")
 
     destination = str(manifest.get("destination_path") or "/")
     entries, order = parse_manifest_entries(manifest)
