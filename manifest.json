@@ -299,7 +299,7 @@
       "path": "WsaSettings.exe",
       "destination_path": "/",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WsaSettings.exe",
-      "version": "1.2",
+      "version": "1.4",
       "product_version": "2407.40000.4.0",
       "compression": "7z",
       "size": 2251292,
