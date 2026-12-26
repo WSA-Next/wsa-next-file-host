@@ -2,6 +2,7 @@
   "name": "WSA Next File Host",
   "channel": "stable",
   "release_name": "Stable Release with Google Support",
+  "update_message": "A new WSA Next update is available. Update now to get the latest improvements and fixes.",
   "android_version": "17",
   "architecture": "Universal",
   "wsa_build": "2407.40000.4.0",
