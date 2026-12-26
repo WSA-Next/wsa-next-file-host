@@ -8,8 +8,8 @@
   "base_url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/",
   "destination_path": "/",
   "total_files": 191,
-  "total_bytes": 3922785310,
-  "stored_bytes": 1212027091,
+  "total_bytes": 3922785836,
+  "stored_bytes": 1212027515,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -299,11 +299,11 @@
       "path": "WsaSettings.exe",
       "destination_path": "/",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/WsaSettings.exe",
-      "version": "1.3",
+      "version": "1.2",
       "product_version": "2407.40000.4.0",
       "compression": "7z",
-      "size": 2250766,
-      "archive_size": 491345
+      "size": 2251292,
+      "archive_size": 491769
     },
     {
       "name": "WsaSettings.winmd",
